@@ -1,0 +1,4952 @@
+[
+  {
+    "id": "q1",
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": "q2",
+    "text": "Innovation distinguishes between a leader and a follower.",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": "q3",
+    "text": "Life is what happens when you are busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "id": "q4",
+    "text": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q5",
+    "text": "It is during our darkest moments that we must focus to see the light.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q6",
+    "text": "The best time to plant a tree was twenty years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "id": "q7",
+    "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+    "author": "Benjamin Franklin"
+  },
+  {
+    "id": "q8",
+    "text": "The journey of a thousand miles begins with one step.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q9",
+    "text": "That which does not kill us makes us stronger.",
+    "author": "Friedrich Nietzsche"
+  },
+  {
+    "id": "q10",
+    "text": "In the middle of every difficulty lies opportunity.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q11",
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q12",
+    "text": "The only impossible journey is the one you never begin.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q13",
+    "text": "What you get by achieving your goals is not as important as what you become.",
+    "author": "Zig Ziglar"
+  },
+  {
+    "id": "q14",
+    "text": "Believe you can and you are halfway there.",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "id": "q15",
+    "text": "Do not watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson"
+  },
+  {
+    "id": "q16",
+    "text": "Everything you can imagine is real.",
+    "author": "Pablo Picasso"
+  },
+  {
+    "id": "q17",
+    "text": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci"
+  },
+  {
+    "id": "q18",
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q19",
+    "text": "Well done is better than well said.",
+    "author": "Benjamin Franklin"
+  },
+  {
+    "id": "q20",
+    "text": "Quality is not an act, it is a habit.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q21",
+    "text": "It always seems impossible until it is done.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "q22",
+    "text": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q23",
+    "text": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q24",
+    "text": "I have not failed. I have just found ten thousand ways that will not work.",
+    "author": "Thomas Edison"
+  },
+  {
+    "id": "q25",
+    "text": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q26",
+    "text": "The only limit to our realization of tomorrow is our doubts of today.",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "id": "q27",
+    "text": "You miss one hundred percent of the shots you do not take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "id": "q28",
+    "text": "Whether you think you can or you think you cannot, you are right.",
+    "author": "Henry Ford"
+  },
+  {
+    "id": "q29",
+    "text": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "id": "q30",
+    "text": "Act as if what you do makes a difference. It does.",
+    "author": "William James"
+  },
+  {
+    "id": "q31",
+    "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q32",
+    "text": "Happiness is not something ready made. It comes from your own actions.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q33",
+    "text": "The purpose of our lives is to be happy.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q34",
+    "text": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+    "author": "Mother Teresa"
+  },
+  {
+    "id": "q35",
+    "text": "When you reach the end of your rope, tie a knot in it and hang on.",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "id": "q36",
+    "text": "Never let the fear of striking out keep you from playing the game.",
+    "author": "Babe Ruth"
+  },
+  {
+    "id": "q37",
+    "text": "You are never too old to set another goal or to dream a new dream.",
+    "author": "C.S. Lewis"
+  },
+  {
+    "id": "q38",
+    "text": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney"
+  },
+  {
+    "id": "q39",
+    "text": "If life were predictable it would cease to be life, and be without flavor.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q40",
+    "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q41",
+    "text": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q42",
+    "text": "If you set your goals ridiculously high and it's a failure, you will fail above everyone else's success.",
+    "author": "James Cameron"
+  },
+  {
+    "id": "q43",
+    "text": "Don't judge each day by the harvest you reap but by the seeds that you plant.",
+    "author": "Robert Louis Stevenson"
+  },
+  {
+    "id": "q44",
+    "text": "The future belongs to those who learn more skills and combine them in creative ways.",
+    "author": "Robert Greene"
+  },
+  {
+    "id": "q45",
+    "text": "You have brains in your head. You have feet in your shoes. You can steer yourself any direction you choose.",
+    "author": "Dr. Seuss"
+  },
+  {
+    "id": "q46",
+    "text": "Success usually comes to those who are too busy to be looking for it.",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "id": "q47",
+    "text": "Too many of us are not living our dreams because we are living our fears.",
+    "author": "Les Brown"
+  },
+  {
+    "id": "q48",
+    "text": "I find that the harder I work, the more luck I seem to have.",
+    "author": "Thomas Jefferson"
+  },
+  {
+    "id": "q49",
+    "text": "Opportunities don't happen, you create them.",
+    "author": "Chris Grosser"
+  },
+  {
+    "id": "q50",
+    "text": "I never dreamed about success, I worked for it.",
+    "author": "Estee Lauder"
+  },
+  {
+    "id": "q51",
+    "text": "It is not the strongest of the species that survive, nor the most intelligent, but the one most responsive to change.",
+    "author": "Charles Darwin"
+  },
+  {
+    "id": "q52",
+    "text": "Great minds discuss ideas; average minds discuss events; small minds discuss people.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q53",
+    "text": "I have learned over the years that when one's mind is made up, this diminishes fear.",
+    "author": "Rosa Parks"
+  },
+  {
+    "id": "q54",
+    "text": "There is only one way to avoid criticism: do nothing, say nothing, and be nothing.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q55",
+    "text": "Build your own dreams, or someone else will hire you to build theirs.",
+    "author": "Farrah Gray"
+  },
+  {
+    "id": "q56",
+    "text": "The only thing worse than being blind is having sight but no vision.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q57",
+    "text": "A warm smile is the universal language of kindness.",
+    "author": "William Arthur Ward"
+  },
+  {
+    "id": "q58",
+    "text": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q59",
+    "text": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates"
+  },
+  {
+    "id": "q60",
+    "text": "If you can dream it, you can do it.",
+    "author": "Walt Disney"
+  },
+  {
+    "id": "q61",
+    "text": "Action is the foundational key to all success.",
+    "author": "Pablo Picasso"
+  },
+  {
+    "id": "q62",
+    "text": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "id": "q63",
+    "text": "You must be the change you wish to see in the world.",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "q64",
+    "text": "The standard you walk past, is the standard you accept.",
+    "author": "David Morrison"
+  },
+  {
+    "id": "q65",
+    "text": "In three words I can sum up everything I've learned about life: it goes on.",
+    "author": "Robert Frost"
+  },
+  {
+    "id": "q66",
+    "text": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author": "Oscar Wilde"
+  },
+  {
+    "id": "q67",
+    "text": "Insanity is doing the same thing, over and over again, but expecting different results.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q68",
+    "text": "Good friends, good books, and a sleepy conscience: this is the ideal life.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q69",
+    "text": "Everything has beauty, but not everyone sees it.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q70",
+    "text": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "id": "q71",
+    "text": "Knowledge is power. Information is liberating. Education is the premise of progress.",
+    "author": "Kofi Annan"
+  },
+  {
+    "id": "q72",
+    "text": "The price of greatness is responsibility.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q73",
+    "text": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "id": "q74",
+    "text": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q75",
+    "text": "I would rather die of passion than of boredom.",
+    "author": "Vincent van Gogh"
+  },
+  {
+    "id": "q76",
+    "text": "Knowing yourself is the beginning of all wisdom.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q77",
+    "text": "No legacy is so rich as honesty.",
+    "author": "William Shakespeare"
+  },
+  {
+    "id": "q78",
+    "text": "A champion is defined not by their wins but by how they can recover when they fall.",
+    "author": "Serena Williams"
+  },
+  {
+    "id": "q79",
+    "text": "Change your thoughts and you change your world.",
+    "author": "Norman Vincent Peale"
+  },
+  {
+    "id": "q80",
+    "text": "Simplicity is the ultimate sophistication.",
+    "author": "Clare Boothe Luce"
+  },
+  {
+    "id": "q81",
+    "text": "Creativity is intelligence having fun.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q82",
+    "text": "The power of imagination makes us infinite.",
+    "author": "John Muir"
+  },
+  {
+    "id": "q83",
+    "text": "It is of course extremely simple to be complicated, but very difficult to be simple.",
+    "author": "Georges Braque"
+  },
+  {
+    "id": "q84",
+    "text": "Life is a long lesson in humility.",
+    "author": "James M. Barrie"
+  },
+  {
+    "id": "q85",
+    "text": "All our dreams can come true, if we have the courage to pursue them.",
+    "author": "Walt Disney"
+  },
+  {
+    "id": "q86",
+    "text": "Perfection is not attainable, but if we chase perfection we can catch excellence.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "id": "q87",
+    "text": "Courage is grace under pressure.",
+    "author": "Ernest Hemingway"
+  },
+  {
+    "id": "q88",
+    "text": "You only live once, but if you do it right, once is enough.",
+    "author": "Mae West"
+  },
+  {
+    "id": "q89",
+    "text": "Live in the sunshine, swim the sea, drink the wild air.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q90",
+    "text": "May you live all the days of your life.",
+    "author": "Jonathan Swift"
+  },
+  {
+    "id": "q91",
+    "text": "I don't believe in taking the right decisions. I take decisions and then make them right.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q92",
+    "text": "The biggest risk is not taking any risk. In a world that is changing really quickly, the only strategy that is guaranteed to fail is not taking risks.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q93",
+    "text": "None can destroy iron, but its own rust can! Likewise, none can destroy a person, but their own mindset can.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q94",
+    "text": "Ups and downs in life are very important to keep us going, because a straight line even in an ECG means we are not alive.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q95",
+    "text": "If you want to walk fast, walk alone. But if you want to walk far, walk together.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q96",
+    "text": "Leadership is not about being in charge. It is about taking care of those in your charge.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q97",
+    "text": "Take the stones people throw at you, and use them to build a monument.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q98",
+    "text": "Success is not measured by the position you hold, but by the impact you have on others.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q99",
+    "text": "Never compromise on your values and principles, even if it's the hard way.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q100",
+    "text": "You cannot go through life and let things happen to you. You have to make things happen.",
+    "author": "Ratan Tata"
+  },
+  {
+    "id": "q101",
+    "text": "Love vanquishes time. To lovers, a moment can be eternity, eternity can be the tick of a clock.",
+    "author": "Mary Parrish"
+  },
+  {
+    "id": "q102",
+    "text": "I'm not interested in age. People who tell me their age are silly. You're as old as you feel.",
+    "author": "Elizabeth Arden"
+  },
+  {
+    "id": "q103",
+    "text": "Do not expect the world to look bright, if you habitually wear gray-brown glasses.",
+    "author": "Tomas Eliot"
+  },
+  {
+    "id": "q104",
+    "text": "He that never changes his opinions, never corrects his mistakes, and will never be wiser on the morrow than he is today.",
+    "author": "Tryon Edwards"
+  },
+  {
+    "id": "q105",
+    "text": "To live a pure unselfish life, one must count nothing as ones own in the midst of abundance.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q106",
+    "text": "Be miserable. Or motivate yourself. Whatever has to be done, it's always your choice.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q107",
+    "text": "Limitations live only in our minds. But if we use our imaginations, our possibilities become limitless.",
+    "author": "Jamie Paolinetti"
+  },
+  {
+    "id": "q108",
+    "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison"
+  },
+  {
+    "id": "q109",
+    "text": "Vision without action is a daydream. Action without vision is a nightmare.",
+    "author": "Japanese proverb"
+  },
+  {
+    "id": "q110",
+    "text": "Make the best use of what is in your power, and take the rest as it happens.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q111",
+    "text": "Some people thrive on huge, dramatic change. Some people prefer the slow and steady route. Do what's right for you.",
+    "author": "Julie Morgenstern"
+  },
+  {
+    "id": "q112",
+    "text": "Imagination is the living power and prime agent of all human perception.",
+    "author": "Samuel Taylor Coleridge"
+  },
+  {
+    "id": "q113",
+    "text": "You might well remember that nothing can bring you success but yourself.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q114",
+    "text": "Sunshine is delicious, rain is refreshing, wind braces us up, snow is exhilarating; there is really no such thing as bad weather, only different kinds of good weather.",
+    "author": "John Ruskin"
+  },
+  {
+    "id": "q115",
+    "text": "Our virtues and our failings are inseparable, like force and matter. When they separate, man is no more.",
+    "author": "Nikola Tesla"
+  },
+  {
+    "id": "q116",
+    "text": "To exist is to change, to change is to mature, to mature is to go on creating oneself endlessly.",
+    "author": "Henri Bergson"
+  },
+  {
+    "id": "q117",
+    "text": "No person is your friend who demands your silence, or denies your right to grow.",
+    "author": "Alice Walker"
+  },
+  {
+    "id": "q118",
+    "text": "The thoughts we choose to think are the tools we use to paint the canvas of our lives.",
+    "author": "Louise Hay"
+  },
+  {
+    "id": "q119",
+    "text": "It is better to take many small steps in the right direction than to make a great leap forward only to stumble backward.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q120",
+    "text": "The minute you settle for less than you deserve, you get even less than you settled for.",
+    "author": "Maureen Dowd"
+  },
+  {
+    "id": "q121",
+    "text": "Something opens our wings. Something makes boredom and hurt disappear. Someone fills the cup in front of us: We taste only sacredness.",
+    "author": "Rumi"
+  },
+  {
+    "id": "q122",
+    "text": "Be faithful in small things because it is in them that your strength lies.",
+    "author": "Mother Teresa"
+  },
+  {
+    "id": "q123",
+    "text": "The thought manifests as the word. The word manifests as the deed. The deed develops into habit. And the habit hardens into character.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q124",
+    "text": "We are shaped by our thoughts; we become what we think. When the mind is pure, joy follows like a shadow that never leaves.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q125",
+    "text": "To ensure good health: eat lightly, breathe deeply, live moderately, cultivate cheerfulness, and maintain an interest in life.",
+    "author": "William Londen"
+  },
+  {
+    "id": "q126",
+    "text": "Never do things others can do and will do, if there are things others cannot do or will not do.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "id": "q127",
+    "text": "I will not be concerned at other men is not knowing me;I will be concerned at my own want of ability.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q128",
+    "text": "The greatest way to live with honor in this world is to be what we pretend to be.",
+    "author": "Socrates"
+  },
+  {
+    "id": "q129",
+    "text": "First say to yourself what you would be; and then do what you have to do.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q130",
+    "text": "There are basically two types of people. People who accomplish things, and people who claim to have accomplished things. The first group is less crowded.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q131",
+    "text": "If I could reach up and hold a star for every time you've made me smile, the entire evening sky would be in the palm of my hand.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q132",
+    "text": "Wise men talk because they have something to say; fools, because they have to say something.",
+    "author": "Plato"
+  },
+  {
+    "id": "q133",
+    "text": "The odds of hitting your target go up dramatically when you aim at it.",
+    "author": "Mal Pancoast"
+  },
+  {
+    "id": "q134",
+    "text": "Strength to carry on despite the odds means you have faith in your own abilities and know how.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q135",
+    "text": "The future is completely open, and we are writing it moment to moment.",
+    "author": "Pema Chodron"
+  },
+  {
+    "id": "q136",
+    "text": "Ask yourself the secret of your success. Listen to your answer, and practice it.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q137",
+    "text": "Strength does not come from physical capacity. It comes from an indomitable will.",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "q138",
+    "text": "Do not be too timid and squeamish about your reactions. All life is an experiment. The more experiments you make the better.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q139",
+    "text": "You can complain because roses have thorns, or you can rejoice because thorns have roses.",
+    "author": "Ziggy"
+  },
+  {
+    "id": "q140",
+    "text": "You block your dream when you allow your fear to grow bigger than your faith.",
+    "author": "Mary Morrissey"
+  },
+  {
+    "id": "q141",
+    "text": "Our greatest glory is not in never falling, but in rising every time we fall.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q142",
+    "text": "A leader or a man of action in a crisis almost always acts subconsciously and then thinks of the reasons for his action.",
+    "author": "Jawaharlal Nehru"
+  },
+  {
+    "id": "q143",
+    "text": "Thats the risk you take if you change: that people you've been involved with won't like the new you. But other people who do will come along.",
+    "author": "Lisa Alther"
+  },
+  {
+    "id": "q144",
+    "text": "Kind words can be short and easy to speak, but their echoes are truly endless.",
+    "author": "Mother Teresa"
+  },
+  {
+    "id": "q145",
+    "text": "Good instincts usually tell you what to do long before your head has figured it out.",
+    "author": "Michael Burke"
+  },
+  {
+    "id": "q146",
+    "text": "When it is obvious that the goals cannot be reached, don't adjust the goals, adjust the action steps.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q147",
+    "text": "He who lives in harmony with himself lives in harmony with the universe.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q148",
+    "text": "Good advice is always certain to be ignored, but that's no reason not to give it.",
+    "author": "Agatha Christie"
+  },
+  {
+    "id": "q149",
+    "text": "The exercise of an extraordinary gift is the supremest pleasure in life.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q150",
+    "text": "If you're in a bad situation, don't worry it'll change. If you're in a good situation, don't worry it'll change.",
+    "author": "John Simone"
+  },
+  {
+    "id": "q151",
+    "text": "Kindness in words creates confidence. Kindness in thinking creates profoundness. Kindness in giving creates love.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q152",
+    "text": "A lot of people give up just before theyre about to make it. You know you never know when that next obstacle is going to be the last one.",
+    "author": "Chuck Norris"
+  },
+  {
+    "id": "q153",
+    "text": "All truths are easy to understand once they are discovered; the point is to discover them.",
+    "author": "Galileo Galilei"
+  },
+  {
+    "id": "q154",
+    "text": "Blessed is the man who expects nothing, for he shall never be disappointed.",
+    "author": "Alexander Pope"
+  },
+  {
+    "id": "q155",
+    "text": "You may be deceived if you trust too much, but you will live in torment if you don't trust enough.",
+    "author": "Frank Crane"
+  },
+  {
+    "id": "q156",
+    "text": "The universe is transformation; our life is what our thoughts make it.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q157",
+    "text": "Mind is everything: muscle, pieces of rubber. All that I am, I am because of my mind.",
+    "author": "Paavo Nurmi"
+  },
+  {
+    "id": "q158",
+    "text": "Never be afraid to try, remember... Amateurs built the ark, Professionals built the Titanic.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q159",
+    "text": "Don't focus on making the right decision, focus on making the decision the right one.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q160",
+    "text": "The only thing to do with good advice is to pass it on. It is never of any use to oneself.",
+    "author": "Oscar Wilde"
+  },
+  {
+    "id": "q161",
+    "text": "You are always free to change your mind and choose a different future, or a different past.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q162",
+    "text": "If you love someone, set them free. If they come back they're yours; if they don't they never were.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q163",
+    "text": "Those who dream by day are cognizant of many things which escape those who dream only by night.",
+    "author": "Edgar Allan Poe"
+  },
+  {
+    "id": "q164",
+    "text": "Those who are blessed with the most talent don't necessarily outperform everyone else. It's the people with follow-through who excel.",
+    "author": "Mary Kay Ash"
+  },
+  {
+    "id": "q165",
+    "text": "The best and most beautiful things in the world cannot be seen, nor touched... but are felt in the heart.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q166",
+    "text": "Human beings, who are almost unique in having the ability to learn from the experience of others, are also remarkable for their apparent disinclination to do so.",
+    "author": "Douglas Adams"
+  },
+  {
+    "id": "q167",
+    "text": "Iron rusts from disuse; water loses its purity from stagnation... even so does inaction sap the vigour of the mind.",
+    "author": "Leonardo da Vinci"
+  },
+  {
+    "id": "q168",
+    "text": "Responsibility is not inherited, it is a choice that everyone needs to make at some point in their life.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q169",
+    "text": "Age does not protect you from love. But love, to some extent, protects you from age.",
+    "author": "Anais Nin"
+  },
+  {
+    "id": "q170",
+    "text": "We must be as courteous to a man as we are to a picture, which we are willing to give the advantage of a good light.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q171",
+    "text": "It is not only for what we do that we are held responsible, but also for what we do not do.",
+    "author": "Moliere"
+  },
+  {
+    "id": "q172",
+    "text": "If you lose today, win tomorrow. In this never-ending spirit of challenge is the heart of a victor.",
+    "author": "Daisaku Ikeda"
+  },
+  {
+    "id": "q173",
+    "text": "The personal life deeply lived always expands into truths beyond itself.",
+    "author": "Anais Nin"
+  },
+  {
+    "id": "q174",
+    "text": "At the center of your being you have the answer; you know who you are and you know what you want.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q175",
+    "text": "You are important enough to ask and you are blessed enough to receive back.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q176",
+    "text": "There is no scarcity of opportunity to make a living at what you love; theres only scarcity of resolve to make it happen.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q177",
+    "text": "The winner ain't the one with the fastest car it's the one who refuses to lose.",
+    "author": "Dale Earnhardt"
+  },
+  {
+    "id": "q178",
+    "text": "Kindness is more important than wisdom, and the recognition of this is the beginning of wisdom.",
+    "author": "Theodore Rubin"
+  },
+  {
+    "id": "q179",
+    "text": "If you let go a little, you will have a little peace. If you let go a lot, you will have a lot of peace.",
+    "author": "Ajahn Chah"
+  },
+  {
+    "id": "q180",
+    "text": "To give hope to someone occurs when you teach them how to use the tools to do it for themselves.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q181",
+    "text": "Trust your hunches. They're usually based on facts filed away just below the conscious level.",
+    "author": "Joyce Brothers"
+  },
+  {
+    "id": "q182",
+    "text": "Notice that the stiffest tree is most easily cracked, while the bamboo or willow survives by bending with the wind.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q183",
+    "text": "Creativity comes from trust. Trust your instincts. And never hope more than you work.",
+    "author": "Rita Mae Brown"
+  },
+  {
+    "id": "q184",
+    "text": "To be aware of a single shortcoming in oneself is more useful than to be aware of a thousand in someone else.",
+    "author": "Tenzin Gyatso"
+  },
+  {
+    "id": "q185",
+    "text": "You, yourself, as much as anybody in the entire universe, deserve your love and affection.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q186",
+    "text": "Consider that not only do negative thoughts and emotions destroy our experience of peace, they also undermine our health.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q187",
+    "text": "The biggest adventure you can ever take is to live the life of your dreams.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q188",
+    "text": "Reviewing what you have learned and learning anew, you are fit to be a teacher.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q189",
+    "text": "The first step to getting the things you want out of life is this: decide what you want.",
+    "author": "Ben Stein"
+  },
+  {
+    "id": "q190",
+    "text": "Don't leave a stone unturned. It's always something, to know you have done the most you could.",
+    "author": "Charles Dickens"
+  },
+  {
+    "id": "q191",
+    "text": "All the great performers I have worked with are fuelled by a personal dream.",
+    "author": "John Eliot"
+  },
+  {
+    "id": "q192",
+    "text": "If one way be better than another, that you may be sure is natures way.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q193",
+    "text": "Don't frown because you never know who is falling in love with your smile.",
+    "author": "Sinvyest Tan"
+  },
+  {
+    "id": "q194",
+    "text": "The least movement is of importance to all nature. The entire ocean is affected by a pebble.",
+    "author": "Blaise Pascal"
+  },
+  {
+    "id": "q195",
+    "text": "Bold is not the act of foolishness but the attribute and inner strength to act when others will not so as to move forward not backward.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q196",
+    "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q197",
+    "text": "We all have problems. The way we solve them is what makes us different.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q198",
+    "text": "Being right is highly overrated. Even a stopped clock is right twice a day.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q199",
+    "text": "I don't believe in failure. It's not failure if you enjoyed the process.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q200",
+    "text": "A life spent making mistakes is not only more honourable but more useful than a life spent in doing nothing.",
+    "author": "Bernard Shaw"
+  },
+  {
+    "id": "q201",
+    "text": "If you would take, you must first give, this is the beginning of intelligence.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q202",
+    "text": "A true friend is the most precious of all possessions and the one we take the least thought about acquiring.",
+    "author": "Francois de La Rochefoucauld"
+  },
+  {
+    "id": "q203",
+    "text": "What separates the winners from the losers is how a person reacts to each new twist of fate.",
+    "author": "Donald Trump"
+  },
+  {
+    "id": "q204",
+    "text": "Ability is what you're capable of doing. Motivation determines what you do.Attitude determines how well you do it.",
+    "author": "Lou Holtz"
+  },
+  {
+    "id": "q205",
+    "text": "Happiness is not in the mere possession of money; it lies in the joy of achievement, in the thrill of creative effort.",
+    "author": "Franklin Roosevelt"
+  },
+  {
+    "id": "q206",
+    "text": "One needs something to believe in, something for which one can have whole-hearted enthusiasm. One needs to feel that ones life has meaning, that one is needed in this world.",
+    "author": "Hannah Senesh"
+  },
+  {
+    "id": "q207",
+    "text": "The superior man acts before he speaks, and afterwards speaks according to his action.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q208",
+    "text": "Imagination is not a talent of some men but is the health of every man.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q209",
+    "text": "In the end we retain from our studies only that which we practically apply.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q210",
+    "text": "Don't fear failure so much that you refuse to try new things. The saddest summary of life contains three descriptions: could have, might have, and should have.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q211",
+    "text": "Constant kindness can accomplish much. As the sun makes ice melt, kindness causes misunderstanding, mistrust, and hostility to evaporate.",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": "q212",
+    "text": "Here is one quality that one must possess to win, and that is definiteness of purpose, the knowledge of what one wants, and a burning desire to possess it.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q213",
+    "text": "Wisdom is the reward you get for a lifetime of listening when you'd have preferred to talk.",
+    "author": "Doug Larson"
+  },
+  {
+    "id": "q214",
+    "text": "The key to transforming our hearts and minds is to have an understanding of how our thoughts and emotions work.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q215",
+    "text": "You can never cross the ocean unless you have the courage to lose sight of the shore.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q216",
+    "text": "Peace of mind is not the absence of conflict from life, but the ability to cope with it.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q217",
+    "text": "When you see a good person, think of becoming like him. When you see someone not so good, reflect on your own weak points.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q218",
+    "text": "Action may not always bring happiness; but there is no happiness without action.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q219",
+    "text": "Focusing your life solely on making a buck shows a poverty of ambition. It asks too little of yourself. And it will leave you unfulfilled.",
+    "author": "Barack Obama"
+  },
+  {
+    "id": "q220",
+    "text": "We cannot change our memories, but we can change their meaning and the power they have over us.",
+    "author": "David Seamans"
+  },
+  {
+    "id": "q221",
+    "text": "Using the power of decision gives you the capacity to get past any excuse to change any and every part of your life in an instant.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q222",
+    "text": "You cannot step twice into the same river, for other waters are continually flowing in.",
+    "author": "Heraclitus"
+  },
+  {
+    "id": "q223",
+    "text": "It is on our failures that we base a new and different and better success.",
+    "author": "Havelock Ellis"
+  },
+  {
+    "id": "q224",
+    "text": "If you accept the expectations of others, especially negative ones, then you never will change the outcome.",
+    "author": "Michael Jordan"
+  },
+  {
+    "id": "q225",
+    "text": "What do we live for, if it is not to make life less difficult for each other?",
+    "author": "George Eliot"
+  },
+  {
+    "id": "q226",
+    "text": "Neither a lofty degree of intelligence nor imagination nor both together go to the making of genius. Love, love, love, that is the soul of genius.",
+    "author": "Wolfgang Amadeus Mozart"
+  },
+  {
+    "id": "q227",
+    "text": "The greatest way to live with honour in this world is to be what we pretend to be.",
+    "author": "Socrates"
+  },
+  {
+    "id": "q228",
+    "text": "First comes thought; then organization of that thought, into ideas and plans; then transformation of those plans into reality. The beginning, as you will observe, is in your imagination.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q229",
+    "text": "I think you can have moderate success by copying something else, but if you really want to knock it out of the park, you have to do something different and take chances.",
+    "author": "Lee Womack"
+  },
+  {
+    "id": "q230",
+    "text": "Let me tell you the secret that has led me to my goal: my strength lies solely in my tenacity.",
+    "author": "Louis Pasteur"
+  },
+  {
+    "id": "q231",
+    "text": "There are only two mistakes one can make along the road to truth; not going all the way, and not starting.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q232",
+    "text": "Never regret. If it's good, it's wonderful. If it's bad, it's experience.",
+    "author": "Victoria Holt"
+  },
+  {
+    "id": "q233",
+    "text": "To choose what is difficult all ones days, as if it were easy, that is faith.",
+    "author": "W. H. Auden"
+  },
+  {
+    "id": "q234",
+    "text": "Learn to listen. Opportunity could be knocking at your door very softly.",
+    "author": "Frank Tyger"
+  },
+  {
+    "id": "q235",
+    "text": "Happiness cannot be travelled to, owned, earned, worn or consumed. Happiness is the spiritual experience of living every minute with love, grace and gratitude.",
+    "author": "Denis Waitley"
+  },
+  {
+    "id": "q236",
+    "text": "There surely is in human nature an inherent propensity to extract all the good out of all the evil.",
+    "author": "Benjamin Haydon"
+  },
+  {
+    "id": "q237",
+    "text": "The power of intuitive understanding will protect you from harm until the end of your days.",
+    "author": "Laozi"
+  },
+  {
+    "id": "q238",
+    "text": "You will not be punished for your anger, you will be punished by your anger.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q239",
+    "text": "Your work is to discover your work and then with all your heart to give yourself to it.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q240",
+    "text": "I have an everyday religion that works for me. Love yourself first, and everything else falls into line.",
+    "author": "Lucille Ball"
+  },
+  {
+    "id": "q241",
+    "text": "There is nothing so useless as doing efficiently that which should not be done at all.",
+    "author": "Peter Drucker"
+  },
+  {
+    "id": "q242",
+    "text": "Peace cannot be kept by force. It can only be achieved by understanding.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q243",
+    "text": "These days people seek knowledge, not wisdom. Knowledge is of the past, wisdom is of the future.",
+    "author": "Vernon Cooper"
+  },
+  {
+    "id": "q244",
+    "text": "Do not overrate what you have received, nor envy others. He who envies others does not obtain peace of mind.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q245",
+    "text": "An optimist is a person who sees a green light everywhere, while the pessimist sees only the red spotlight... The truly wise person is colour-blind.",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": "q246",
+    "text": "Nothing could be worse than the fear that one had given up too soon, and left one unexpended effort that might have saved the world.",
+    "author": "Jane Addams"
+  },
+  {
+    "id": "q247",
+    "text": "The height of your accomplishments will equal the depth of your convictions.",
+    "author": "William Scolavino"
+  },
+  {
+    "id": "q248",
+    "text": "A successful person is one who can lay a firm foundation with the bricks that others throw at him or her.",
+    "author": "David Brinkley"
+  },
+  {
+    "id": "q249",
+    "text": "Id rather regret the things that I have done than the things that I have not done.",
+    "author": "Lucille Ball"
+  },
+  {
+    "id": "q250",
+    "text": "When you begin to touch your heart or let your heart be touched, you begin to discover that it's bottomless.",
+    "author": "Pema Chodron"
+  },
+  {
+    "id": "q251",
+    "text": "The person born with a talent they are meant to use will find their greatest happiness in using it.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q252",
+    "text": "A man may fulfil the object of his existence by asking a question he cannot answer, and attempting a task he cannot achieve.",
+    "author": "Oliver Holmes"
+  },
+  {
+    "id": "q253",
+    "text": "Winners have simply formed the habit of doing things losers don't like to do.",
+    "author": "Albert Gray"
+  },
+  {
+    "id": "q254",
+    "text": "I have always thought the actions of men the best interpreters of their thoughts.",
+    "author": "John Locke"
+  },
+  {
+    "id": "q255",
+    "text": "Can miles truly separate you from friends... If you want to be with someone you love, aren't you already there?",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q256",
+    "text": "With the realization of ones own potential and self-confidence in ones ability, one can build a better world.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q257",
+    "text": "Let us resolve to be masters, not the victims, of our history, controlling our own destiny without giving way to blind suspicions and emotions.",
+    "author": "John Kennedy"
+  },
+  {
+    "id": "q258",
+    "text": "The most decisive actions of our life... are most often unconsidered actions.",
+    "author": "Andr� Gide"
+  },
+  {
+    "id": "q259",
+    "text": "Happiness does not come about only due to external circumstances; it mainly derives from inner attitudes.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q260",
+    "text": "The road leading to a goal does not separate you from the destination; it is essentially a part of it.",
+    "author": "Charles DeLint"
+  },
+  {
+    "id": "q261",
+    "text": "We should all be thankful for those people who rekindle the inner spirit.",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": "q262",
+    "text": "Difficulties are meant to rouse, not discourage. The human spirit is to grow strong by conflict.",
+    "author": "William Channing"
+  },
+  {
+    "id": "q263",
+    "text": "Take no thought of who is right or wrong or who is better than. Be not for or against.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q264",
+    "text": "Do not be embarrassed by your mistakes. Nothing can teach us better than our understanding of them. This is one of the best ways of self-education.",
+    "author": "Thomas Carlyle"
+  },
+  {
+    "id": "q265",
+    "text": "Although there may be tragedy in your life, there's always a possibility to triumph. It doesn't matter who you are, where you come from. The ability to triumph begins with you. Always.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q266",
+    "text": "An invasion of armies can be resisted, but not an idea whose time has come.",
+    "author": "Victor Hugo"
+  },
+  {
+    "id": "q267",
+    "text": "Before you put on a frown, make absolutely sure there are no smiles available.",
+    "author": "Jim Beggs"
+  },
+  {
+    "id": "q268",
+    "text": "Though no one can go back and make a brand new start, anyone can start from not and make a brand new ending.",
+    "author": "Carl Bard"
+  },
+  {
+    "id": "q269",
+    "text": "Trust only movement. Life happens at the level of events, not of words. Trust movement.",
+    "author": "Alfred Adler"
+  },
+  {
+    "id": "q270",
+    "text": "I think somehow we learn who we really are and then live with that decision.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q271",
+    "text": "Many of life's failures are people who did not realize how close they were to success when they gave up.",
+    "author": "Thomas Edison"
+  },
+  {
+    "id": "q272",
+    "text": "The Creator has not given you a longing to do that which you have no ability to do.",
+    "author": "Orison Marden"
+  },
+  {
+    "id": "q273",
+    "text": "Everything you are against weakens you. Everything you are for empowers you.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q274",
+    "text": "Until you make peace with who you are, you'll never be content with what you have.",
+    "author": "Doris Mortman"
+  },
+  {
+    "id": "q275",
+    "text": "Let us always meet each other with smile, for the smile is the beginning of love.",
+    "author": "Mother Teresa"
+  },
+  {
+    "id": "q276",
+    "text": "Adversity isn't set against you to fail; adversity is a way to build your character so that you can succeed over and over again through perseverance.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q277",
+    "text": "Don't miss all the beautiful colors of the rainbow looking for that pot of gold.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q278",
+    "text": "Life is not measured by the breaths we take, but by the moments that take our breath.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q279",
+    "text": "Sadness may be part of life but there is no need to let it dominate your entire life.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q280",
+    "text": "The person who makes a success of living is the one who see his goal steadily and aims for it unswervingly. That is dedication.",
+    "author": "Cecil B. DeMille"
+  },
+  {
+    "id": "q281",
+    "text": "Good timber does not grow with ease; the stronger the wind, the stronger the trees.",
+    "author": "J. Willard Marriott"
+  },
+  {
+    "id": "q282",
+    "text": "If you don't design your own life plan, chances are you'll fall into someone else's plan. And guess what they have planned for you? Not much.",
+    "author": "Jim Rohn"
+  },
+  {
+    "id": "q283",
+    "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q284",
+    "text": "The highest stage in moral ure at which we can arrive is when we recognize that we ought to control our thoughts.",
+    "author": "Charles Darwin"
+  },
+  {
+    "id": "q285",
+    "text": "Setting an example is not the main means of influencing another, it is the only means.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q286",
+    "text": "Always bear in mind that your own resolution to succeed is more important than any one thing.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "q287",
+    "text": "Let go of your attachment to being right, and suddenly your mind is more open. You're able to benefit from the unique viewpoints of others, without being crippled by your own judgement.",
+    "author": "Ralph Marston"
+  },
+  {
+    "id": "q288",
+    "text": "Friends are those rare people who ask how we are and then wait to hear the answer.",
+    "author": "Ed Cunningham"
+  },
+  {
+    "id": "q289",
+    "text": "Imagination is more important than knowledge. For while knowledge defines all we currently know and understand, imagination points to all we might yet discover and create.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q290",
+    "text": "Happiness is when what you think, what you say, and what you do are in harmony.",
+    "author": "Mohandas Gandhi"
+  },
+  {
+    "id": "q291",
+    "text": "Each misfortune you encounter will carry in it the seed of tomorrows good luck.",
+    "author": "Og Mandino"
+  },
+  {
+    "id": "q292",
+    "text": "Keep silence for the most part, and speak only when you must, and then briefly.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q293",
+    "text": "Ignorant men don't know what good they hold in their hands until they've flung it away.",
+    "author": "Sophocles"
+  },
+  {
+    "id": "q294",
+    "text": "Before you can inspire with emotion, you must be swamped with it yourself. Before you can move their tears, your own must flow. To convince them, you must yourself believe.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q295",
+    "text": "Progress always involves risks. You can't steal second base and keep your foot on first.",
+    "author": "Frederick Wilcox"
+  },
+  {
+    "id": "q296",
+    "text": "The world is round and the place which may seem like the end may also be the beginning.",
+    "author": "Ivy Baker Priest"
+  },
+  {
+    "id": "q297",
+    "text": "With courage you will dare to take risks, have the strength to be compassionate, and the wisdom to be humble. Courage is the foundation of integrity.",
+    "author": "Keshavan Nair"
+  },
+  {
+    "id": "q298",
+    "text": "Men in general judge more from appearances than from reality. All men have eyes, but few have the gift of penetration.",
+    "author": "Niccolo Machiavelli"
+  },
+  {
+    "id": "q299",
+    "text": "I am like a falling star who has finally found her place next to another in a lovely constellation, where we will sparkle in the heavens forever.",
+    "author": "Amy Tan"
+  },
+  {
+    "id": "q300",
+    "text": "To fly as fast as thought, you must begin by knowing that you have already arrived.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q301",
+    "text": "When we quit thinking primarily about ourselves and our own self-preservation, we undergo a truly heroic transformation of consciousness.",
+    "author": "Joseph Campbell"
+  },
+  {
+    "id": "q302",
+    "text": "The cosmos is neither moral or immoral; only people are. He who would move the world must first move himself.",
+    "author": "Edward Ericson"
+  },
+  {
+    "id": "q303",
+    "text": "Through perseverance many people win success out of what seemed destined to be certain failure.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q304",
+    "text": "Nothing is so strong as gentleness. Nothing is so gentle as real strength.",
+    "author": "Frances de Sales"
+  },
+  {
+    "id": "q305",
+    "text": "You can be what you want to be. You have the power within and we will help you always.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q306",
+    "text": "Judge nothing, you will be happy. Forgive everything, you will be happier. Love everything, you will be happiest.",
+    "author": "Sri Chinmoy"
+  },
+  {
+    "id": "q307",
+    "text": "Courage is not the absence of fear, but simply moving on with dignity despite that fear.",
+    "author": "Pat Riley"
+  },
+  {
+    "id": "q308",
+    "text": "Life's challenges are not supposed to paralyse you, they're supposed to help you discover who you are.",
+    "author": "Bernice Reagon"
+  },
+  {
+    "id": "q309",
+    "text": "Beware of missing chances; otherwise it may be altogether too late some day.",
+    "author": "Franz Liszt"
+  },
+  {
+    "id": "q310",
+    "text": "Knowing your own darkness is the best method for dealing with the darknesses of other people.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q311",
+    "text": "Don't be dismayed by good-byes. A farewell is necessary before you can meet again. And meeting again, after moments or lifetimes, is certain for those who are friends.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q312",
+    "text": "Courage is what it takes to stand up and speak; courage is also what it takes to sit down and listen.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q313",
+    "text": "If you think you can, you can. And if you think you can't, you're right.",
+    "author": "Henry Ford"
+  },
+  {
+    "id": "q314",
+    "text": "If your actions inspire others to dream more, learn more, do more and become more, you are a leader.",
+    "author": "John Quincy Adams"
+  },
+  {
+    "id": "q315",
+    "text": "Let yourself be silently drawn by the stronger pull of what you really love.",
+    "author": "Rumi"
+  },
+  {
+    "id": "q316",
+    "text": "People take different roads seeking fulfilment and happiness. Just because theyre not on your road doesn't mean they've gotten lost.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q317",
+    "text": "No pessimist ever discovered the secrets of the stars, or sailed to an uncharted land, or opened a new heaven to the human spirit.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q318",
+    "text": "Wit lies in recognizing the resemblance among things which differ and the difference between things which are alike.",
+    "author": "Madame de Stael"
+  },
+  {
+    "id": "q319",
+    "text": "Sometimes the cards we are dealt are not always fair. However you must keep smiling and moving on.",
+    "author": "Tom Jackson"
+  },
+  {
+    "id": "q320",
+    "text": "To keep the body in good health is a duty... otherwise we shall not be able to keep our mind strong and clear.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q321",
+    "text": "The steeper the mountain the harder the climb the better the view from the finishing line",
+    "author": "Unknown"
+  },
+  {
+    "id": "q322",
+    "text": "Life is a succession of lessons, which must be lived to be understood.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q323",
+    "text": "Enjoy the little things, for one day you may look back and realize they were the big things.",
+    "author": "Robert Brault"
+  },
+  {
+    "id": "q324",
+    "text": "For every failure, there's an alternative course of action. You just have to find it. When you come to a roadblock, take a detour.",
+    "author": "Mary Kay Ash"
+  },
+  {
+    "id": "q325",
+    "text": "You may only be someone in the world, but to someone else, you may be the world.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q326",
+    "text": "Change is the law of life. And those who look only to the past or present are certain to miss the future.",
+    "author": "John Kennedy"
+  },
+  {
+    "id": "q327",
+    "text": "To change ones life, start immediately, do it flamboyantly, no exceptions.",
+    "author": "William James"
+  },
+  {
+    "id": "q328",
+    "text": "Try not to become a man of success but rather try to become a man of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q329",
+    "text": "To be thoughtful and kind only takes a few seconds compared to the timeless hurt caused by one rude gesture.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q330",
+    "text": "Holding on to anger is like grasping a hot coal with the intent of throwing it at someone else; you are the one who gets burned.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q331",
+    "text": "Setting goals is the first step in turning the invisible into the visible.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q332",
+    "text": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q333",
+    "text": "Happiness mainly comes from our own attitude, rather than from external factors.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q334",
+    "text": "When you are offended at any man's fault, turn to yourself and study your own failings. Then you will forget your anger.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q335",
+    "text": "They say that time changes things, but you actually have to change them yourself.",
+    "author": "Andy Warhol"
+  },
+  {
+    "id": "q336",
+    "text": "Forget about all the reasons why something may not work. You only need to find one good reason why it will.",
+    "author": "Robert Anthony"
+  },
+  {
+    "id": "q337",
+    "text": "The only real failure in life is not to be true to the best one knows.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q338",
+    "text": "Never say there is nothing beautiful in the world any more. There is always something to make you wonder in the shape of a tree, the trembling of a leaf.",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": "q339",
+    "text": "You cannot make yourself feel something you do not feel, but you can make yourself do right in spite of your feelings.",
+    "author": "Pearl Buck"
+  },
+  {
+    "id": "q340",
+    "text": "I find hope in the darkest of days, and focus in the brightest. I do not judge the universe.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q341",
+    "text": "On every thorn, delightful wisdom grows, In every rill a sweet instruction flows.",
+    "author": "Edward Young"
+  },
+  {
+    "id": "q342",
+    "text": "How wonderful that we have met with a paradox. Now we have some hope of making progress.",
+    "author": "Niels Bohr"
+  },
+  {
+    "id": "q343",
+    "text": "Life is so constructed that an event does not, cannot, will not, match the expectation.",
+    "author": "Charlotte Bronte"
+  },
+  {
+    "id": "q344",
+    "text": "If we could see the miracle of a single flower clearly, our whole life would change.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q345",
+    "text": "The spirit, the will to win, and the will to excel, are the things that endure. These qualities are so much more important than the events that occur.",
+    "author": "Vincent Lombardi"
+  },
+  {
+    "id": "q346",
+    "text": "Never tell a young person that anything cannot be done. God may have been waiting centuries for someone ignorant enough of the impossible to do that very thing.",
+    "author": "John Holmes"
+  },
+  {
+    "id": "q347",
+    "text": "The greatest discovery of our generation is that human beings can alter their lives by altering their attitudes of mind. As you think, so shall you be.",
+    "author": "William James"
+  },
+  {
+    "id": "q348",
+    "text": "Those who try to do something and fail are infinitely better than those who try nothing and succeed.",
+    "author": "Lloyd Jones"
+  },
+  {
+    "id": "q349",
+    "text": "Aim for success, not perfection. Never give up your right to be wrong, because then you will lose the ability to learn new things and move forward with your life.",
+    "author": "Dr. David M. Burns"
+  },
+  {
+    "id": "q350",
+    "text": "The only difference between your abilities and others is the ability to put yourself in their shoes and actually try.",
+    "author": "Leonardo Ruiz"
+  },
+  {
+    "id": "q351",
+    "text": "Never apologize for showing feeling. When you do so, you apologize for truth.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q352",
+    "text": "A life spent making mistakes is not only more honourable, but more useful than a life spent doing nothing.",
+    "author": "George Bernard Shaw"
+  },
+  {
+    "id": "q353",
+    "text": "There is nothing like returning to a place that remains unchanged to find the ways in which you yourself have altered.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "q354",
+    "text": "Life is like riding a bicycle. To keep your balance you must keep moving.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q355",
+    "text": "The conditions of conquest are always easy. We have but to toil awhile, endure awhile, believe always, and never turn back.",
+    "author": "Seneca"
+  },
+  {
+    "id": "q356",
+    "text": "A friend is someone who understands your past, believes in your future, and accepts you just the way you are.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q357",
+    "text": "It is not so important to know everything as to appreciate what we learn.",
+    "author": "Hannah More"
+  },
+  {
+    "id": "q358",
+    "text": "We all live with the objective of being happy; our lives are all different and yet the same.",
+    "author": "Anne Frank"
+  },
+  {
+    "id": "q359",
+    "text": "The beginning of wisdom is found in doubting; by doubting we come to the question, and by seeking we may come upon the truth.",
+    "author": "Pierre Abelard"
+  },
+  {
+    "id": "q360",
+    "text": "Patience and perseverance have a magical effect before which difficulties disappear and obstacles vanish.",
+    "author": "John Adams"
+  },
+  {
+    "id": "q361",
+    "text": "There are two primary choices in life: to accept conditions as they exist, or accept responsibility for changing them.",
+    "author": "Denis Waitley"
+  },
+  {
+    "id": "q362",
+    "text": "People who say it cannot be done should not interrupt those who are doing it.",
+    "author": "Chinese proverb"
+  },
+  {
+    "id": "q363",
+    "text": "People of mediocre ability sometimes achieve outstanding success because they don't know when to quit. Most men succeed because they are determined to.",
+    "author": "George Allen"
+  },
+  {
+    "id": "q364",
+    "text": "While we try to teach our children all about life, our children teach us what life is all about.",
+    "author": "Angela Schwindt"
+  },
+  {
+    "id": "q365",
+    "text": "I believe that we are solely responsible for our choices, and we have to accept the consequences of every deed, word, and thought throughout our lifetime.",
+    "author": "Elisabeth Kubler-Ross"
+  },
+  {
+    "id": "q366",
+    "text": "I don't believe in failure. It is not failure if you enjoyed the process.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q367",
+    "text": "We can only be said to be alive in those moments when our hearts are conscious of our treasures.",
+    "author": "Thornton Wilder"
+  },
+  {
+    "id": "q368",
+    "text": "You cannot find yourself by going into the past. You can find yourself by coming into the present.",
+    "author": "Eckhart Tolle"
+  },
+  {
+    "id": "q369",
+    "text": "With every experience, you alone are painting your own canvas, thought by thought, choice by choice.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q370",
+    "text": "Everything that happens happens as it should, and if you observe carefully, you will find this to be so.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q371",
+    "text": "A lot of times people look at the negative side of what they feel they can't do. I always look on the positive side of what I can do.",
+    "author": "Chuck Norris"
+  },
+  {
+    "id": "q372",
+    "text": "Nothing is predestined: The obstacles of your past can become the gateways that lead to new beginnings.",
+    "author": "Ralph Blum"
+  },
+  {
+    "id": "q373",
+    "text": "Someone remembers, someone cares; your name is whispered in someone's prayers.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q374",
+    "text": "Edison failed 10,000 times before he made the electric light. Do not be discouraged if you fail a few times.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q375",
+    "text": "I have just three things to teach: simplicity, patience, compassion. These three are your greatest treasures.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q376",
+    "text": "If you want things to be different, perhaps the answer is to become different yourself.",
+    "author": "Norman Peale"
+  },
+  {
+    "id": "q377",
+    "text": "Nothing is softer or more flexible than water, yet nothing can resist it.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q378",
+    "text": "If one is estranged from oneself, then one is estranged from others too. If one is out of touch with oneself, then one cannot touch others.",
+    "author": "Anne Lindbergh"
+  },
+  {
+    "id": "q379",
+    "text": "Be not afraid of greatness: some are born great, some achieve greatness, and some have greatness thrust upon them.",
+    "author": "William Shakespeare"
+  },
+  {
+    "id": "q380",
+    "text": "Don't believe what your eyes are telling you. All they show is limitation. Look with your understanding, find out what you already know, and you'll see the way to fly.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q381",
+    "text": "It is difficult to achieve a spirit of genuine cooperation as long as people remain indifferent to the feelings and happiness of others.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q382",
+    "text": "There are two ways to slide easily through life: to believe everything or to doubt everything; both ways save us from thinking.",
+    "author": "Alfred Korzybski"
+  },
+  {
+    "id": "q383",
+    "text": "Meditation brings wisdom; lack of mediation leaves ignorance. Know well what leads you forward and what hold you back, and choose the path that leads to wisdom.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q384",
+    "text": "Every great advance in science has issued from a new audacity of the imagination.",
+    "author": "John Dewey"
+  },
+  {
+    "id": "q385",
+    "text": "One who is too insistent on his own views, finds few to agree with him.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q386",
+    "text": "Only through our connectedness to others can we really know and enhance the self. And only through working on the self can we begin to enhance our connectedness to others.",
+    "author": "Harriet Lerner"
+  },
+  {
+    "id": "q387",
+    "text": "An invincible determination can accomplish almost anything and in this lies the great distinction between great men and little men.",
+    "author": "Thomas Fuller"
+  },
+  {
+    "id": "q388",
+    "text": "The art of progress is to preserve order amid change, and to preserve change amid order.",
+    "author": "Alfred Whitehead"
+  },
+  {
+    "id": "q389",
+    "text": "Adversity has the effect of eliciting talents, which in prosperous circumstances would have lain dormant.",
+    "author": "Horace"
+  },
+  {
+    "id": "q390",
+    "text": "If you are going to achieve excellence in big things, you develop the habit in little matters. Excellence is not an exception, it is a prevailing attitude.",
+    "author": "Colin Powell"
+  },
+  {
+    "id": "q391",
+    "text": "The most dangerous way to lose time is not to spend it having fun, but to spend it doing fake work. When you spend time having fun, you know you're being self-indulgent.",
+    "author": "Paul Graham"
+  },
+  {
+    "id": "q392",
+    "text": "Simply put, you believer that things or people make you unhappy, but this is not accurate. You make yourself unhappy.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q393",
+    "text": "Efficiency is doing things right; effectiveness is doing the right things.",
+    "author": "Peter Drucker"
+  },
+  {
+    "id": "q394",
+    "text": "The greatest danger for most of us is not that our aim is too high and we miss it, but that it is too low and we reach it.",
+    "author": "Michelangelo"
+  },
+  {
+    "id": "q395",
+    "text": "It is very easy to forgive others their mistakes; it takes more grit to forgive them for having witnessed your own.",
+    "author": "Jessamyn West"
+  },
+  {
+    "id": "q396",
+    "text": "All perceiving is also thinking, all reasoning is also intuition, all observation is also invention.",
+    "author": "Rudolf Arnheim"
+  },
+  {
+    "id": "q397",
+    "text": "Try not to become a man of success, but rather try to become a man of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q398",
+    "text": "There is no duty we so underrate as the duty of being happy. By being happy we sow anonymous benefits upon the world.",
+    "author": "Robert Louis Stevenson"
+  },
+  {
+    "id": "q399",
+    "text": "The place to improve the world is first in one's own heart and head and hands.",
+    "author": "Robert M. Pirsig"
+  },
+  {
+    "id": "q400",
+    "text": "One must be fond of people and trust them if one is not to make a mess of life.",
+    "author": "E. M. Forster"
+  },
+  {
+    "id": "q401",
+    "text": "Your work is to discover your world and then with all your heart give yourself to it.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q402",
+    "text": "The best thing about the future is that it only comes one day at a time.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "q403",
+    "text": "What matters is the value we've created in our lives, the people we've made happy and how much we've grown as people.",
+    "author": "Daisaku Ikeda"
+  },
+  {
+    "id": "q404",
+    "text": "If you'll not settle for anything less than your best, you will be amazed at what you can accomplish in your lives.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "id": "q405",
+    "text": "Dreams come true. Without that possibility, nature would not incite us to have them.",
+    "author": "John Updike"
+  },
+  {
+    "id": "q406",
+    "text": "You're not obligated to win. You're obligated to keep trying to do the best you can every day.",
+    "author": "Marian Edelman"
+  },
+  {
+    "id": "q407",
+    "text": "When you discover your mission, you will feel its demand. It will fill you with enthusiasm and a burning desire to get to work on it.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "id": "q408",
+    "text": "There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q409",
+    "text": "Time is not a measure the length of a day or month or year but more a measure of what you have accomplished.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q410",
+    "text": "You cannot change anything in your life with intention alone, which can become a watered-down, occasional hope that you'll get to tomorrow. Intention without action is useless.",
+    "author": "Caroline Myss"
+  },
+  {
+    "id": "q411",
+    "text": "It is never too late. Even if you are going to die tomorrow, keep yourself straight and clear and be a happy human being today.",
+    "author": "Lama Yeshe"
+  },
+  {
+    "id": "q412",
+    "text": "Most great people have attained their greatest success just one step beyond their greatest failure.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q413",
+    "text": "Bodily exercise, when compulsory, does no harm to the body; but knowledge which is acquired under compulsion obtains no hold on the mind.",
+    "author": "Plato"
+  },
+  {
+    "id": "q414",
+    "text": "Snowflakes are one of natures most fragile things, but just look what they can do when they stick together.",
+    "author": "Vista Kelly"
+  },
+  {
+    "id": "q415",
+    "text": "Friendship with oneself is all important because without it one cannot be friends with anybody else in the world.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q416",
+    "text": "Prejudice is a burden that confuses the past, threatens the future and renders the present inaccessible.",
+    "author": "Maya Angelou"
+  },
+  {
+    "id": "q417",
+    "text": "Doing what you love is the cornerstone of having abundance in your life.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q418",
+    "text": "Without passion man is a mere latent force and possibility, like the flint which awaits the shock of the iron before it can give forth its spark.",
+    "author": "Amiel"
+  },
+  {
+    "id": "q419",
+    "text": "Let your hook always be cast; in the pool where you least expect it, there will be a fish.",
+    "author": "Ovid"
+  },
+  {
+    "id": "q420",
+    "text": "We must overcome the notion that we must be regular. It robs you of the chance to be extraordinary and leads you to the mediocre.",
+    "author": "Uta Hagen"
+  },
+  {
+    "id": "q421",
+    "text": "If you look into your own heart, and you find nothing wrong there, what is there to worry about? What is there to fear?",
+    "author": "Confucius"
+  },
+  {
+    "id": "q422",
+    "text": "One who gains strength by overcoming obstacles possesses the only strength which can overcome adversity.",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": "q423",
+    "text": "It's not who you are that holds you back, it's who you think you're not.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q424",
+    "text": "Wisdom is knowing what to do next; Skill is knowing how ot do it, and Virtue is doing it.",
+    "author": "David Jordan"
+  },
+  {
+    "id": "q425",
+    "text": "Don't wait for your feelings to change to take the action. Take the action and your feelings will change.",
+    "author": "Barbara Baron"
+  },
+  {
+    "id": "q426",
+    "text": "Aerodynamically the bumblebee shouldn't be able to fly, but the bumblebee doesn't know that so it goes on flying anyway.",
+    "author": "Mary Kay Ash"
+  },
+  {
+    "id": "q427",
+    "text": "Many people think of prosperity that concerns money only to forget that true prosperity is of the mind.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q428",
+    "text": "Everything that irritates us about others can lead us to a better understanding of ourselves.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q429",
+    "text": "When we seek to discover the best in others, we somehow bring out the best in ourselves.",
+    "author": "William Ward"
+  },
+  {
+    "id": "q430",
+    "text": "We must learn our limits. We are all something, but none of us are everything.",
+    "author": "Blaise Pascal"
+  },
+  {
+    "id": "q431",
+    "text": "If you take each challenge one step at a time, with faith in every footstep, your strength and understanding will increase.",
+    "author": "James Faust"
+  },
+  {
+    "id": "q432",
+    "text": "You have enemies? Good. That means you've stood up for something, sometime in your life.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q433",
+    "text": "In the depth of winter, I finally learned that there was within me an invincible summer.",
+    "author": "Albert Camus"
+  },
+  {
+    "id": "q434",
+    "text": "What the caterpillar calls the end of the world, the master calls a butterfly.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q435",
+    "text": "To listen well is as powerful a means of communication and influence as to talk well.",
+    "author": "John Marshall"
+  },
+  {
+    "id": "q436",
+    "text": "If the stars should appear but one night every thousand years how man would marvel and adore.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q437",
+    "text": "It is the quality of our work which will please God, not the quantity.",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "q438",
+    "text": "Neither genius, fame, nor love show the greatness of the soul. Only kindness can do that.",
+    "author": "Jean Lacordaire"
+  },
+  {
+    "id": "q439",
+    "text": "I do not believe in a fate that falls on men however they act; but I do believe in a fate that falls on man unless they act.",
+    "author": "G. K. Chesterton"
+  },
+  {
+    "id": "q440",
+    "text": "How far that little candle throws its beams! So shines a good deed in a naughty world.",
+    "author": "William Shakespeare"
+  },
+  {
+    "id": "q441",
+    "text": "Spirituality can be severed from both vicious sectarianism and thoughtless banalities. Spirituality, I have come to see, is nothing less than the thoughtful love of life.",
+    "author": "Robert C. Solomon"
+  },
+  {
+    "id": "q442",
+    "text": "Most of the important things in the world have been accomplished by people who have kept on trying when there seemed to be no hope at all.",
+    "author": "Dale Carnegie"
+  },
+  {
+    "id": "q443",
+    "text": "Were here for a reason. I believe a bit of the reason is to throw little torches out to lead people through the dark.",
+    "author": "Whoopi Goldberg"
+  },
+  {
+    "id": "q444",
+    "text": "To effectively communicate, we must realize that we are all different in the way we perceive the world and use this understanding as a guide to our communication with others.",
+    "author": "Anthony Robbins"
+  },
+  {
+    "id": "q445",
+    "text": "Fear of failure is one attitude that will keep you at the same point in your life.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q446",
+    "text": "However many holy words you read, However many you speak, What good will they do you If you do not act on upon them?",
+    "author": "Buddha"
+  },
+  {
+    "id": "q447",
+    "text": "Fear grows in darkness; if you think theres a bogeyman around, turn on the light.",
+    "author": "Dorothy Thompson"
+  },
+  {
+    "id": "q448",
+    "text": "Time changes everything except something within us which is always surprised by change.",
+    "author": "Thomas Hardy"
+  },
+  {
+    "id": "q449",
+    "text": "Meditation is the dissolution of thoughts in eternal awareness or Pure consciousness without objectification, knowing without thinking, merging finitude in infinity.",
+    "author": "Voltaire"
+  },
+  {
+    "id": "q450",
+    "text": "Cherish your visions and your dreams as they are the children of your soul, the blueprints of your ultimate achievements.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q451",
+    "text": "To make no mistakes is not in the power of man; but from their errors and mistakes the wise and good learn wisdom for the future.",
+    "author": "Plutarch"
+  },
+  {
+    "id": "q452",
+    "text": "The smallest flower is a thought, a life answering to some feature of the Great Whole, of whom they have a persistent intuition.",
+    "author": "Honore de Balzac"
+  },
+  {
+    "id": "q453",
+    "text": "The future is an opaque mirror. Anyone who tries to look into it sees nothing but the dim outlines of an old and worried face.",
+    "author": "Jim Bishop"
+  },
+  {
+    "id": "q454",
+    "text": "It is surprising what a man can do when he has to, and how little most men will do when they don't have to.",
+    "author": "Walter Linn"
+  },
+  {
+    "id": "q455",
+    "text": "Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.",
+    "author": "Thich Nhat Hanh"
+  },
+  {
+    "id": "q456",
+    "text": "In rivers, the water that you touch is the last of what has passed and the first of that which comes; so with present time.",
+    "author": "Leonardo da Vinci"
+  },
+  {
+    "id": "q457",
+    "text": "How wonderful it is that nobody need wait a single moment before starting to improve the world.",
+    "author": "Anne Frank"
+  },
+  {
+    "id": "q458",
+    "text": "To dare is to lose ones footing momentarily. To not dare is to lose oneself.",
+    "author": "Soren Kierkegaard"
+  },
+  {
+    "id": "q459",
+    "text": "Whenever you have eliminated the impossible, whatever remains, however improbable, must be the truth.",
+    "author": "Arthur Conan Doyle"
+  },
+  {
+    "id": "q460",
+    "text": "Cherish your visions and your dreams as they are the children of your soul; the blueprints of your ultimate achievements.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q461",
+    "text": "Your vision will become clear only when you can look into your own heart. Who looks outside, dreams; who looks inside, awakes.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q462",
+    "text": "Transformation doesn't take place with a vacuum; instead, it occurs when we are indirectly and directly connected to all those around us.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q463",
+    "text": "He who experiences the unity of life sees his own Self in all beings, and all beings in his own Self, and looks on everything with an impartial eye.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q464",
+    "text": "Happiness is as a butterfly which, when pursued, is always beyond our grasp, but which if you will sit down quietly, may alight upon you.",
+    "author": "Nathaniel Hawthorne"
+  },
+  {
+    "id": "q465",
+    "text": "I care not so much what I am to others as what I am to myself. I will be rich by myself, and not by borrowing.",
+    "author": "Michel de Montaigne"
+  },
+  {
+    "id": "q466",
+    "text": "A fine quotation is a diamond on the finger of a man of wit, and a pebble in the hand of a fool.",
+    "author": "Joseph Roux"
+  },
+  {
+    "id": "q467",
+    "text": "To forgive is to set a prisoner free and realize that prisoner was you.",
+    "author": "Lewis B. Smedes"
+  },
+  {
+    "id": "q468",
+    "text": "No one has a finer command of language than the person who keeps his mouth shut.",
+    "author": "Sam Rayburn"
+  },
+  {
+    "id": "q469",
+    "text": "Six essential qualities that are the key to success: Sincerity, personal integrity, humility, courtesy, wisdom, charity.",
+    "author": "William Menninger"
+  },
+  {
+    "id": "q470",
+    "text": "The industrial landscape is already littered with remains of once successful companies that could not adapt their strategic vision to altered conditions of competition.",
+    "author": "Abernathy"
+  },
+  {
+    "id": "q471",
+    "text": "A leader is best when people barely know he exists, when his work is done, his aim fulfilled, they will say: we did it ourselves.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q472",
+    "text": "Give me six hours to chop down a tree and I will spend the first four sharpening the axe.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "q473",
+    "text": "We have two ears and one mouth so that we can listen twice as much as we speak.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q474",
+    "text": "I am glad that I paid so little attention to good advice; had I abided by it I might have been saved from some of my most valuable mistakes.",
+    "author": "Edna Millay"
+  },
+  {
+    "id": "q475",
+    "text": "I can't imagine a person becoming a success who doesn't give this game of life everything hes got.",
+    "author": "Walter Cronkite"
+  },
+  {
+    "id": "q476",
+    "text": "One that desires to excel should endeavour in those things that are in themselves most excellent.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q477",
+    "text": "By nature man hates change; seldom will he quit his old home till it has actually fallen around his ears.",
+    "author": "Thomas Carlyle"
+  },
+  {
+    "id": "q478",
+    "text": "Every person, all the events of your life are there because you have drawn them there. What you choose to do with them is up to you.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q479",
+    "text": "Until you value yourself, you won't value your time. Until you value your time, you won't do anything with it.",
+    "author": "M. Scott Peck"
+  },
+  {
+    "id": "q480",
+    "text": "Blessed is the person who is too busy to worry in the daytime, and too sleepy to worry at night.",
+    "author": "Leo Aikman"
+  },
+  {
+    "id": "q481",
+    "text": "There is only one corner of the universe you can be certain of improving, and that's your own self.",
+    "author": "Aldous Huxley"
+  },
+  {
+    "id": "q482",
+    "text": "Man is not sum of what he has already, but rather the sum of what he does not yet have, of what he could have.",
+    "author": "Jean-Paul Sartre"
+  },
+  {
+    "id": "q483",
+    "text": "It is easier to live through someone else than to become complete yourself.",
+    "author": "Betty Friedan"
+  },
+  {
+    "id": "q484",
+    "text": "The more light you allow within you, the brighter the world you live in will be.",
+    "author": "Shakti Gawain"
+  },
+  {
+    "id": "q485",
+    "text": "Anyone who doesn't take truth seriously in small matters cannot be trusted in large ones either.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q486",
+    "text": "Ideals are an imaginative understanding of that which is desirable in that which is possible.",
+    "author": "Walter Lippmann"
+  },
+  {
+    "id": "q487",
+    "text": "I love my past. I love my present. Im not ashamed of what Ive had, and Im not sad because I have it no longer.",
+    "author": "Colette"
+  },
+  {
+    "id": "q488",
+    "text": "A bend in the road is not the end of the road...unless you fail to make the turn.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q489",
+    "text": "An idea that is developed and put into action is more important than an idea that exists only as an idea.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q490",
+    "text": "A hero is no braver than an ordinary man, but he is braver five minutes longer.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q491",
+    "text": "Many people have gone further than they thought they could because someone else thought they could.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q492",
+    "text": "Our greatest glory is not in never failing but rising everytime we fall.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q493",
+    "text": "If you spend your whole life waiting for the storm, you'll never enjoy the sunshine.",
+    "author": "Morris West"
+  },
+  {
+    "id": "q494",
+    "text": "The thing always happens that you really believe in; and the belief in a thing makes it happen.",
+    "author": "Frank Wright"
+  },
+  {
+    "id": "q495",
+    "text": "The beginning of knowledge is the discovery of something we do not understand.",
+    "author": "Frank Herbert"
+  },
+  {
+    "id": "q496",
+    "text": "Of course there is no formula for success except perhaps an unconditional acceptance of life and what it brings.",
+    "author": "Arthur Rubinstein"
+  },
+  {
+    "id": "q497",
+    "text": "You can only grow if you're willing to feel awkward and uncomfortable when you try something new.",
+    "author": "Brian Tracy"
+  },
+  {
+    "id": "q498",
+    "text": "You get peace of mind not by thinking about it or imagining it, but by quietening and relaxing the restless mind.",
+    "author": "Remez Sasson"
+  },
+  {
+    "id": "q499",
+    "text": "We are either progressing or retrograding all the while. There is no such thing as remaining stationary in this life.",
+    "author": "James Freeman Clarke"
+  },
+  {
+    "id": "q500",
+    "text": "Know that although in the eternal scheme of things you are small, you are also unique and irreplaceable, as are all your fellow humans everywhere in the world.",
+    "author": "Margaret Laurence"
+  },
+  {
+    "id": "q501",
+    "text": "The happiness that is genuinely satisfying is accompanied by the fullest exercise of our faculties and the fullest realization of the world in which we live.",
+    "author": "Bertrand Russell"
+  },
+  {
+    "id": "q502",
+    "text": "Not every difficult and dangerous thing is suitable for training, but only that which is conducive to success in achieving the object of our effort.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q503",
+    "text": "Sincerity is the way of Heaven. The attainment of sincerity is the way of men.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q504",
+    "text": "Wicked people are always surprised to find ability in those that are good.",
+    "author": "Marquis Vauvenargues"
+  },
+  {
+    "id": "q505",
+    "text": "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q506",
+    "text": "Genuine sincerity opens people's hearts, while manipulation causes them to close.",
+    "author": "Daisaku Ikeda"
+  },
+  {
+    "id": "q507",
+    "text": "All the world is a stage, And all the men and women merely players.They have their exits and entrances; Each man in his time plays many parts.",
+    "author": "William Shakespeare"
+  },
+  {
+    "id": "q508",
+    "text": "Living at risk is jumping off the cliff and building your wings on the way down.",
+    "author": "Ray Bradbury"
+  },
+  {
+    "id": "q509",
+    "text": "You were not born a winner, and you were not born a loser. You are what you make yourself be.",
+    "author": "Lou Holtz"
+  },
+  {
+    "id": "q510",
+    "text": "The man who trusts men will make fewer mistakes than he who distrusts them.",
+    "author": "Cavour"
+  },
+  {
+    "id": "q511",
+    "text": "Nobody made a greater mistake than he who did nothing because he could do only a little.",
+    "author": "Edmund Burke"
+  },
+  {
+    "id": "q512",
+    "text": "Character cannot be developed in ease and quiet. Only through experience of trial and suffering can the soul be strengthened, vision cleared, ambition inspired, and success achieved.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q513",
+    "text": "One secret of success in life is for a man to be ready for his opportunity when it comes.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q514",
+    "text": "If one is lucky, a solitary fantasy can totally transform one million realities.",
+    "author": "Maya Angelou"
+  },
+  {
+    "id": "q515",
+    "text": "A single conversation across the table with a wise person is worth a months study of books.",
+    "author": "Chinese proverb"
+  },
+  {
+    "id": "q516",
+    "text": "Success in business requires training and discipline and hard work. But if you're not frightened by these things, the opportunities are just as great today as they ever were.",
+    "author": "David Rockefeller"
+  },
+  {
+    "id": "q517",
+    "text": "One may say the eternal mystery of the world is its comprehensibility.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q518",
+    "text": "It has never been my object to record my dreams, just to realize them.",
+    "author": "Man Ray"
+  },
+  {
+    "id": "q519",
+    "text": "The truth you believe and cling to makes you unavailable to hear anything new.",
+    "author": "Pema Chodron"
+  },
+  {
+    "id": "q520",
+    "text": "Opportunity often comes disguised in the form of misfortune, or temporary defeat.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q521",
+    "text": "In the long run we get no more than we have been willing to risk giving.",
+    "author": "Sheldon Kopp"
+  },
+  {
+    "id": "q522",
+    "text": "It is not the possession of truth, but the success which attends the seeking after it, that enriches the seeker and brings happiness to him.",
+    "author": "Max Planck"
+  },
+  {
+    "id": "q523",
+    "text": "By living deeply in the present moment we can understand the past better and we can prepare for a better future.",
+    "author": "Thich Nhat Hanh"
+  },
+  {
+    "id": "q524",
+    "text": "Everything that irritates us about others can lead us to an understanding about ourselves.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q525",
+    "text": "Whatever we expect with confidence becomes our own self-fulfilling prophecy.",
+    "author": "Brian Tracy"
+  },
+  {
+    "id": "q526",
+    "text": "The really unhappy person is the one who leaves undone what they can do, and starts doing what they don't understand; no wonder they come to grief.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q527",
+    "text": "A failure is a man who has blundered but is not capable of cashing in on the experience.",
+    "author": "Elbert Hubbard"
+  },
+  {
+    "id": "q528",
+    "text": "It all depends on how we look at things, and not how they are in themselves.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q529",
+    "text": "Failure doesn't mean you are a failure it just means you haven't succeeded yet.",
+    "author": "Robert Schuller"
+  },
+  {
+    "id": "q530",
+    "text": "Never bend your head. Always hold it high. Look the world right in the eye.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q531",
+    "text": "If you must tell me your opinions, tell me what you believe in. I have plenty of douts of my own.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q532",
+    "text": "Chance is always powerful. Let your hook be always cast; in the pool where you least expect it, there will be a fish.",
+    "author": "Ovid"
+  },
+  {
+    "id": "q533",
+    "text": "The greatest part of our happiness depends on our dispositions, not our circumstances.",
+    "author": "Martha Washington"
+  },
+  {
+    "id": "q534",
+    "text": "If you don't go after what you want, you'll never have it. If you don't ask, the answer is always no. If you don't step forward, you're always in the same place.",
+    "author": "Nora Roberts"
+  },
+  {
+    "id": "q535",
+    "text": "We come to love not by finding a perfect person, but by learning to see an imperfect person perfectly.",
+    "author": "Sam Keen"
+  },
+  {
+    "id": "q536",
+    "text": "If you don't like something, change it. If you can't change it, change your attitude.",
+    "author": "Maya Angelou"
+  },
+  {
+    "id": "q537",
+    "text": "If I am not for myself, who will be for me? If I am not for others, what am I? And if not now, when?",
+    "author": "Rabbi Hillel"
+  },
+  {
+    "id": "q538",
+    "text": "Be what you are. This is the first step toward becoming better than you are.",
+    "author": "Julius Charles Hare"
+  },
+  {
+    "id": "q539",
+    "text": "All men have a sweetness in their life. That is what helps them go on. It is towards that they turn when they feel too worn out.",
+    "author": "Albert Camus"
+  },
+  {
+    "id": "q540",
+    "text": "Giving up doesn't always mean you are weak. Sometimes it means that you are strong enough to let go.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q541",
+    "text": "When you realize how perfect everything is you will tilt your head back and laugh at the sky.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q542",
+    "text": "The greatest good you can do for another is not just to share your riches but to reveal to him his own.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q543",
+    "text": "Sometimes our fate resembles a fruit tree in winter. Who would think that those branches would turn green again and blossom, but we hope it, we know it.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q544",
+    "text": "We see things not as they are, but as we are. Our perception is shaped by our previous experiences.",
+    "author": "Dennis Kimbro"
+  },
+  {
+    "id": "q545",
+    "text": "Appreciation is the highest form of prayer, for it acknowledges the presence of good wherever you shine the light of your thankful thoughts.",
+    "author": "Alan Cohen"
+  },
+  {
+    "id": "q546",
+    "text": "To accomplish great things, we must not only act, but also dream; not only plan, but also believe.",
+    "author": "Anatole France"
+  },
+  {
+    "id": "q547",
+    "text": "When you don't know what you believe, everything becomes an argument. Everything is debatable. But when you stand for something, decisions are obvious.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q548",
+    "text": "I want you to be everything that's you, deep at the center of your being.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q549",
+    "text": "As an organizer I start from where the world is, as it is, not as I would like it to be.",
+    "author": "Saul Alinsky"
+  },
+  {
+    "id": "q550",
+    "text": "The dream was always running ahead of me. To catch up, to live for a moment in unison with it, that was the miracle.",
+    "author": "Anais Nin"
+  },
+  {
+    "id": "q551",
+    "text": "You learn to speak by speaking, to study by studying, to run by running, to work by working; in just the same way, you learn to love by loving.",
+    "author": "Anatole France"
+  },
+  {
+    "id": "q552",
+    "text": "The grand essentials of happiness are: something to do, something to love, and something to hope for.",
+    "author": "Chalmers"
+  },
+  {
+    "id": "q553",
+    "text": "The things that one most wants to do are the things that are probably most worth doing.",
+    "author": "Winifred Holtby"
+  },
+  {
+    "id": "q554",
+    "text": "The meaning I picked, the one that changed my life: Overcome fear, behold wonder.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q555",
+    "text": "Treat people as if they were what they ought to be and you help them to become what they are capable of being.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q556",
+    "text": "I am always doing that which I can not do, in order that I may learn how to do it.",
+    "author": "Pablo Picasso"
+  },
+  {
+    "id": "q557",
+    "text": "It is not fair to ask of others what you are unwilling to do yourself.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q558",
+    "text": "This world, after all our science and sciences, is still a miracle; wonderful, inscrutable, magical and more, to whosoever will think of it.",
+    "author": "Thomas Carlyle"
+  },
+  {
+    "id": "q559",
+    "text": "I have done my best: that is about all the philosophy of living one needs.",
+    "author": "Lin-yutang"
+  },
+  {
+    "id": "q560",
+    "text": "Until you make peace with who you are, you will never be content with what you have.",
+    "author": "Doris Mortman"
+  },
+  {
+    "id": "q561",
+    "text": "Give a man a fish and you feed him for a day. Teach him how to fish and you feed him for a lifetime.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q562",
+    "text": "Never apologize for showing feelings. When you do so, you apologize for the truth.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q563",
+    "text": "Instead of saying that man is the creature of circumstance, it would be nearer the mark to say that man is the architect of circumstance.",
+    "author": "Thomas Carlyle"
+  },
+  {
+    "id": "q564",
+    "text": "Do not waste yourself in rejection, nor bark against the bad, but chant the beauty of the good.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q565",
+    "text": "Every great mistake has a halfway moment, a split second when it can be recalled and perhaps remedied.",
+    "author": "Pearl Buck"
+  },
+  {
+    "id": "q566",
+    "text": "If we learn to open our hearts, anyone, including the people who drive us crazy, can be our teacher.",
+    "author": "Pema Chodron"
+  },
+  {
+    "id": "q567",
+    "text": "There is nothing in a caterpillar that tells you it's going to be a butterfly.",
+    "author": "Buckminster Fuller"
+  },
+  {
+    "id": "q568",
+    "text": "It's so simple to be wise. Just think of something stupid to say and then don't say it.",
+    "author": "Sam Levenson"
+  },
+  {
+    "id": "q569",
+    "text": "Each time we face a fear, we gain strength, courage, and confidence in the doing.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q570",
+    "text": "You got to be careful if you don't know where you're going, because you might not get there.",
+    "author": "Yogi Berra"
+  },
+  {
+    "id": "q571",
+    "text": "Do not follow where the path may lead. Go, instead, where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q572",
+    "text": "The foolish man seeks happiness in the distance, the wise grows it under his feet.",
+    "author": "James Oppenheim"
+  },
+  {
+    "id": "q573",
+    "text": "Your body is precious. It is our vehicle for awakening. Treat it with care.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q574",
+    "text": "The person who lives life fully, glowing with life's energy, is the person who lives a successful life.",
+    "author": "Daisaku Ikeda"
+  },
+  {
+    "id": "q575",
+    "text": "Love at first sight is easy to understand; its when two people have been looking at each other for a lifetime that it becomes a miracle.",
+    "author": "Amy Bloom"
+  },
+  {
+    "id": "q576",
+    "text": "I can't change the direction of the wind, but I can adjust my sails to always reach my destination.",
+    "author": "Jimmy Dean"
+  },
+  {
+    "id": "q577",
+    "text": "As we grow as unique persons, we learn to respect the uniqueness of others.",
+    "author": "Robert Schuller"
+  },
+  {
+    "id": "q578",
+    "text": "If we had no winter, the spring would not be so pleasant; if we did not sometimes taste of adversity, prosperity would not be so welcome.",
+    "author": "Anne Bradstreet"
+  },
+  {
+    "id": "q579",
+    "text": "A little knowledge that acts is worth infinitely more than much knowledge that is idle.",
+    "author": "Kahlil Gibran"
+  },
+  {
+    "id": "q580",
+    "text": "I'm a great believer in luck and I find the harder I work, the more I have of it.",
+    "author": "Thomas Jefferson"
+  },
+  {
+    "id": "q581",
+    "text": "The happiness of a man in this life does not consist in the absence but in the mastery of his passions.",
+    "author": "Alfred Tennyson"
+  },
+  {
+    "id": "q582",
+    "text": "To study and not think is a waste. To think and not study is dangerous.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q583",
+    "text": "We have committed the Golden Rule to memory; let us now commit it to life.",
+    "author": "Edwin Markham"
+  },
+  {
+    "id": "q584",
+    "text": "Allow the world to live as it chooses, and allow yourself to live as you choose.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q585",
+    "text": "Passion creates the desire for more and action fuelled by passion creates a future.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q586",
+    "text": "Staying in one place is the best path to be taken over and surpassed by many.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q587",
+    "text": "You may say Im a dreamer, but Im not the only one, I hope someday you will join us, and the world will live as one.",
+    "author": "John Lennon"
+  },
+  {
+    "id": "q588",
+    "text": "Nature gave us one tongue and two ears so we could hear twice as much as we speak.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q589",
+    "text": "We know from science that nothing in the universe exists as an isolated or independent entity.",
+    "author": "Margaret Wheatley"
+  },
+  {
+    "id": "q590",
+    "text": "Accept the things to which fate binds you, and love the people with whom fate brings you together, but do so with all your heart.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q591",
+    "text": "Transformation does not start with some one else changing you; transformation is an inner self reworking of what you are now to what you will be.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q592",
+    "text": "Kindness is the language which the deaf can hear and the blind can see.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q593",
+    "text": "To understand the heart and mind of a person, look not at what he has already achieved, but at what he aspires to do.",
+    "author": "Kahlil Gibran"
+  },
+  {
+    "id": "q594",
+    "text": "Good actions give strength to ourselves and inspire good actions in others.",
+    "author": "Plato"
+  },
+  {
+    "id": "q595",
+    "text": "I would maintain that thanks are the highest form of thought, and that gratitude is happiness doubled by wonder.",
+    "author": "G. K. Chesterton"
+  },
+  {
+    "id": "q596",
+    "text": "The Superior Man is aware of Righteousness, the inferior man is aware of advantage.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q597",
+    "text": "Things turn out best for those who make the best of the way things turn out.",
+    "author": "Jack Buck"
+  },
+  {
+    "id": "q598",
+    "text": "Courage is the discovery that you may not win, and trying when you know you can lose.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q599",
+    "text": "When you have got an elephant by the hind legs and he is trying to run away, it's best to let him run.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "q600",
+    "text": "There are two primary choices in life: to accept conditions as they exist, or accept the responsibility for changing them.",
+    "author": "Denis Waitley"
+  },
+  {
+    "id": "q601",
+    "text": "The pessimist sees difficulty in every opportunity. The optimist sees the opportunity in every difficulty.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "q602",
+    "text": "Invent your world. Surround yourself with people, color, sounds, and work that nourish you.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q603",
+    "text": "Trust your own instinct. Your mistakes might as well be your own, instead of someone elses.",
+    "author": "Billy Wilder"
+  },
+  {
+    "id": "q604",
+    "text": "The most complicated achievements of thought are possible without the assistance of consciousness.",
+    "author": "Sigmund Freud"
+  },
+  {
+    "id": "q605",
+    "text": "I endeavour to be wise when I cannot be merry, easy when I cannot be glad, content with what cannot be mended and patient when there is no redress.",
+    "author": "Elizabeth Montagu"
+  },
+  {
+    "id": "q606",
+    "text": "The weak can never forgive. Forgiveness is the attribute of the strong.",
+    "author": "Mohandas Gandhi"
+  },
+  {
+    "id": "q607",
+    "text": "Look forward to spring as a time when you can start to see what nature has to offer once again.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q608",
+    "text": "When your desires are strong enough you will appear to possess superhuman powers to achieve.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q609",
+    "text": "Thousands of candles can be lit from a single, and the life of the candle will not be shortened. Happiness never decreases by being shared.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q610",
+    "text": "Let me tell you the secret that has led me to my goal: my strength lies solely in my tenacity",
+    "author": "Louis Pasteur"
+  },
+  {
+    "id": "q611",
+    "text": "There is no retirement for an artist, it's your way of living so there is no end to it.",
+    "author": "Henry Moore"
+  },
+  {
+    "id": "q612",
+    "text": "Every adversity, every failure, every heartache carries with it the seed of an equal or greater benefit.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q613",
+    "text": "Our lives are the only meaningful expression of what we believe and in Whom we believe. And the only real wealth, for any of us, lies in our faith.",
+    "author": "Gordon Hinckley"
+  },
+  {
+    "id": "q614",
+    "text": "If you break your neck, if you have nothing to eat, if your house is on fire, then you got a problem. Everything else is inconvenience.",
+    "author": "Robert Fulghum"
+  },
+  {
+    "id": "q615",
+    "text": "Let the future tell the truth, and evaluate each one according to his work and accomplishments. The present is theirs; the future, for which I have really worked, is mine.",
+    "author": "Nikola Tesla"
+  },
+  {
+    "id": "q616",
+    "text": "Great indeed is the sublimity of the Creative, to which all beings owe their beginning and which permeates all heaven.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q617",
+    "text": "Know how to listen, and you will profit even from those who talk badly.",
+    "author": "Plutarch"
+  },
+  {
+    "id": "q618",
+    "text": "As we express our gratitude, we must never forget that the highest appreciation is not to utter words, but to live by them.",
+    "author": "John F. Kennedy"
+  },
+  {
+    "id": "q619",
+    "text": "We are not animals. We are not a product of what has happened to us in our past. We have the power of choice.",
+    "author": "Stephen Covey"
+  },
+  {
+    "id": "q620",
+    "text": "Never deny a diagnosis, but do deny the negative verdict that may go with it.",
+    "author": "Norman Cousins"
+  },
+  {
+    "id": "q621",
+    "text": "Life's challenges are not supposed to paralyze you, they're supposed to help you discover who you are.",
+    "author": "Bernice Reagon"
+  },
+  {
+    "id": "q622",
+    "text": "By believing passionately in something that does not yet exist, we create it.",
+    "author": "Nikos Kazantzakis"
+  },
+  {
+    "id": "q623",
+    "text": "Speak when you are angry and you will make the best speech you will ever regret.",
+    "author": "Ambrose Bierce"
+  },
+  {
+    "id": "q624",
+    "text": "It is more important to know where you are going than to get there quickly. Do not mistake activity for achievement.",
+    "author": "Mabel Newcomber"
+  },
+  {
+    "id": "q625",
+    "text": "The moment one gives close attention to anything, even a blade of grass, it becomes a mysterious, awesome, indescribably magnificent world in itself.",
+    "author": "Henry Miller"
+  },
+  {
+    "id": "q626",
+    "text": "The noblest worship is to make yourself as good and as just as you can.",
+    "author": "Isocrates"
+  },
+  {
+    "id": "q627",
+    "text": "The universe is full of magical things, patiently waiting for our wits to grow sharper.",
+    "author": "Eden Phillpotts"
+  },
+  {
+    "id": "q628",
+    "text": "Into each life rain must fall but rain can be the giver of life and it is all in your attitude that makes rain produce sunshine.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q629",
+    "text": "The world turns aside to let any man pass who knows where he is going.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q630",
+    "text": "To go against the dominant thinking of your friends, of most of the people you see every day, is perhaps the most difficult act of heroism you can perform.",
+    "author": "Theodore H. White"
+  },
+  {
+    "id": "q631",
+    "text": "There are two kinds of failures: those who thought and never did, and those who did and never thought.",
+    "author": "Laurence J. Peter"
+  },
+  {
+    "id": "q632",
+    "text": "If A is success in life, then A equals x plus y plus z. Work is x; y is play; and z is keeping your mouth shut.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q633",
+    "text": "This is the final test of a gentleman: his respect for those who can be of no possible value to him.",
+    "author": "William Lyon Phelps"
+  },
+  {
+    "id": "q634",
+    "text": "Every man takes the limits of his own field of vision for the limits of the world.",
+    "author": "Arthur Schopenhauer"
+  },
+  {
+    "id": "q635",
+    "text": "Everyone thinks of changing the world, but no one thinks of changing himself.",
+    "author": "Leo Tolstoy"
+  },
+  {
+    "id": "q636",
+    "text": "A dream is your creative vision for your life in the future. You must break out of your current comfort zone and become comfortable with the unfamiliar and the unknown.",
+    "author": "Denis Waitley"
+  },
+  {
+    "id": "q637",
+    "text": "I am always doing that which I cannot do, in order that I may learn how to do it.",
+    "author": "Pablo Picasso"
+  },
+  {
+    "id": "q638",
+    "text": "Patience is a virtue but you will never ever accomplish anything if you don't exercise action over patience.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q639",
+    "text": "Look back over the past, with its changing empires that rose and fell, and you can foresee the future, too.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q640",
+    "text": "If you're walking down the right path and you're willing to keep walking, eventually you'll make progress.",
+    "author": "Barack Obama"
+  },
+  {
+    "id": "q641",
+    "text": "Courage is not about taking risks unknowingly but putting your own being in front of challenges that others may not be able to.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q642",
+    "text": "Learning without reflection is a waste, reflection without learning is dangerous.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q643",
+    "text": "The world cares very little about what a man or woman knows; it is what a man or woman is able to do that counts.",
+    "author": "Booker Washington"
+  },
+  {
+    "id": "q644",
+    "text": "Life a culmination of the past, an awareness of the present, an indication of the future beyond knowledge, the quality that gives a touch of divinity to matter.",
+    "author": "Charles A. Lindbergh"
+  },
+  {
+    "id": "q645",
+    "text": "Every action of our lives touches on some chord that will vibrate in eternity.",
+    "author": "Edwin Chapin"
+  },
+  {
+    "id": "q646",
+    "text": "Believe deep down in your heart that you're destined to do great things.",
+    "author": "Joe Paterno"
+  },
+  {
+    "id": "q647",
+    "text": "Happiness comes when your work and words are of benefit to yourself and others.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q648",
+    "text": "If the single man plant himself indomitably on his instincts, and there abide, the huge world will come round to him.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q649",
+    "text": "The only person who never makes mistakes is the person who never does anything.",
+    "author": "Denis Waitley"
+  },
+  {
+    "id": "q650",
+    "text": "Silences make the real conversations between friends. Not the saying but the never needing to say is what counts.",
+    "author": "Margaret Runbeck"
+  },
+  {
+    "id": "q651",
+    "text": "Be not angry that you cannot make others as you wish them to be, since you cannot make yourself as you wish to be.",
+    "author": "Thomas Kempis"
+  },
+  {
+    "id": "q652",
+    "text": "Maxim for life: You get treated in life the way you teach people to treat you.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q653",
+    "text": "I am a man of fixed and unbending principles, the first of which is to be flexible at all times.",
+    "author": "Everett Dirksen"
+  },
+  {
+    "id": "q654",
+    "text": "Without leaps of imagination, or dreaming, we lose the excitement of possibilities. Dreaming, after all, is a form of planning.",
+    "author": "Gloria Steinem"
+  },
+  {
+    "id": "q655",
+    "text": "I believe that we are fundamentally the same and have the same basic potential.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q656",
+    "text": "Though no one can go back and make a brand new start, anyone can start from now and make a brand new ending.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q657",
+    "text": "Always be yourself, express yourself, have faith in yourself, do not go out and look for a successful personality and duplicate it.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q658",
+    "text": "If we are facing in the right direction, all we have to do is keep on walking.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q659",
+    "text": "Life is a gift, and it offers us the privilege, opportunity, and responsibility to give something back by becoming more",
+    "author": "Anthony Robbins"
+  },
+  {
+    "id": "q660",
+    "text": "Life is not measured by the breaths you take, but by its breathtaking moments.",
+    "author": "Michael Vance"
+  },
+  {
+    "id": "q661",
+    "text": "Men are disturbed not by things, but by the view which they take of them.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q662",
+    "text": "Do not give your attention to what others do or fail to do; give it to what you do or fail to do.",
+    "author": "Dhammapada"
+  },
+  {
+    "id": "q663",
+    "text": "Change will not come if we wait for some other person or some other time. We are the ones weve been waiting for. We are the change that we seek.",
+    "author": "Barack Obama"
+  },
+  {
+    "id": "q664",
+    "text": "If you have no respect for your own values how can you be worthy of respect from others.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q665",
+    "text": "What is new in the world? Nothing. What is old in the world? Nothing. Everything has always been and will always be.",
+    "author": "Sai Baba"
+  },
+  {
+    "id": "q666",
+    "text": "Good thoughts are no better than good dreams, unless they be executed.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q667",
+    "text": "Every great dream begins with a dreamer. Always remember, you have within you the strength, the patience, and the passion to reach for the stars to change the world.",
+    "author": "Harriet Tubman"
+  },
+  {
+    "id": "q668",
+    "text": "I believe that a simple and unassuming manner of life is best for everyone, best both for the body and the mind.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q669",
+    "text": "In the sky, there is no distinction of east and west; people create distinctions out of their own minds and then believe them to be true.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q670",
+    "text": "A garden is always a series of losses set against a few triumphs, like life itself.",
+    "author": "May Sarton"
+  },
+  {
+    "id": "q671",
+    "text": "Thousands of candles can be lighted from a single candle, and the life of the candle will not be shortened. Happiness never decreases by being shared.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q672",
+    "text": "Always tell the truth. That way, you don't have to remember what you said.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q673",
+    "text": "We need to find the courage to say NO to the things and people that are not serving us if we want to rediscover ourselves and live our lives with authenticity.",
+    "author": "Barbara De Angelis"
+  },
+  {
+    "id": "q674",
+    "text": "You have to do your own growing no matter how tall your grandfather was.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "q675",
+    "text": "Your friends will know you better in the first minute you meet than your acquaintances will know you in a thousand years.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q676",
+    "text": "Joy is what happens to us when we allow ourselves to recognize how good things really are.",
+    "author": "Marianne Williamson"
+  },
+  {
+    "id": "q677",
+    "text": "We must never forget that it is through our actions, words, and thoughts that we have a choice.",
+    "author": "Sogyal Rinpoche"
+  },
+  {
+    "id": "q678",
+    "text": "To dream of the person you would like to be is to waste the person you are.",
+    "author": "Tim Menchen"
+  },
+  {
+    "id": "q679",
+    "text": "Intuition is the very force or activity of the soul in its experience through whatever has been the experience of the soul itself.",
+    "author": "Henry Reed"
+  },
+  {
+    "id": "q680",
+    "text": "To know your purpose is to live a life of direction, and in that direction is found peace and tranquillity.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q681",
+    "text": "It is through science that we prove, but through intuition that we discover.",
+    "author": "Jules Poincare"
+  },
+  {
+    "id": "q682",
+    "text": "All difficult things have their origin in that which is easy, and great things in that which is small.",
+    "author": "Lao-Tzu"
+  },
+  {
+    "id": "q683",
+    "text": "The way we communicate with others and with ourselves ultimately determines the quality of our lives.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q684",
+    "text": "Our kindness may be the most persuasive argument for that which we believe.",
+    "author": "Gordon Hinckley"
+  },
+  {
+    "id": "q685",
+    "text": "The greatest minds are capable of the greatest vices as well as of the greatest virtues.",
+    "author": "Rene Descartes"
+  },
+  {
+    "id": "q686",
+    "text": "Every time you smile at someone, it is an action of love, a gift to that person, a beautiful thing.",
+    "author": "Mother Teresa"
+  },
+  {
+    "id": "q687",
+    "text": "I do not believe in a fate that falls on men however they act; but I do believe in a fate that falls on them unless they act.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q688",
+    "text": "Let us be grateful to people who make us happy; they are the charming gardeners who make our souls blossom.",
+    "author": "Marcel Proust"
+  },
+  {
+    "id": "q689",
+    "text": "There is nothing happens to any person but what was in his power to go through with.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q690",
+    "text": "Our deepest wishes are whispers of our authentic selves. We must learn to respect them. We must learn to listen.",
+    "author": "Sarah Breathnach"
+  },
+  {
+    "id": "q691",
+    "text": "Feeling and longing are the motive forces behind all human endeavor and human creations.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q692",
+    "text": "Three things in human life are important. The first is to be kind. The second is to be kind. The third is to be kind.",
+    "author": "Henry James"
+  },
+  {
+    "id": "q693",
+    "text": "The most important point is to accept yourself and stand on your two feet.",
+    "author": "Shunryu Suzuki"
+  },
+  {
+    "id": "q694",
+    "text": "A thing long expected takes the form of the unexpected when at last it comes.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "q695",
+    "text": "A man of ability and the desire to accomplish something can do anything.",
+    "author": "Donald Kircher"
+  },
+  {
+    "id": "q696",
+    "text": "The trick is in what one emphasizes. We either make ourselves miserable, or we make ourselves happy. The amount of work is the same.",
+    "author": "Carlos Castaneda"
+  },
+  {
+    "id": "q697",
+    "text": "Yesterday is history. Tomorrow is a mystery. And today? Today is a gift. That is why we call it the present.",
+    "author": "Babatunde Olatunji"
+  },
+  {
+    "id": "q698",
+    "text": "Give whatever you are doing and whoever you are with the gift of your attention.",
+    "author": "Jim Rohn"
+  },
+  {
+    "id": "q699",
+    "text": "Your mind will answer most questions if you learn to relax and wait for the answer.",
+    "author": "William Burroughs"
+  },
+  {
+    "id": "q700",
+    "text": "In three words I can sum up everything Ive learned about life: it goes on.",
+    "author": "Robert Frost"
+  },
+  {
+    "id": "q701",
+    "text": "By letting it go it all gets done. The world is won by those who let it go. But when you try and try. The world is beyond the winning.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q702",
+    "text": "Follow effective action with quiet reflection. From the quiet reflection will come even more effective action.",
+    "author": "Peter Drucker"
+  },
+  {
+    "id": "q703",
+    "text": "It is common sense to take a method and try it. If it fails, admit it frankly and try another. But above all, try something.",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "id": "q704",
+    "text": "All great men are gifted with intuition. They know without reasoning or analysis, what they need to know.",
+    "author": "Alexis Carrel"
+  },
+  {
+    "id": "q705",
+    "text": "A wise man can learn more from a foolish question than a fool can learn from a wise answer.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q706",
+    "text": "Why compare yourself with others? No one in the entire world can do a better job of being you than you.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q707",
+    "text": "Men of perverse opinion do not know the excellence of what is in their hands, till some one dash it from them.",
+    "author": "Sophocles"
+  },
+  {
+    "id": "q708",
+    "text": "It is not enough to have a good mind; the main thing is to use it well.",
+    "author": "Rene Descartes"
+  },
+  {
+    "id": "q709",
+    "text": "All seasons are beautiful for the person who carries happiness within.",
+    "author": "Horace Friess"
+  },
+  {
+    "id": "q710",
+    "text": "To be fully alive, fully human, and completely awake is to be continually thrown out of the nest.",
+    "author": "Pema Chodron"
+  },
+  {
+    "id": "q711",
+    "text": "So is cheerfulness, or a good temper, the more it is spent, the more remains.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q712",
+    "text": "The difference between what we do and what we are capable of doing would suffice to solve most of the worlds problems.",
+    "author": "Mohandas Gandhi"
+  },
+  {
+    "id": "q713",
+    "text": "Gratitude is not only the greatest of virtues, but the paren't of all the others.",
+    "author": "Cicero"
+  },
+  {
+    "id": "q714",
+    "text": "All children are artists. The problem is how to remain an artist once he grows up.",
+    "author": "Pablo Picasso"
+  },
+  {
+    "id": "q715",
+    "text": "The final proof of greatness lies in being able to endure criticism without resentment.",
+    "author": "Elbert Hubbard"
+  },
+  {
+    "id": "q716",
+    "text": "You do not become good by trying to be good, but by finding the goodness that is already within you.",
+    "author": "Eckhart Tolle"
+  },
+  {
+    "id": "q717",
+    "text": "The shoe that fits one person pinches another; there is no recipe for living that suits all cases.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q718",
+    "text": "Sometimes it is better to lose and do the right thing than to win and do the wrong thing.",
+    "author": "Tony Blair"
+  },
+  {
+    "id": "q719",
+    "text": "If facts are the seeds that later produce knowledge and wisdom, then the emotions and the impressions of the senses are the fertile soil in which the seeds must grow.",
+    "author": "Rachel Carson"
+  },
+  {
+    "id": "q720",
+    "text": "When you see a man of worth, think of how you may emulate him. When you see one who is unworthy, examine yourself.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q721",
+    "text": "To get something you never had, you have to do something you never did.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q722",
+    "text": "The reason most goals are not achieved is that we spend our time doing second things first.",
+    "author": "Robert McKain"
+  },
+  {
+    "id": "q723",
+    "text": "Be thankful when you don't know something for it gives you the opportunity to learn.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q724",
+    "text": "Work while you have the light. You are responsible for the talent that has been entrusted to you.",
+    "author": "Henri-Frederic Amiel"
+  },
+  {
+    "id": "q725",
+    "text": "Truth isn't all about what actually happens but more about how what has happened is interpreted.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q726",
+    "text": "One does not discover new lands without consenting to lose sight of the shore for a very long time.",
+    "author": "Andr� Gide"
+  },
+  {
+    "id": "q727",
+    "text": "Never doubt that a small group of thoughtful, committed people can change the world. Indeed. It is the only thing that ever has.",
+    "author": "Margaret Mead"
+  },
+  {
+    "id": "q728",
+    "text": "Make it a rule of life never to regret and never to look back. Regret is an appalling waste of energy; you can't build on it; it's only for wallowing in.",
+    "author": "Katherine Mansfield"
+  },
+  {
+    "id": "q729",
+    "text": "The self is not something ready-made, but something in continuous formation through choice of action.",
+    "author": "John Dewey"
+  },
+  {
+    "id": "q730",
+    "text": "If one advances confidently in the direction of his dream, and endeavours to live the life which he had imagines, he will meet with a success unexpected in common hours.",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "id": "q731",
+    "text": "No valid plans for the future can be made by those who have no capacity for living now.",
+    "author": "Alan Watts"
+  },
+  {
+    "id": "q732",
+    "text": "Lots of people want to ride with you in the limo, but what you want is someone who will take the bus with you when the limo breaks down.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q733",
+    "text": "The longer we dwell on our misfortunes, the greater is their power to harm us.",
+    "author": "Voltaire"
+  },
+  {
+    "id": "q734",
+    "text": "The true way to render ourselves happy is to love our work and find in it our pleasure.",
+    "author": "Francoise de Motteville"
+  },
+  {
+    "id": "q735",
+    "text": "Just as a candle cannot burn without fire, men cannot live without a spiritual life.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q736",
+    "text": "No one saves us but ourselves. No one can and no one may. We ourselves must walk the path.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q737",
+    "text": "Kind words can be short and easy to speak but their echoes are truly endless.",
+    "author": "Mother Teresa"
+  },
+  {
+    "id": "q738",
+    "text": "The greatest mistake you can make in life is to be continually fearing you will make one.",
+    "author": "Elbert Hubbard"
+  },
+  {
+    "id": "q739",
+    "text": "To do all that one is able to do, is to be a man; to do all that one would like to do, is to be a god.",
+    "author": "Napoleon Bonaparte"
+  },
+  {
+    "id": "q740",
+    "text": "Imagination will often carry us to worlds that never were. But without it we go nowhere.",
+    "author": "Carl Sagan"
+  },
+  {
+    "id": "q741",
+    "text": "The smallest act of kindness is worth more than the grandest intention.",
+    "author": "Oscar Wilde"
+  },
+  {
+    "id": "q742",
+    "text": "The happy and efficient people in this world are those who accept trouble as a normal detail of human life and resolve to capitalize it when it comes along.",
+    "author": "H. Bertram Lewis"
+  },
+  {
+    "id": "q743",
+    "text": "The first requisite for success is the ability to apply your physical and mental energies to one problem incessantly without growing weary.",
+    "author": "Thomas Edison"
+  },
+  {
+    "id": "q744",
+    "text": "Appreciation can make a day, even change a life. Your willingness to put it into words is all that is necessary.",
+    "author": "Margaret Cousins"
+  },
+  {
+    "id": "q745",
+    "text": "To speak gratitude is courteous and pleasant, to enact gratitude is generous and noble, but to live gratitude is to touch Heaven.",
+    "author": "Johannes Gaertner"
+  },
+  {
+    "id": "q746",
+    "text": "Love is not blind; it simply enables one to see things others fail to see.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q747",
+    "text": "Everyone has been made for some particular work, and the desire for that work has been put in every heart.",
+    "author": "Rumi"
+  },
+  {
+    "id": "q748",
+    "text": "The possession of knowledge does not kill the sense of wonder and mystery. There is always more mystery.",
+    "author": "Anais Nin"
+  },
+  {
+    "id": "q749",
+    "text": "Being in humaneness is good. If we select other goodness and thus are far apart from humaneness, how can we be the wise?",
+    "author": "Confucius"
+  },
+  {
+    "id": "q750",
+    "text": "If you propose to speak, always ask yourself, is it true, is it necessary, is it kind.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q751",
+    "text": "There is a way that nature speaks, that land speaks. Most of the time we are simply not patient enough, quiet enough, to pay attention to the story.",
+    "author": "Linda Hogan"
+  },
+  {
+    "id": "q752",
+    "text": "Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful.",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": "q753",
+    "text": "There are things so deep and complex that only intuition can reach it in our stage of development as human beings.",
+    "author": "John Astin"
+  },
+  {
+    "id": "q754",
+    "text": "There is no need for temples, no need for complicated philosophies. My brain and my heart are my temples; my philosophy is kindness.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q755",
+    "text": "To be what we are, and to become what we are capable of becoming, is the only end of life.",
+    "author": "Robert Stevenson"
+  },
+  {
+    "id": "q756",
+    "text": "Take things as they are. Punch when you have to punch. Kick when you have to kick.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q757",
+    "text": "People grow through experience if they meet life honestly and courageously. This is how character is built.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q758",
+    "text": "Count your joys instead of your woes. Count your friends instead of your foes.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q759",
+    "text": "Peace is not something you wish for. It's something you make, something you do, something you are, and something you give away.",
+    "author": "Robert Fulghum"
+  },
+  {
+    "id": "q760",
+    "text": "A smile is a light in the window of your face to show your heart is at home.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q761",
+    "text": "Dreams pass into the reality of action. From the actions stems the dream again; and this interdependence produces the highest form of living.",
+    "author": "Anais Nin"
+  },
+  {
+    "id": "q762",
+    "text": "A subtle thought that is in error may yet give rise to fruitful inquiry that can establish truths of great value.",
+    "author": "Isaac Asimov"
+  },
+  {
+    "id": "q763",
+    "text": "You have to take it as it happens, but you should try to make it happen the way you want to take it.",
+    "author": "Old German proverb"
+  },
+  {
+    "id": "q764",
+    "text": "I am of the opinion that my life belongs to the community, and as long as I live it is my privilege to do for it whatever I can.",
+    "author": "Bernard Shaw"
+  },
+  {
+    "id": "q765",
+    "text": "All that is necessary is to accept the impossible, do without the indispensable, and bear the intolerable.",
+    "author": "Kathleen Norris"
+  },
+  {
+    "id": "q766",
+    "text": "And as we let our own light shine, we unconsciously give other people permission to do the same.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "q767",
+    "text": "People are so constituted that everybody would rather undertake what they see others do, whether they have an aptitude for it or not.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q768",
+    "text": "Give it all you've got because you never know if there's going to be a next time.",
+    "author": "Danielle Ingrum"
+  },
+  {
+    "id": "q769",
+    "text": "When you realize there is nothing lacking, the whole world belongs to you.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q770",
+    "text": "We are the leaves of one branch, the drops of one sea, the flowers of one garden.",
+    "author": "Jean Lacordaire"
+  },
+  {
+    "id": "q771",
+    "text": "Take time to deliberate, but when the time for action has arrived, stop thinking and go in.",
+    "author": "Napoleon Bonaparte"
+  },
+  {
+    "id": "q772",
+    "text": "You are never given a wish without also being given the power to make it come true. You may have to work for it, however.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q773",
+    "text": "In separateness lies the world's great misery, in compassion lies the world's true strength.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q774",
+    "text": "He who wishes to secure the good of others, has already secured his own.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q775",
+    "text": "The wise man does not lay up his own treasures. The more he gives to others, the more he has for his own.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q776",
+    "text": "A little more persistence, a little more effort, and what seemed hopeless failure may turn to glorious success.",
+    "author": "Elbert Hubbard"
+  },
+  {
+    "id": "q777",
+    "text": "Love and compassion open our own inner life, reducing stress, distrust and loneliness.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q778",
+    "text": "When one tugs at a single thing in nature, he finds it attached to the rest of the world.",
+    "author": "John Muir"
+  },
+  {
+    "id": "q779",
+    "text": "Compassion and happiness are not a sign of weakness but a sign of strength.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q780",
+    "text": "Through meditation and by giving full attention to one thing at a time, we can learn to direct attention where we choose.",
+    "author": "Eknath Easwaran"
+  },
+  {
+    "id": "q781",
+    "text": "Remember that sometimes not getting what you want is a wonderful stroke of luck.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q782",
+    "text": "If you don't know where you are going, you will probably end up somewhere else.",
+    "author": "Lawrence Peter"
+  },
+  {
+    "id": "q783",
+    "text": "True silence is the rest of the mind; it is to the spirit what sleep is to the body, nourishment and refreshment.",
+    "author": "William Penn"
+  },
+  {
+    "id": "q784",
+    "text": "The foolish man seeks happiness in the distance; the wise grows it under his feet.",
+    "author": "James Openheim"
+  },
+  {
+    "id": "q785",
+    "text": "Lose an hour in the morning, and you will spend all day looking for it.",
+    "author": "Richard Whately"
+  },
+  {
+    "id": "q786",
+    "text": "Everyone should carefully observe which way his heart draws him, and then choose that way with all his strength.",
+    "author": "Hasidic saying"
+  },
+  {
+    "id": "q787",
+    "text": "The fox has many tricks. The hedgehog has but one. But that is the best of all.",
+    "author": "Desiderius Erasmus"
+  },
+  {
+    "id": "q788",
+    "text": "It's important to know that words don't move mountains. Work, exacting work moves mountains.",
+    "author": "Danilo Dolci"
+  },
+  {
+    "id": "q789",
+    "text": "When you dance, your purpose is not to get to a certain place on the floor. It's to enjoy each step along the way.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q790",
+    "text": "Keeping a little ahead of conditions is one of the secrets of business, the trailer seldom goes far.",
+    "author": "Charles Schwab"
+  },
+  {
+    "id": "q791",
+    "text": "The worst bankrupt in the world is the person who has lost his enthusiasm.",
+    "author": "H. W. Arnold"
+  },
+  {
+    "id": "q792",
+    "text": "When you meet someone better than yourself, turn your thoughts to becoming his equal. When you meet someone not as good as you are, look within and examine your own self.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q793",
+    "text": "Your vision will become clear only when you look into your heart. Who looks outside, dreams. Who looks inside, awakens.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q794",
+    "text": "The truest greatness lies in being kind, the truest wisdom in a happy mind.",
+    "author": "Ella Wilcox"
+  },
+  {
+    "id": "q795",
+    "text": "You can't create in a vacuum. Life gives you the material and dreams can propel new beginnings.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q796",
+    "text": "Action may not always bring happiness, but there is no happiness without action.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q797",
+    "text": "The purpose of learning is growth, and our minds, unlike our bodies, can continue growing as we continue to live.",
+    "author": "Mortimer Adler"
+  },
+  {
+    "id": "q798",
+    "text": "If you are patient in one moment of anger, you will escape one hundred days of sorrow.",
+    "author": "Chinese proverb"
+  },
+  {
+    "id": "q799",
+    "text": "How many cares one loses when one decides not to be something but to be someone.",
+    "author": "Coco Chanel"
+  },
+  {
+    "id": "q800",
+    "text": "Love is never lost. If not reciprocated, it will flow back and soften and purify the heart.",
+    "author": "Washington Irving"
+  },
+  {
+    "id": "q801",
+    "text": "Do you want to know who you are? Don't ask. Act! Action will delineate and define you.",
+    "author": "Thomas Jefferson"
+  },
+  {
+    "id": "q802",
+    "text": "Quality is never an accident; it is always the result of intelligent effort.",
+    "author": "John Ruskin"
+  },
+  {
+    "id": "q803",
+    "text": "Your worst enemy cannot harm you as much as your own unguarded thoughts.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q804",
+    "text": "If you change the way you look at things, the things you look at change.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q805",
+    "text": "Life is like a sewer. What you get out of it depends on what you put into it.",
+    "author": "Tom Lehrer"
+  },
+  {
+    "id": "q806",
+    "text": "The only Zen you find on the tops of mountains is the Zen you bring up there.",
+    "author": "Robert Pirsig"
+  },
+  {
+    "id": "q807",
+    "text": "Truth, and goodness, and beauty are but different faces of the same all.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q808",
+    "text": "To give ones self earnestly to the duties due to men, and, while respecting spiritual beings, to keep aloof from them, may be called wisdom.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q809",
+    "text": "It is better to have enough ideas for some of them to be wrong, than to be always right by having no ideas at all.",
+    "author": "Edward de Bono"
+  },
+  {
+    "id": "q810",
+    "text": "Some people are always grumbling because roses have thorns; I am thankful that thorns have roses.",
+    "author": "Alphonse Karr"
+  },
+  {
+    "id": "q811",
+    "text": "The most precious gift we can offer anyone is our attention. When mindfulness embraces those we love, they will bloom like flowers.",
+    "author": "Thich Nhat Hanh"
+  },
+  {
+    "id": "q812",
+    "text": "Successful people ask better questions, and as a result, they get better answers.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q813",
+    "text": "We cannot hold a torch to light another's path without brightening our own.",
+    "author": "Ben Sweetland"
+  },
+  {
+    "id": "q814",
+    "text": "One of the advantages of being disorderly is that one is constantly making exciting discoveries.",
+    "author": "A. A. Milne"
+  },
+  {
+    "id": "q815",
+    "text": "We never understand how little we need in this world until we know the loss of it.",
+    "author": "James Barrie"
+  },
+  {
+    "id": "q816",
+    "text": "The superior man is satisfied and composed; the mean man is always full of distress.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q817",
+    "text": "There is not one big cosmic meaning for all, there is only the meaning we each give to our life.",
+    "author": "Anais Nin"
+  },
+  {
+    "id": "q818",
+    "text": "Work for something because it is good, not just because it stands a chance to succeed.",
+    "author": "Vaclav Havel"
+  },
+  {
+    "id": "q819",
+    "text": "Man is equally incapable of seeing the nothingness from which he emerges and the infinity in which he is engulfed.",
+    "author": "Blaise Pascal"
+  },
+  {
+    "id": "q820",
+    "text": "Wherever a man may happen to turn, whatever a man may undertake, he will always end up by returning to the path which nature has marked out for him.",
+    "author": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "q821",
+    "text": "If you focus on results, you will never change. If you focus on change, you will get results.",
+    "author": "Jack Dixon"
+  },
+  {
+    "id": "q822",
+    "text": "Flow with whatever is happening and let your mind be free. Stay centred by accepting whatever you are doing. This is the ultimate.",
+    "author": "Chuang Tzu"
+  },
+  {
+    "id": "q823",
+    "text": "Respect is not something that you can ask for, buy or borrow. Respect is what you earn from each person no matter their background or status.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q824",
+    "text": "The mark of your ignorance is the depth of your belief in injustice and tragedy. What the caterpillar calls the end of the world, the Master calls the butterfly.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q825",
+    "text": "When we feel love and kindness toward others, it not only makes others feel loved and cared for, but it helps us also to develop inner happiness and peace.",
+    "author": "Tenzin Gyatso"
+  },
+  {
+    "id": "q826",
+    "text": "You can't let praise or criticism get to you. It's a weakness to get caught up in either one.",
+    "author": "John Wooden"
+  },
+  {
+    "id": "q827",
+    "text": "The trouble with most people is that they think with their hopes or fears or wishes rather than with their minds.",
+    "author": "Will Durant"
+  },
+  {
+    "id": "q828",
+    "text": "If you have made mistakes, there is always another chance for you. You may have a fresh start any moment you choose.",
+    "author": "Mary Pickford"
+  },
+  {
+    "id": "q829",
+    "text": "The truth of the matter is that you always know the right thing to do. The hard part is doing it.",
+    "author": "Norman Schwarzkopf"
+  },
+  {
+    "id": "q830",
+    "text": "Listen to your intuition. It will tell you everything you need to know.",
+    "author": "Anthony D'Angelo"
+  },
+  {
+    "id": "q831",
+    "text": "Prosperity depends more on wanting what you have than having what you want.",
+    "author": "Geoffrey F. Abert"
+  },
+  {
+    "id": "q832",
+    "text": "Love does not consist of gazing at each other, but in looking together in the same direction.",
+    "author": "Antoine de Saint-Exupery"
+  },
+  {
+    "id": "q833",
+    "text": "Great are they who see that spiritual is stronger than any material force, that thoughts rule the world.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q834",
+    "text": "If you spend too much time thinking about a thing, you'll never get it done.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q835",
+    "text": "What we think determines what happens to us, so if we want to change our lives, we need to stretch our minds.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q836",
+    "text": "We are all faced with a series of great opportunities brilliantly disguised as impossible situations.",
+    "author": "Charles R. Swindoll"
+  },
+  {
+    "id": "q837",
+    "text": "I seek constantly to improve my manners and graces, for they are the sugar to which all are attracted.",
+    "author": "Og Mandino"
+  },
+  {
+    "id": "q838",
+    "text": "You can adopt the attitude there is nothing you can do, or you can see the challenge as your call to action.",
+    "author": "Catherine Pulsifer"
+  },
+  {
+    "id": "q839",
+    "text": "Everyone is a genius at least once a year. A real genius has his original ideas closer together.",
+    "author": "Georg Lichtenberg"
+  },
+  {
+    "id": "q840",
+    "text": "He can who thinks he can, and he can't who thinks he can't. This is an inexorable, indisputable law.",
+    "author": "Pablo Picasso"
+  },
+  {
+    "id": "q841",
+    "text": "Live through feeling and you will live through love. For feeling is the language of the soul, and feeling is truth.",
+    "author": "Matt Zotti"
+  },
+  {
+    "id": "q842",
+    "text": "Let us revere, let us worship, but erect and open-eyed, the highest, not the lowest; the future, not the past!",
+    "author": "Charlotte Gilman"
+  },
+  {
+    "id": "q843",
+    "text": "Moral excellence comes about as a result of habit. We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q844",
+    "text": "Risk more than others think is safe. Care more than others think is wise. Dream more than others think is practical.Expect more than others think is possible.",
+    "author": "Cadet Maxim"
+  },
+  {
+    "id": "q845",
+    "text": "The most beautiful things in the world cannot be seen or even touched. They must be felt with the heart.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q846",
+    "text": "Divide each difficulty into as many parts as is feasible and necessary to resolve it.",
+    "author": "Rene Descartes"
+  },
+  {
+    "id": "q847",
+    "text": "The past has no power to stop you from being present now. Only your grievance about the past can do that.",
+    "author": "Eckhart Tolle"
+  },
+  {
+    "id": "q848",
+    "text": "Promises are the uniquely human way of ordering the future, making it predictable and reliable to the extent that this is humanly possible.",
+    "author": "Hannah Arendt"
+  },
+  {
+    "id": "q849",
+    "text": "Wishes can be your best avenue of getting what you want when you turn wishes into action. Action moves your wish to the forefront from thought to reality.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q850",
+    "text": "Your ability to learn faster than your competition is your only sustainable competitive advantage.",
+    "author": "Arie de Gues"
+  },
+  {
+    "id": "q851",
+    "text": "If you want your life to be more rewarding, you have to change the way you think.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "id": "q852",
+    "text": "No matter how carefully you plan your goals they will never be more that pipe dreams unless you pursue them with gusto.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "id": "q853",
+    "text": "As we are liberated from our own fear, our presence automatically liberates others.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "q854",
+    "text": "I am not bothered by the fact that I am unknown. I am bothered when I do not know others.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q855",
+    "text": "We don't stop playing because we grow old; we grow old because we stop playing.",
+    "author": "Bernard Shaw"
+  },
+  {
+    "id": "q856",
+    "text": "Everything in the universe goes by indirection. There are no straight lines.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q857",
+    "text": "The greatest pleasure I know is to do a good action by stealth, and to have it found out by accident.",
+    "author": "Charles Lamb"
+  },
+  {
+    "id": "q858",
+    "text": "Im not in this world to live up to your expectations and you're not in this world to live up to mine.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q859",
+    "text": "Gratitude makes sense of our past, brings peace for today, and creates a vision for tomorrow.",
+    "author": "Melody Beattie"
+  },
+  {
+    "id": "q860",
+    "text": "It is only with the heart that one can see rightly, what is essential is invisible to the eye.",
+    "author": "Antoine de Saint-Exupery"
+  },
+  {
+    "id": "q861",
+    "text": "Practice yourself, for heavens sake in little things, and then proceed to greater.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q862",
+    "text": "By going beyond your own problems and taking care of others, you gain inner strength, self-confidence, courage, and a greater sense of calm.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q863",
+    "text": "Each man has his own vocation; his talent is his call. There is one direction in which all space is open to him.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q864",
+    "text": "Learn all you can from the mistakes of others. You won't have time to make them all yourself.",
+    "author": "Alfred Sheinwold"
+  },
+  {
+    "id": "q865",
+    "text": "You will never be happy if you continue to search for what happiness consists of. You will never live if you are looking for the meaning of life.",
+    "author": "Albert Camus"
+  },
+  {
+    "id": "q866",
+    "text": "It is one of the blessings of old friends that you can afford to be stupid with them.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q867",
+    "text": "Bad times have a scientific value. These are occasions a good learner would not miss.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q868",
+    "text": "The key to growth is the introduction of higher dimensions of consciousness into our awareness.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q869",
+    "text": "Opportunity is missed by most because it is dressed in overalls and looks like work.",
+    "author": "Thomas Edison"
+  },
+  {
+    "id": "q870",
+    "text": "Perseverance is a great element of success. If you only knock long enough and loud enough at the gate, you are sure to wake up somebody.",
+    "author": "Henry Longfellow"
+  },
+  {
+    "id": "q871",
+    "text": "In a controversy the instant we feel anger we have already ceased striving for the truth, and have begun striving for ourselves.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q872",
+    "text": "If we could learn to like ourselves, even a little, maybe our cruelties and angers might melt away.",
+    "author": "John Steinbeck"
+  },
+  {
+    "id": "q873",
+    "text": "The right way is not always the popular and easy way. Standing for right when it is unpopular is a true test of moral character.",
+    "author": "Margaret Smith"
+  },
+  {
+    "id": "q874",
+    "text": "There is only one way to happiness and that is to cease worrying about things which are beyond the power of our will.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q875",
+    "text": "To be able to give away riches is mandatory if you wish to possess them. This is the only way that you will be truly rich.",
+    "author": "Mahummad Ali"
+  },
+  {
+    "id": "q876",
+    "text": "Yesterday is history. Tomorrow is a mystery. And today? Today is a gift that's why they call it the present.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q877",
+    "text": "I have been impressed with the urgency of doing. Knowing is not enough; we must apply. Being willing is not enough; we must do.",
+    "author": "Leonardo da Vinci"
+  },
+  {
+    "id": "q878",
+    "text": "Intuition is the supra-logic that cuts out all the routine processes of thought and leaps straight from the problem to the answer.",
+    "author": "Robert Graves"
+  },
+  {
+    "id": "q879",
+    "text": "In order to live free and happily you must sacrifice boredom. It is not always an easy sacrifice.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q880",
+    "text": "One who asks a question is a fool for five minutes; one who does not ask a question remains a fool forever.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q881",
+    "text": "Don't turn away from possible futures before you're certain you don't have anything to learn from them.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q882",
+    "text": "Your destiny isn't just fate; it is how you use your own developed abilities to get what you want.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q883",
+    "text": "Our greatness lies not so much in being able to remake the world as being able to remake ourselves.",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "q884",
+    "text": "The moment one gives close attention to anything, it becomes a mysterious, awesome, indescribably magnificent world in itself.",
+    "author": "Henry Miller"
+  },
+  {
+    "id": "q885",
+    "text": "Love doesn't make the world go round, love is what makes the ride worthwhile.",
+    "author": "Elizabeth Browning"
+  },
+  {
+    "id": "q886",
+    "text": "We can change our lives. We can do, have, and be exactly what we wish.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q887",
+    "text": "Bad things are not the worst things that can happen to us. Nothing is the worst thing that can happen to us!",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q888",
+    "text": "More often than not, anger is actually an indication of weakness rather than of strength.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q889",
+    "text": "Remember always that you not only have the right to be an individual, you have an obligation to be one.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "q890",
+    "text": "Every artist dips his brush in his own soul, and paints his own nature into his pictures.",
+    "author": "Henry Ward Beecher"
+  },
+  {
+    "id": "q891",
+    "text": "Obstacles are those frightful things you see when you take your eyes off your goal.",
+    "author": "Henry Ford"
+  },
+  {
+    "id": "q892",
+    "text": "Man cannot discover new oceans unless he has the courage to lose sight of the shore.",
+    "author": "Andr� Gide"
+  },
+  {
+    "id": "q893",
+    "text": "If we are not fully ourselves, truly in the present moment, we miss everything.",
+    "author": "Thich Nhat Hanh"
+  },
+  {
+    "id": "q894",
+    "text": "Imagination disposes of everything; it creates beauty, justice, and happiness, which are everything in this world.",
+    "author": "Blaise Pascal"
+  },
+  {
+    "id": "q895",
+    "text": "Forgiveness is choosing to love. It is the first skill of self-giving love.",
+    "author": "Mohandas Gandhi"
+  },
+  {
+    "id": "q896",
+    "text": "If someone in your life talked to you the way you talk to yourself, you would have left them long ago.",
+    "author": "Carla Gordon"
+  },
+  {
+    "id": "q897",
+    "text": "When you are content to be simply yourself and don't compare or compete, everybody will respect you.",
+    "author": "Laozi"
+  },
+  {
+    "id": "q898",
+    "text": "Discovery consists of seeing what everybody has seen and thinking what nobody else has thought.",
+    "author": "Jonathan Swift"
+  },
+  {
+    "id": "q899",
+    "text": "If we look at the world with a love of life, the world will reveal its beauty to us.",
+    "author": "Daisaku Ikeda"
+  },
+  {
+    "id": "q900",
+    "text": "Parents can only give good advice or put them on the right paths, but the final forming of a persons character lies in their own hands.",
+    "author": "Anne Frank"
+  },
+  {
+    "id": "q901",
+    "text": "I cannot always control what goes on outside. But I can always control what goes on inside.",
+    "author": "Wayne Dyer"
+  },
+  {
+    "id": "q902",
+    "text": "I prefer to be true to myself, even at the hazard of incurring the ridicule of others, rather than to be false, and to incur my own abhorrence.",
+    "author": "Frederick Douglass"
+  },
+  {
+    "id": "q903",
+    "text": "True happiness means forging a strong spirit that is undefeated, no matter how trying our circumstances.",
+    "author": "Daisaku Ikeda"
+  },
+  {
+    "id": "q904",
+    "text": "Sometimes the most important thing in a whole day is the rest we take between two deep breaths.",
+    "author": "Etty Hillesum"
+  },
+  {
+    "id": "q905",
+    "text": "All fixed set patterns are incapable of adaptability or pliability. The truth is outside of all fixed patterns.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q906",
+    "text": "Character is like a tree and reputation like a shadow. The shadow is what we think of it; the tree is the real thing.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "q907",
+    "text": "Never miss an opportunity to make others happy, even if you have to leave them alone in order to do it.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q908",
+    "text": "Experience is not what happens to a man. It is what a man does with what happens to him.",
+    "author": "Aldous Huxley"
+  },
+  {
+    "id": "q909",
+    "text": "Today, give a stranger a smile without waiting for it may be the joy they need to have a great day.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q910",
+    "text": "Everything that irritates us about others can lead us to an understanding of ourselves.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q911",
+    "text": "We cannot solve our problems with the same thinking we used when we created them.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "q912",
+    "text": "Slow down and everything you are chasing will come around and catch you.",
+    "author": "John De Paola"
+  },
+  {
+    "id": "q913",
+    "text": "Obstacles are those things you see when you take your eyes off the goal.",
+    "author": "Hannah More"
+  },
+  {
+    "id": "q914",
+    "text": "The only way to tell the truth is to speak with kindness. Only the words of a loving man can be heard.",
+    "author": "Henry Thoreau"
+  },
+  {
+    "id": "q915",
+    "text": "Giving up doesn't always mean you are weak; sometimes it means that you are strong enough to let go.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q916",
+    "text": "Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "q917",
+    "text": "The amount of happiness that you have depends on the amount of freedom you have in your heart.",
+    "author": "Thich Nhat Hanh"
+  },
+  {
+    "id": "q918",
+    "text": "Through pride we are ever deceiving ourselves. But deep down below the surface of the average conscience a still, small voice says to us, Something is out of tune.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q919",
+    "text": "It isn't what happens to us that causes us to suffer; it's what we say to ourselves about what happens.",
+    "author": "Pema Chodron"
+  },
+  {
+    "id": "q920",
+    "text": "If you seek truth you will not seek victory by dishonourable means, and if you find truth you will become invincible.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "q921",
+    "text": "Happiness is the reward we get for living to the highest right we know.",
+    "author": "Richard Bach"
+  },
+  {
+    "id": "q922",
+    "text": "The reasonable man adapts himself to the world; the unreasonable man persists in trying to adapt the world to himself. Therefore, all progress depends on the unreasonable man.",
+    "author": "George Shaw"
+  },
+  {
+    "id": "q923",
+    "text": "When one door of happiness closes, another opens; but often we look so long at the closed door that we do not see the one which has been opened for us.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q924",
+    "text": "Money was never a big motivation for me, except as a way to keep score. The real excitement is playing the game.",
+    "author": "Donald Trump"
+  },
+  {
+    "id": "q925",
+    "text": "We are what we repeatedly do. Excellence, then, is not an act but a habit.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q926",
+    "text": "Happiness does not come from having much, but from being attached to little.",
+    "author": "Cheng Yen"
+  },
+  {
+    "id": "q927",
+    "text": "He who controls others may be powerful, but he who has mastered himself is mightier still.",
+    "author": "Lao Tzu"
+  },
+  {
+    "id": "q928",
+    "text": "Mediocrity knows nothing higher than itself, but talent instantly recognizes genius.",
+    "author": "Arthur Conan Doyle"
+  },
+  {
+    "id": "q929",
+    "text": "We could never learn to be brave and patient if there were only joy in the world.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q930",
+    "text": "Positive thinking will let you do everything better than negative thinking will.",
+    "author": "Zig Ziglar"
+  },
+  {
+    "id": "q931",
+    "text": "The greatest good you can do for another is not just share your riches, but reveal to them their own.",
+    "author": "Benjamin Disraeli"
+  },
+  {
+    "id": "q932",
+    "text": "The real measure of your wealth is how much youd be worth if you lost all your money.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q933",
+    "text": "There is one thing you have got to learn about our movement. Three people are better than no people.",
+    "author": "Fannie Hamer"
+  },
+  {
+    "id": "q934",
+    "text": "Without this playing with fantasy no creative work has ever yet come to birth. The debt we owe to the play of the imagination is incalculable.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q935",
+    "text": "Face your deficiencies and acknowledge them; but do not let them master you. Let them teach you patience, sweetness, insight.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "q936",
+    "text": "It is with words as with sunbeams. The more they are condensed, the deeper they burn.",
+    "author": "Robert Southey"
+  },
+  {
+    "id": "q937",
+    "text": "Your outlook on life is a direct reflection on how much you like yourself.",
+    "author": "Lululemon"
+  },
+  {
+    "id": "q938",
+    "text": "If you find yourself in a hole, the first thing to do is stop digging.",
+    "author": "Will Rogers"
+  },
+  {
+    "id": "q939",
+    "text": "You can stand tall without standing on someone. You can be a victor without having victims.",
+    "author": "Harriet Woods"
+  },
+  {
+    "id": "q940",
+    "text": "The most important thing is transforming our minds, for a new way of thinking, a new outlook: we should strive to develop a new inner world.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q941",
+    "text": "We are all inclined to judge ourselves by our ideals; others, by their acts.",
+    "author": "Harold Nicolson"
+  },
+  {
+    "id": "q942",
+    "text": "Knowledge is a process of piling up facts; wisdom lies in their simplification.",
+    "author": "Martin Fischer"
+  },
+  {
+    "id": "q943",
+    "text": "He that respects himself is safe from others; he wears a coat of mail that none can pierce.",
+    "author": "Henry Longfellow"
+  },
+  {
+    "id": "q944",
+    "text": "I cannot say whether things will get better if we change; what I can say is they must change if they are to get better.",
+    "author": "Georg Lichtenberg"
+  },
+  {
+    "id": "q945",
+    "text": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+    "author": "Marie Curie"
+  },
+  {
+    "id": "q946",
+    "text": "Consider how hard it is to change yourself and you'll understand what little chance you have in trying to change others.",
+    "author": "Jacob Braude"
+  },
+  {
+    "id": "q947",
+    "text": "Learn wisdom from the ways of a seedling. A seedling which is never hardened off through stressful situations will never become a strong productive plant.",
+    "author": "Stephen Sigmund"
+  },
+  {
+    "id": "q948",
+    "text": "What lies behind us and what lies before us are small matters compared to what lies within us.",
+    "author": "Oliver Holmes"
+  },
+  {
+    "id": "q949",
+    "text": "If you do what you've always done, you'll get what youve always gotten.",
+    "author": "Tony Robbins"
+  },
+  {
+    "id": "q950",
+    "text": "It is not the mistake that has the most power, instead, it is learning from the mistake to advance your own attributes.",
+    "author": "Byron Roberts"
+  },
+  {
+    "id": "q951",
+    "text": "The important thing is this: to be able at any moment to sacrifice what we are for what we could become.",
+    "author": "Charles Dubois"
+  },
+  {
+    "id": "q952",
+    "text": "Our doubts are traitors and make us lose the good we often might win, by fearing to attempt.",
+    "author": "Jane Addams"
+  },
+  {
+    "id": "q953",
+    "text": "The only limit to our realization of tomorrow will be our doubts of today.",
+    "author": "Franklin Roosevelt"
+  },
+  {
+    "id": "q954",
+    "text": "Deep listening is miraculous for both listener and speaker.When someone receives us with open-hearted, non-judging, intensely interested listening, our spirits expand.",
+    "author": "Sue Patton Thoele"
+  },
+  {
+    "id": "q955",
+    "text": "He who deliberates fully before taking a step will spend his entire life on one leg.",
+    "author": "Chinese proverb"
+  },
+  {
+    "id": "q956",
+    "text": "The greater part of human pain is unnecessary. It is self-created as long as the unobserved mind runs your life.",
+    "author": "Eckhart Tolle"
+  },
+  {
+    "id": "q957",
+    "text": "If you love life, don't waste time, for time is what life is made up of.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "q958",
+    "text": "So long as a person is capable of self-renewal they are a living being.",
+    "author": "Henri-Frederic Amiel"
+  },
+  {
+    "id": "q959",
+    "text": "All that we are is the result of what we have thought. The mind is everything. What we think we become.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q960",
+    "text": "Strong people make as many mistakes as weak people. Difference is that strong people admit their mistakes, laugh at them, learn from them. That is how they become strong.",
+    "author": "Richard Needham"
+  },
+  {
+    "id": "q961",
+    "text": "As the rest of the world is walking out the door, your best friends are the ones walking in.",
+    "author": "Unknown"
+  },
+  {
+    "id": "q962",
+    "text": "What is necessary to change a person is to change his awareness of himself.",
+    "author": "Abraham Maslow"
+  },
+  {
+    "id": "q963",
+    "text": "We are what we think. All that we are arises with our thoughts. With our thoughts, we make the world.",
+    "author": "Buddha"
+  },
+  {
+    "id": "q964",
+    "text": "Give thanks for the rain of life that propels us to reach new horizons.",
+    "author": "Byron Pulsifer"
+  },
+  {
+    "id": "q965",
+    "text": "There is never enough time to do everything, but there is always enough time to do the most important thing.",
+    "author": "Brian Tracy"
+  },
+  {
+    "id": "q966",
+    "text": "Fine words and an insinuating appearance are seldom associated with true virtue",
+    "author": "Confucius"
+  },
+  {
+    "id": "q967",
+    "text": "It is only when the mind and character slumber that the dress can be seen.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q968",
+    "text": "It is not uncommon for people to spend their whole life waiting to start living.",
+    "author": "Eckhart Tolle"
+  },
+  {
+    "id": "q969",
+    "text": "Criticism is something you can easily avoid by saying nothing, doing nothing, and being nothing.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "q970",
+    "text": "Happiness is a perfume you cannot pour on others without getting a few drops on yourself.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q971",
+    "text": "A gem cannot be polished without friction, nor a man perfected without trials.",
+    "author": "Chinese proverb"
+  },
+  {
+    "id": "q972",
+    "text": "All our talents increase in the using, and the every faculty, both good and bad, strengthen by exercise.",
+    "author": "Anne Bronte"
+  },
+  {
+    "id": "q973",
+    "text": "I am not afraid of tomorrow, for I have seen yesterday and I love today.",
+    "author": "William White"
+  },
+  {
+    "id": "q974",
+    "text": "The least of things with a meaning is worth more in life than the greatest of things without it.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "q975",
+    "text": "Most of the shadows of life are caused by standing in our own sunshine.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "q976",
+    "text": "Conflict is the gadfly of thought. It stirs us to observation and memory. It instigates to invention. It shocks us out of sheeplike passivity, and sets us at noting and contriving.",
+    "author": "John Dewey"
+  },
+  {
+    "id": "q977",
+    "text": "If we have a positive mental attitude, then even when surrounded by hostility, we shall not lack inner peace.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q978",
+    "text": "Our ability to achieve happiness and success depends on the strength of our wings.",
+    "author": "Catherine Pulsifer"
+  },
+  {
+    "id": "q979",
+    "text": "Choose a job you love, and you will never have to work a day in your life.",
+    "author": "Confucius"
+  },
+  {
+    "id": "q980",
+    "text": "We do not quit playing because we grow old, we grow old because we quit playing.",
+    "author": "Oliver Holmes"
+  },
+  {
+    "id": "q981",
+    "text": "Belief consists in accepting the affirmations of the soul; Unbelief, in denying them.",
+    "author": "Ralph Emerson"
+  },
+  {
+    "id": "q982",
+    "text": "With realization of ones own potential and self-confidence in ones ability, one can build a better world.",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": "q983",
+    "text": "I will love the light for it shows me the way, yet I will endure the darkness because it shows me the stars.",
+    "author": "Og Mandino"
+  },
+  {
+    "id": "q984",
+    "text": "The world has the habit of making room for the man whose actions show that he knows where he is going.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": "q985",
+    "text": "The poor man is not he who is without a cent, but he who is without a dream.",
+    "author": "Harry Kemp"
+  },
+  {
+    "id": "q986",
+    "text": "Good people are good because they've come to wisdom through failure. We get very little wisdom from success, you know.",
+    "author": "William Saroyan"
+  },
+  {
+    "id": "q987",
+    "text": "Don't judge each day by the harvest you reap but by the seeds you plant.",
+    "author": "Robert Stevenson"
+  },
+  {
+    "id": "q988",
+    "text": "Whenever something negative happens to you, there is a deep lesson concealed within it.",
+    "author": "Eckhart Tolle"
+  },
+  {
+    "id": "q989",
+    "text": "Leaders aren't born they are made. And they are made just like anything else, through hard work. And that's the price well have to pay to achieve that goal, or any goal.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "id": "q990",
+    "text": "When I dare to be powerful, to use my strength in the service of my vision, then it becomes less and less important whether I am afraid.",
+    "author": "Audre Lorde"
+  }
+]

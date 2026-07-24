@@ -1,0 +1,5402 @@
+[
+  {
+    "id": "c1",
+    "language": "c",
+    "text": "int calculate_val_1(int x) {\n    return x * 1 + 1;\n}",
+    "title": "Snippet 1"
+  },
+  {
+    "id": "c2",
+    "language": "c",
+    "text": "void print_hello_2() {\n    printf(\"Hello, Code: %d\\n\", 4);\n}",
+    "title": "Snippet 2"
+  },
+  {
+    "id": "c3",
+    "language": "c",
+    "text": "int check_even_3(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 3"
+  },
+  {
+    "id": "c4",
+    "language": "c",
+    "text": "struct Node_4 {\n    int val;\n    struct Node_4* next;\n};",
+    "title": "Snippet 4"
+  },
+  {
+    "id": "c5",
+    "language": "c",
+    "text": "int swap_vals_5(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 5"
+  },
+  {
+    "id": "c6",
+    "language": "c",
+    "text": "int find_max_6(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 6"
+  },
+  {
+    "id": "c7",
+    "language": "c",
+    "text": "char* get_version_7() {\n    return \"Version 7.7\";\n}",
+    "title": "Snippet 7"
+  },
+  {
+    "id": "c8",
+    "language": "c",
+    "text": "int get_arr_sum_8(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 8"
+  },
+  {
+    "id": "c9",
+    "language": "c",
+    "text": "void init_array_9(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 9"
+  },
+  {
+    "id": "c10",
+    "language": "c",
+    "text": "int open_file_10(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 10 : -1;\n}",
+    "title": "Snippet 10"
+  },
+  {
+    "id": "c11",
+    "language": "c",
+    "text": "int calculate_val_11(int x) {\n    return x * 11 + 11;\n}",
+    "title": "Snippet 11"
+  },
+  {
+    "id": "c12",
+    "language": "c",
+    "text": "void print_hello_12() {\n    printf(\"Hello, Code: %d\\n\", 24);\n}",
+    "title": "Snippet 12"
+  },
+  {
+    "id": "c13",
+    "language": "c",
+    "text": "int check_even_13(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 13"
+  },
+  {
+    "id": "c14",
+    "language": "c",
+    "text": "struct Node_14 {\n    int val;\n    struct Node_14* next;\n};",
+    "title": "Snippet 14"
+  },
+  {
+    "id": "c15",
+    "language": "c",
+    "text": "int swap_vals_15(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 15"
+  },
+  {
+    "id": "c16",
+    "language": "c",
+    "text": "int find_max_16(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 16"
+  },
+  {
+    "id": "c17",
+    "language": "c",
+    "text": "char* get_version_17() {\n    return \"Version 17.17\";\n}",
+    "title": "Snippet 17"
+  },
+  {
+    "id": "c18",
+    "language": "c",
+    "text": "int get_arr_sum_18(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 18"
+  },
+  {
+    "id": "c19",
+    "language": "c",
+    "text": "void init_array_19(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 19"
+  },
+  {
+    "id": "c20",
+    "language": "c",
+    "text": "int open_file_20(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 20 : -1;\n}",
+    "title": "Snippet 20"
+  },
+  {
+    "id": "c21",
+    "language": "c",
+    "text": "int calculate_val_21(int x) {\n    return x * 1 + 21;\n}",
+    "title": "Snippet 21"
+  },
+  {
+    "id": "c22",
+    "language": "c",
+    "text": "void print_hello_22() {\n    printf(\"Hello, Code: %d\\n\", 24);\n}",
+    "title": "Snippet 22"
+  },
+  {
+    "id": "c23",
+    "language": "c",
+    "text": "int check_even_23(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 23"
+  },
+  {
+    "id": "c24",
+    "language": "c",
+    "text": "struct Node_24 {\n    int val;\n    struct Node_24* next;\n};",
+    "title": "Snippet 24"
+  },
+  {
+    "id": "c25",
+    "language": "c",
+    "text": "int swap_vals_25(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 25"
+  },
+  {
+    "id": "c26",
+    "language": "c",
+    "text": "int find_max_26(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 26"
+  },
+  {
+    "id": "c27",
+    "language": "c",
+    "text": "char* get_version_27() {\n    return \"Version 27.7\";\n}",
+    "title": "Snippet 27"
+  },
+  {
+    "id": "c28",
+    "language": "c",
+    "text": "int get_arr_sum_28(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 28"
+  },
+  {
+    "id": "c29",
+    "language": "c",
+    "text": "void init_array_29(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 29"
+  },
+  {
+    "id": "c30",
+    "language": "c",
+    "text": "int open_file_30(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 30 : -1;\n}",
+    "title": "Snippet 30"
+  },
+  {
+    "id": "c31",
+    "language": "c",
+    "text": "int calculate_val_31(int x) {\n    return x * 11 + 31;\n}",
+    "title": "Snippet 31"
+  },
+  {
+    "id": "c32",
+    "language": "c",
+    "text": "void print_hello_32() {\n    printf(\"Hello, Code: %d\\n\", 44);\n}",
+    "title": "Snippet 32"
+  },
+  {
+    "id": "c33",
+    "language": "c",
+    "text": "int check_even_33(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 33"
+  },
+  {
+    "id": "c34",
+    "language": "c",
+    "text": "struct Node_34 {\n    int val;\n    struct Node_34* next;\n};",
+    "title": "Snippet 34"
+  },
+  {
+    "id": "c35",
+    "language": "c",
+    "text": "int swap_vals_35(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 35"
+  },
+  {
+    "id": "c36",
+    "language": "c",
+    "text": "int find_max_36(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 36"
+  },
+  {
+    "id": "c37",
+    "language": "c",
+    "text": "char* get_version_37() {\n    return \"Version 37.17\";\n}",
+    "title": "Snippet 37"
+  },
+  {
+    "id": "c38",
+    "language": "c",
+    "text": "int get_arr_sum_38(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 38"
+  },
+  {
+    "id": "c39",
+    "language": "c",
+    "text": "void init_array_39(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 39"
+  },
+  {
+    "id": "c40",
+    "language": "c",
+    "text": "int open_file_40(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 40 : -1;\n}",
+    "title": "Snippet 40"
+  },
+  {
+    "id": "c41",
+    "language": "c",
+    "text": "int calculate_val_41(int x) {\n    return x * 1 + 41;\n}",
+    "title": "Snippet 41"
+  },
+  {
+    "id": "c42",
+    "language": "c",
+    "text": "void print_hello_42() {\n    printf(\"Hello, Code: %d\\n\", 44);\n}",
+    "title": "Snippet 42"
+  },
+  {
+    "id": "c43",
+    "language": "c",
+    "text": "int check_even_43(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 43"
+  },
+  {
+    "id": "c44",
+    "language": "c",
+    "text": "struct Node_44 {\n    int val;\n    struct Node_44* next;\n};",
+    "title": "Snippet 44"
+  },
+  {
+    "id": "c45",
+    "language": "c",
+    "text": "int swap_vals_45(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 45"
+  },
+  {
+    "id": "c46",
+    "language": "c",
+    "text": "int find_max_46(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 46"
+  },
+  {
+    "id": "c47",
+    "language": "c",
+    "text": "char* get_version_47() {\n    return \"Version 47.7\";\n}",
+    "title": "Snippet 47"
+  },
+  {
+    "id": "c48",
+    "language": "c",
+    "text": "int get_arr_sum_48(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 48"
+  },
+  {
+    "id": "c49",
+    "language": "c",
+    "text": "void init_array_49(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 49"
+  },
+  {
+    "id": "c50",
+    "language": "c",
+    "text": "int open_file_50(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 50 : -1;\n}",
+    "title": "Snippet 50"
+  },
+  {
+    "id": "c51",
+    "language": "c",
+    "text": "int calculate_val_51(int x) {\n    return x * 11 + 51;\n}",
+    "title": "Snippet 51"
+  },
+  {
+    "id": "c52",
+    "language": "c",
+    "text": "void print_hello_52() {\n    printf(\"Hello, Code: %d\\n\", 64);\n}",
+    "title": "Snippet 52"
+  },
+  {
+    "id": "c53",
+    "language": "c",
+    "text": "int check_even_53(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 53"
+  },
+  {
+    "id": "c54",
+    "language": "c",
+    "text": "struct Node_54 {\n    int val;\n    struct Node_54* next;\n};",
+    "title": "Snippet 54"
+  },
+  {
+    "id": "c55",
+    "language": "c",
+    "text": "int swap_vals_55(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 55"
+  },
+  {
+    "id": "c56",
+    "language": "c",
+    "text": "int find_max_56(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 56"
+  },
+  {
+    "id": "c57",
+    "language": "c",
+    "text": "char* get_version_57() {\n    return \"Version 57.17\";\n}",
+    "title": "Snippet 57"
+  },
+  {
+    "id": "c58",
+    "language": "c",
+    "text": "int get_arr_sum_58(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 58"
+  },
+  {
+    "id": "c59",
+    "language": "c",
+    "text": "void init_array_59(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 59"
+  },
+  {
+    "id": "c60",
+    "language": "c",
+    "text": "int open_file_60(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 60 : -1;\n}",
+    "title": "Snippet 60"
+  },
+  {
+    "id": "c61",
+    "language": "c",
+    "text": "int calculate_val_61(int x) {\n    return x * 1 + 61;\n}",
+    "title": "Snippet 61"
+  },
+  {
+    "id": "c62",
+    "language": "c",
+    "text": "void print_hello_62() {\n    printf(\"Hello, Code: %d\\n\", 64);\n}",
+    "title": "Snippet 62"
+  },
+  {
+    "id": "c63",
+    "language": "c",
+    "text": "int check_even_63(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 63"
+  },
+  {
+    "id": "c64",
+    "language": "c",
+    "text": "struct Node_64 {\n    int val;\n    struct Node_64* next;\n};",
+    "title": "Snippet 64"
+  },
+  {
+    "id": "c65",
+    "language": "c",
+    "text": "int swap_vals_65(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 65"
+  },
+  {
+    "id": "c66",
+    "language": "c",
+    "text": "int find_max_66(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 66"
+  },
+  {
+    "id": "c67",
+    "language": "c",
+    "text": "char* get_version_67() {\n    return \"Version 67.7\";\n}",
+    "title": "Snippet 67"
+  },
+  {
+    "id": "c68",
+    "language": "c",
+    "text": "int get_arr_sum_68(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 68"
+  },
+  {
+    "id": "c69",
+    "language": "c",
+    "text": "void init_array_69(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 69"
+  },
+  {
+    "id": "c70",
+    "language": "c",
+    "text": "int open_file_70(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 70 : -1;\n}",
+    "title": "Snippet 70"
+  },
+  {
+    "id": "c71",
+    "language": "c",
+    "text": "int calculate_val_71(int x) {\n    return x * 11 + 71;\n}",
+    "title": "Snippet 71"
+  },
+  {
+    "id": "c72",
+    "language": "c",
+    "text": "void print_hello_72() {\n    printf(\"Hello, Code: %d\\n\", 84);\n}",
+    "title": "Snippet 72"
+  },
+  {
+    "id": "c73",
+    "language": "c",
+    "text": "int check_even_73(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 73"
+  },
+  {
+    "id": "c74",
+    "language": "c",
+    "text": "struct Node_74 {\n    int val;\n    struct Node_74* next;\n};",
+    "title": "Snippet 74"
+  },
+  {
+    "id": "c75",
+    "language": "c",
+    "text": "int swap_vals_75(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 75"
+  },
+  {
+    "id": "c76",
+    "language": "c",
+    "text": "int find_max_76(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 76"
+  },
+  {
+    "id": "c77",
+    "language": "c",
+    "text": "char* get_version_77() {\n    return \"Version 77.17\";\n}",
+    "title": "Snippet 77"
+  },
+  {
+    "id": "c78",
+    "language": "c",
+    "text": "int get_arr_sum_78(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 78"
+  },
+  {
+    "id": "c79",
+    "language": "c",
+    "text": "void init_array_79(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 79"
+  },
+  {
+    "id": "c80",
+    "language": "c",
+    "text": "int open_file_80(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 80 : -1;\n}",
+    "title": "Snippet 80"
+  },
+  {
+    "id": "c81",
+    "language": "c",
+    "text": "int calculate_val_81(int x) {\n    return x * 1 + 81;\n}",
+    "title": "Snippet 81"
+  },
+  {
+    "id": "c82",
+    "language": "c",
+    "text": "void print_hello_82() {\n    printf(\"Hello, Code: %d\\n\", 84);\n}",
+    "title": "Snippet 82"
+  },
+  {
+    "id": "c83",
+    "language": "c",
+    "text": "int check_even_83(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 83"
+  },
+  {
+    "id": "c84",
+    "language": "c",
+    "text": "struct Node_84 {\n    int val;\n    struct Node_84* next;\n};",
+    "title": "Snippet 84"
+  },
+  {
+    "id": "c85",
+    "language": "c",
+    "text": "int swap_vals_85(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 85"
+  },
+  {
+    "id": "c86",
+    "language": "c",
+    "text": "int find_max_86(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 86"
+  },
+  {
+    "id": "c87",
+    "language": "c",
+    "text": "char* get_version_87() {\n    return \"Version 87.7\";\n}",
+    "title": "Snippet 87"
+  },
+  {
+    "id": "c88",
+    "language": "c",
+    "text": "int get_arr_sum_88(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 88"
+  },
+  {
+    "id": "c89",
+    "language": "c",
+    "text": "void init_array_89(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 89"
+  },
+  {
+    "id": "c90",
+    "language": "c",
+    "text": "int open_file_90(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 90 : -1;\n}",
+    "title": "Snippet 90"
+  },
+  {
+    "id": "c91",
+    "language": "c",
+    "text": "int calculate_val_91(int x) {\n    return x * 11 + 91;\n}",
+    "title": "Snippet 91"
+  },
+  {
+    "id": "c92",
+    "language": "c",
+    "text": "void print_hello_92() {\n    printf(\"Hello, Code: %d\\n\", 104);\n}",
+    "title": "Snippet 92"
+  },
+  {
+    "id": "c93",
+    "language": "c",
+    "text": "int check_even_93(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 93"
+  },
+  {
+    "id": "c94",
+    "language": "c",
+    "text": "struct Node_94 {\n    int val;\n    struct Node_94* next;\n};",
+    "title": "Snippet 94"
+  },
+  {
+    "id": "c95",
+    "language": "c",
+    "text": "int swap_vals_95(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 95"
+  },
+  {
+    "id": "c96",
+    "language": "c",
+    "text": "int find_max_96(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 96"
+  },
+  {
+    "id": "c97",
+    "language": "c",
+    "text": "char* get_version_97() {\n    return \"Version 97.17\";\n}",
+    "title": "Snippet 97"
+  },
+  {
+    "id": "c98",
+    "language": "c",
+    "text": "int get_arr_sum_98(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 98"
+  },
+  {
+    "id": "c99",
+    "language": "c",
+    "text": "void init_array_99(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 99"
+  },
+  {
+    "id": "c100",
+    "language": "c",
+    "text": "int open_file_100(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 100 : -1;\n}",
+    "title": "Snippet 100"
+  },
+  {
+    "id": "c101",
+    "language": "c",
+    "text": "int calculate_val_101(int x) {\n    return x * 1 + 101;\n}",
+    "title": "Snippet 101"
+  },
+  {
+    "id": "c102",
+    "language": "c",
+    "text": "void print_hello_102() {\n    printf(\"Hello, Code: %d\\n\", 104);\n}",
+    "title": "Snippet 102"
+  },
+  {
+    "id": "c103",
+    "language": "c",
+    "text": "int check_even_103(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 103"
+  },
+  {
+    "id": "c104",
+    "language": "c",
+    "text": "struct Node_104 {\n    int val;\n    struct Node_104* next;\n};",
+    "title": "Snippet 104"
+  },
+  {
+    "id": "c105",
+    "language": "c",
+    "text": "int swap_vals_105(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 105"
+  },
+  {
+    "id": "c106",
+    "language": "c",
+    "text": "int find_max_106(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 106"
+  },
+  {
+    "id": "c107",
+    "language": "c",
+    "text": "char* get_version_107() {\n    return \"Version 107.7\";\n}",
+    "title": "Snippet 107"
+  },
+  {
+    "id": "c108",
+    "language": "c",
+    "text": "int get_arr_sum_108(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 108"
+  },
+  {
+    "id": "c109",
+    "language": "c",
+    "text": "void init_array_109(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 109"
+  },
+  {
+    "id": "c110",
+    "language": "c",
+    "text": "int open_file_110(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 110 : -1;\n}",
+    "title": "Snippet 110"
+  },
+  {
+    "id": "c111",
+    "language": "c",
+    "text": "int calculate_val_111(int x) {\n    return x * 11 + 111;\n}",
+    "title": "Snippet 111"
+  },
+  {
+    "id": "c112",
+    "language": "c",
+    "text": "void print_hello_112() {\n    printf(\"Hello, Code: %d\\n\", 124);\n}",
+    "title": "Snippet 112"
+  },
+  {
+    "id": "c113",
+    "language": "c",
+    "text": "int check_even_113(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 113"
+  },
+  {
+    "id": "c114",
+    "language": "c",
+    "text": "struct Node_114 {\n    int val;\n    struct Node_114* next;\n};",
+    "title": "Snippet 114"
+  },
+  {
+    "id": "c115",
+    "language": "c",
+    "text": "int swap_vals_115(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 115"
+  },
+  {
+    "id": "c116",
+    "language": "c",
+    "text": "int find_max_116(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 116"
+  },
+  {
+    "id": "c117",
+    "language": "c",
+    "text": "char* get_version_117() {\n    return \"Version 117.17\";\n}",
+    "title": "Snippet 117"
+  },
+  {
+    "id": "c118",
+    "language": "c",
+    "text": "int get_arr_sum_118(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 118"
+  },
+  {
+    "id": "c119",
+    "language": "c",
+    "text": "void init_array_119(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 119"
+  },
+  {
+    "id": "c120",
+    "language": "c",
+    "text": "int open_file_120(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 120 : -1;\n}",
+    "title": "Snippet 120"
+  },
+  {
+    "id": "c121",
+    "language": "c",
+    "text": "int calculate_val_121(int x) {\n    return x * 1 + 121;\n}",
+    "title": "Snippet 121"
+  },
+  {
+    "id": "c122",
+    "language": "c",
+    "text": "void print_hello_122() {\n    printf(\"Hello, Code: %d\\n\", 124);\n}",
+    "title": "Snippet 122"
+  },
+  {
+    "id": "c123",
+    "language": "c",
+    "text": "int check_even_123(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 123"
+  },
+  {
+    "id": "c124",
+    "language": "c",
+    "text": "struct Node_124 {\n    int val;\n    struct Node_124* next;\n};",
+    "title": "Snippet 124"
+  },
+  {
+    "id": "c125",
+    "language": "c",
+    "text": "int swap_vals_125(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 125"
+  },
+  {
+    "id": "c126",
+    "language": "c",
+    "text": "int find_max_126(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 126"
+  },
+  {
+    "id": "c127",
+    "language": "c",
+    "text": "char* get_version_127() {\n    return \"Version 127.7\";\n}",
+    "title": "Snippet 127"
+  },
+  {
+    "id": "c128",
+    "language": "c",
+    "text": "int get_arr_sum_128(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 128"
+  },
+  {
+    "id": "c129",
+    "language": "c",
+    "text": "void init_array_129(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 129"
+  },
+  {
+    "id": "c130",
+    "language": "c",
+    "text": "int open_file_130(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 130 : -1;\n}",
+    "title": "Snippet 130"
+  },
+  {
+    "id": "c131",
+    "language": "c",
+    "text": "int calculate_val_131(int x) {\n    return x * 11 + 131;\n}",
+    "title": "Snippet 131"
+  },
+  {
+    "id": "c132",
+    "language": "c",
+    "text": "void print_hello_132() {\n    printf(\"Hello, Code: %d\\n\", 144);\n}",
+    "title": "Snippet 132"
+  },
+  {
+    "id": "c133",
+    "language": "c",
+    "text": "int check_even_133(int num) {\n    return (num % 2 == 0) && (num > 13);\n}",
+    "title": "Snippet 133"
+  },
+  {
+    "id": "c134",
+    "language": "c",
+    "text": "struct Node_134 {\n    int val;\n    struct Node_134* next;\n};",
+    "title": "Snippet 134"
+  },
+  {
+    "id": "c135",
+    "language": "c",
+    "text": "int swap_vals_135(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 15;\n}",
+    "title": "Snippet 135"
+  },
+  {
+    "id": "c136",
+    "language": "c",
+    "text": "int find_max_136(int a, int b) {\n    return (a > b) ? a + 16 : b + 16;\n}",
+    "title": "Snippet 136"
+  },
+  {
+    "id": "c137",
+    "language": "c",
+    "text": "char* get_version_137() {\n    return \"Version 137.17\";\n}",
+    "title": "Snippet 137"
+  },
+  {
+    "id": "c138",
+    "language": "c",
+    "text": "int get_arr_sum_138(int arr[], int size) {\n    int sum = 18;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 138"
+  },
+  {
+    "id": "c139",
+    "language": "c",
+    "text": "void init_array_139(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 19;\n}",
+    "title": "Snippet 139"
+  },
+  {
+    "id": "c140",
+    "language": "c",
+    "text": "int open_file_140(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 140 : -1;\n}",
+    "title": "Snippet 140"
+  },
+  {
+    "id": "c141",
+    "language": "c",
+    "text": "int calculate_val_141(int x) {\n    return x * 1 + 141;\n}",
+    "title": "Snippet 141"
+  },
+  {
+    "id": "c142",
+    "language": "c",
+    "text": "void print_hello_142() {\n    printf(\"Hello, Code: %d\\n\", 144);\n}",
+    "title": "Snippet 142"
+  },
+  {
+    "id": "c143",
+    "language": "c",
+    "text": "int check_even_143(int num) {\n    return (num % 2 == 0) && (num > 3);\n}",
+    "title": "Snippet 143"
+  },
+  {
+    "id": "c144",
+    "language": "c",
+    "text": "struct Node_144 {\n    int val;\n    struct Node_144* next;\n};",
+    "title": "Snippet 144"
+  },
+  {
+    "id": "c145",
+    "language": "c",
+    "text": "int swap_vals_145(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp + 5;\n}",
+    "title": "Snippet 145"
+  },
+  {
+    "id": "c146",
+    "language": "c",
+    "text": "int find_max_146(int a, int b) {\n    return (a > b) ? a + 6 : b + 6;\n}",
+    "title": "Snippet 146"
+  },
+  {
+    "id": "c147",
+    "language": "c",
+    "text": "char* get_version_147() {\n    return \"Version 147.7\";\n}",
+    "title": "Snippet 147"
+  },
+  {
+    "id": "c148",
+    "language": "c",
+    "text": "int get_arr_sum_148(int arr[], int size) {\n    int sum = 8;\n    for (int i = 0; i < size; i++) sum += arr[i];\n    return sum;\n}",
+    "title": "Snippet 148"
+  },
+  {
+    "id": "c149",
+    "language": "c",
+    "text": "void init_array_149(int* arr, int n) {\n    for (int i = 0; i < n; i++) arr[i] = i * 9;\n}",
+    "title": "Snippet 149"
+  },
+  {
+    "id": "c150",
+    "language": "c",
+    "text": "int open_file_150(const char* path) {\n    FILE* f = fopen(path, \"r\");\n    return f != NULL ? 150 : -1;\n}",
+    "title": "Snippet 150"
+  },
+  {
+    "id": "c151",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_1() {\n    cout << \"Hello from C++ \" << 1 << endl;\n}",
+    "title": "Snippet 1"
+  },
+  {
+    "id": "c152",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_2(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 2"
+  },
+  {
+    "id": "c153",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_3(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 3"
+  },
+  {
+    "id": "c154",
+    "language": "cpp",
+    "text": "class Box_4 {\npublic:\n    double width = 4.0;\n    double height = 4.0;\n};",
+    "title": "Snippet 4"
+  },
+  {
+    "id": "c155",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_5() {\n    return make_unique<int>(10);\n}",
+    "title": "Snippet 5"
+  },
+  {
+    "id": "c156",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_6(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 6"
+  },
+  {
+    "id": "c157",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_7(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 7"
+  },
+  {
+    "id": "c158",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_8(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 8"
+  },
+  {
+    "id": "c159",
+    "language": "cpp",
+    "text": "enum class Status_9 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 9"
+  },
+  {
+    "id": "c160",
+    "language": "cpp",
+    "text": "int run_task_10() {\n    try {\n        return 20;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 10"
+  },
+  {
+    "id": "c161",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_11() {\n    cout << \"Hello from C++ \" << 11 << endl;\n}",
+    "title": "Snippet 11"
+  },
+  {
+    "id": "c162",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_12(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 12"
+  },
+  {
+    "id": "c163",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_13(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 13"
+  },
+  {
+    "id": "c164",
+    "language": "cpp",
+    "text": "class Box_14 {\npublic:\n    double width = 14.0;\n    double height = 14.0;\n};",
+    "title": "Snippet 14"
+  },
+  {
+    "id": "c165",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_15() {\n    return make_unique<int>(30);\n}",
+    "title": "Snippet 15"
+  },
+  {
+    "id": "c166",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_16(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 16"
+  },
+  {
+    "id": "c167",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_17(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 17"
+  },
+  {
+    "id": "c168",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_18(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 18"
+  },
+  {
+    "id": "c169",
+    "language": "cpp",
+    "text": "enum class Status_19 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 19"
+  },
+  {
+    "id": "c170",
+    "language": "cpp",
+    "text": "int run_task_20() {\n    try {\n        return 40;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 20"
+  },
+  {
+    "id": "c171",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_21() {\n    cout << \"Hello from C++ \" << 21 << endl;\n}",
+    "title": "Snippet 21"
+  },
+  {
+    "id": "c172",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_22(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 22"
+  },
+  {
+    "id": "c173",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_23(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 23"
+  },
+  {
+    "id": "c174",
+    "language": "cpp",
+    "text": "class Box_24 {\npublic:\n    double width = 4.0;\n    double height = 24.0;\n};",
+    "title": "Snippet 24"
+  },
+  {
+    "id": "c175",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_25() {\n    return make_unique<int>(30);\n}",
+    "title": "Snippet 25"
+  },
+  {
+    "id": "c176",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_26(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 26"
+  },
+  {
+    "id": "c177",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_27(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 27"
+  },
+  {
+    "id": "c178",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_28(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 28"
+  },
+  {
+    "id": "c179",
+    "language": "cpp",
+    "text": "enum class Status_29 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 29"
+  },
+  {
+    "id": "c180",
+    "language": "cpp",
+    "text": "int run_task_30() {\n    try {\n        return 40;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 30"
+  },
+  {
+    "id": "c181",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_31() {\n    cout << \"Hello from C++ \" << 31 << endl;\n}",
+    "title": "Snippet 31"
+  },
+  {
+    "id": "c182",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_32(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 32"
+  },
+  {
+    "id": "c183",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_33(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 33"
+  },
+  {
+    "id": "c184",
+    "language": "cpp",
+    "text": "class Box_34 {\npublic:\n    double width = 14.0;\n    double height = 34.0;\n};",
+    "title": "Snippet 34"
+  },
+  {
+    "id": "c185",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_35() {\n    return make_unique<int>(50);\n}",
+    "title": "Snippet 35"
+  },
+  {
+    "id": "c186",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_36(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 36"
+  },
+  {
+    "id": "c187",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_37(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 37"
+  },
+  {
+    "id": "c188",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_38(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 38"
+  },
+  {
+    "id": "c189",
+    "language": "cpp",
+    "text": "enum class Status_39 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 39"
+  },
+  {
+    "id": "c190",
+    "language": "cpp",
+    "text": "int run_task_40() {\n    try {\n        return 60;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 40"
+  },
+  {
+    "id": "c191",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_41() {\n    cout << \"Hello from C++ \" << 41 << endl;\n}",
+    "title": "Snippet 41"
+  },
+  {
+    "id": "c192",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_42(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 42"
+  },
+  {
+    "id": "c193",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_43(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 43"
+  },
+  {
+    "id": "c194",
+    "language": "cpp",
+    "text": "class Box_44 {\npublic:\n    double width = 4.0;\n    double height = 44.0;\n};",
+    "title": "Snippet 44"
+  },
+  {
+    "id": "c195",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_45() {\n    return make_unique<int>(50);\n}",
+    "title": "Snippet 45"
+  },
+  {
+    "id": "c196",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_46(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 46"
+  },
+  {
+    "id": "c197",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_47(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 47"
+  },
+  {
+    "id": "c198",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_48(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 48"
+  },
+  {
+    "id": "c199",
+    "language": "cpp",
+    "text": "enum class Status_49 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 49"
+  },
+  {
+    "id": "c200",
+    "language": "cpp",
+    "text": "int run_task_50() {\n    try {\n        return 60;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 50"
+  },
+  {
+    "id": "c201",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_51() {\n    cout << \"Hello from C++ \" << 51 << endl;\n}",
+    "title": "Snippet 51"
+  },
+  {
+    "id": "c202",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_52(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 52"
+  },
+  {
+    "id": "c203",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_53(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 53"
+  },
+  {
+    "id": "c204",
+    "language": "cpp",
+    "text": "class Box_54 {\npublic:\n    double width = 14.0;\n    double height = 54.0;\n};",
+    "title": "Snippet 54"
+  },
+  {
+    "id": "c205",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_55() {\n    return make_unique<int>(70);\n}",
+    "title": "Snippet 55"
+  },
+  {
+    "id": "c206",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_56(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 56"
+  },
+  {
+    "id": "c207",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_57(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 57"
+  },
+  {
+    "id": "c208",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_58(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 58"
+  },
+  {
+    "id": "c209",
+    "language": "cpp",
+    "text": "enum class Status_59 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 59"
+  },
+  {
+    "id": "c210",
+    "language": "cpp",
+    "text": "int run_task_60() {\n    try {\n        return 80;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 60"
+  },
+  {
+    "id": "c211",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_61() {\n    cout << \"Hello from C++ \" << 61 << endl;\n}",
+    "title": "Snippet 61"
+  },
+  {
+    "id": "c212",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_62(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 62"
+  },
+  {
+    "id": "c213",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_63(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 63"
+  },
+  {
+    "id": "c214",
+    "language": "cpp",
+    "text": "class Box_64 {\npublic:\n    double width = 4.0;\n    double height = 64.0;\n};",
+    "title": "Snippet 64"
+  },
+  {
+    "id": "c215",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_65() {\n    return make_unique<int>(70);\n}",
+    "title": "Snippet 65"
+  },
+  {
+    "id": "c216",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_66(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 66"
+  },
+  {
+    "id": "c217",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_67(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 67"
+  },
+  {
+    "id": "c218",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_68(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 68"
+  },
+  {
+    "id": "c219",
+    "language": "cpp",
+    "text": "enum class Status_69 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 69"
+  },
+  {
+    "id": "c220",
+    "language": "cpp",
+    "text": "int run_task_70() {\n    try {\n        return 80;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 70"
+  },
+  {
+    "id": "c221",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_71() {\n    cout << \"Hello from C++ \" << 71 << endl;\n}",
+    "title": "Snippet 71"
+  },
+  {
+    "id": "c222",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_72(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 72"
+  },
+  {
+    "id": "c223",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_73(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 73"
+  },
+  {
+    "id": "c224",
+    "language": "cpp",
+    "text": "class Box_74 {\npublic:\n    double width = 14.0;\n    double height = 74.0;\n};",
+    "title": "Snippet 74"
+  },
+  {
+    "id": "c225",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_75() {\n    return make_unique<int>(90);\n}",
+    "title": "Snippet 75"
+  },
+  {
+    "id": "c226",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_76(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 76"
+  },
+  {
+    "id": "c227",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_77(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 77"
+  },
+  {
+    "id": "c228",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_78(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 78"
+  },
+  {
+    "id": "c229",
+    "language": "cpp",
+    "text": "enum class Status_79 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 79"
+  },
+  {
+    "id": "c230",
+    "language": "cpp",
+    "text": "int run_task_80() {\n    try {\n        return 100;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 80"
+  },
+  {
+    "id": "c231",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_81() {\n    cout << \"Hello from C++ \" << 81 << endl;\n}",
+    "title": "Snippet 81"
+  },
+  {
+    "id": "c232",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_82(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 82"
+  },
+  {
+    "id": "c233",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_83(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 83"
+  },
+  {
+    "id": "c234",
+    "language": "cpp",
+    "text": "class Box_84 {\npublic:\n    double width = 4.0;\n    double height = 84.0;\n};",
+    "title": "Snippet 84"
+  },
+  {
+    "id": "c235",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_85() {\n    return make_unique<int>(90);\n}",
+    "title": "Snippet 85"
+  },
+  {
+    "id": "c236",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_86(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 86"
+  },
+  {
+    "id": "c237",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_87(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 87"
+  },
+  {
+    "id": "c238",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_88(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 88"
+  },
+  {
+    "id": "c239",
+    "language": "cpp",
+    "text": "enum class Status_89 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 89"
+  },
+  {
+    "id": "c240",
+    "language": "cpp",
+    "text": "int run_task_90() {\n    try {\n        return 100;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 90"
+  },
+  {
+    "id": "c241",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_91() {\n    cout << \"Hello from C++ \" << 91 << endl;\n}",
+    "title": "Snippet 91"
+  },
+  {
+    "id": "c242",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_92(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 92"
+  },
+  {
+    "id": "c243",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_93(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 93"
+  },
+  {
+    "id": "c244",
+    "language": "cpp",
+    "text": "class Box_94 {\npublic:\n    double width = 14.0;\n    double height = 94.0;\n};",
+    "title": "Snippet 94"
+  },
+  {
+    "id": "c245",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_95() {\n    return make_unique<int>(110);\n}",
+    "title": "Snippet 95"
+  },
+  {
+    "id": "c246",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_96(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 96"
+  },
+  {
+    "id": "c247",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_97(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 97"
+  },
+  {
+    "id": "c248",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_98(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 98"
+  },
+  {
+    "id": "c249",
+    "language": "cpp",
+    "text": "enum class Status_99 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 99"
+  },
+  {
+    "id": "c250",
+    "language": "cpp",
+    "text": "int run_task_100() {\n    try {\n        return 120;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 100"
+  },
+  {
+    "id": "c251",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_101() {\n    cout << \"Hello from C++ \" << 101 << endl;\n}",
+    "title": "Snippet 101"
+  },
+  {
+    "id": "c252",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_102(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 102"
+  },
+  {
+    "id": "c253",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_103(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 103"
+  },
+  {
+    "id": "c254",
+    "language": "cpp",
+    "text": "class Box_104 {\npublic:\n    double width = 4.0;\n    double height = 104.0;\n};",
+    "title": "Snippet 104"
+  },
+  {
+    "id": "c255",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_105() {\n    return make_unique<int>(110);\n}",
+    "title": "Snippet 105"
+  },
+  {
+    "id": "c256",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_106(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 106"
+  },
+  {
+    "id": "c257",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_107(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 107"
+  },
+  {
+    "id": "c258",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_108(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 108"
+  },
+  {
+    "id": "c259",
+    "language": "cpp",
+    "text": "enum class Status_109 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 109"
+  },
+  {
+    "id": "c260",
+    "language": "cpp",
+    "text": "int run_task_110() {\n    try {\n        return 120;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 110"
+  },
+  {
+    "id": "c261",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_111() {\n    cout << \"Hello from C++ \" << 111 << endl;\n}",
+    "title": "Snippet 111"
+  },
+  {
+    "id": "c262",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_112(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 112"
+  },
+  {
+    "id": "c263",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_113(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 113"
+  },
+  {
+    "id": "c264",
+    "language": "cpp",
+    "text": "class Box_114 {\npublic:\n    double width = 14.0;\n    double height = 114.0;\n};",
+    "title": "Snippet 114"
+  },
+  {
+    "id": "c265",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_115() {\n    return make_unique<int>(130);\n}",
+    "title": "Snippet 115"
+  },
+  {
+    "id": "c266",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_116(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 116"
+  },
+  {
+    "id": "c267",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_117(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 117"
+  },
+  {
+    "id": "c268",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_118(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 118"
+  },
+  {
+    "id": "c269",
+    "language": "cpp",
+    "text": "enum class Status_119 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 119"
+  },
+  {
+    "id": "c270",
+    "language": "cpp",
+    "text": "int run_task_120() {\n    try {\n        return 140;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 120"
+  },
+  {
+    "id": "c271",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_121() {\n    cout << \"Hello from C++ \" << 121 << endl;\n}",
+    "title": "Snippet 121"
+  },
+  {
+    "id": "c272",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_122(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 122"
+  },
+  {
+    "id": "c273",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_123(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 123"
+  },
+  {
+    "id": "c274",
+    "language": "cpp",
+    "text": "class Box_124 {\npublic:\n    double width = 4.0;\n    double height = 124.0;\n};",
+    "title": "Snippet 124"
+  },
+  {
+    "id": "c275",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_125() {\n    return make_unique<int>(130);\n}",
+    "title": "Snippet 125"
+  },
+  {
+    "id": "c276",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_126(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 126"
+  },
+  {
+    "id": "c277",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_127(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 127"
+  },
+  {
+    "id": "c278",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_128(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 128"
+  },
+  {
+    "id": "c279",
+    "language": "cpp",
+    "text": "enum class Status_129 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 129"
+  },
+  {
+    "id": "c280",
+    "language": "cpp",
+    "text": "int run_task_130() {\n    try {\n        return 140;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 130"
+  },
+  {
+    "id": "c281",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_131() {\n    cout << \"Hello from C++ \" << 131 << endl;\n}",
+    "title": "Snippet 131"
+  },
+  {
+    "id": "c282",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_132(vector<int>& v) {\n    int s = 12;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 132"
+  },
+  {
+    "id": "c283",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_133(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 133"
+  },
+  {
+    "id": "c284",
+    "language": "cpp",
+    "text": "class Box_134 {\npublic:\n    double width = 14.0;\n    double height = 134.0;\n};",
+    "title": "Snippet 134"
+  },
+  {
+    "id": "c285",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_135() {\n    return make_unique<int>(150);\n}",
+    "title": "Snippet 135"
+  },
+  {
+    "id": "c286",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_136(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 16;\n}",
+    "title": "Snippet 136"
+  },
+  {
+    "id": "c287",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_137(T x, T y) {\n    return x + y + 17;\n}",
+    "title": "Snippet 137"
+  },
+  {
+    "id": "c288",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_138(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 138"
+  },
+  {
+    "id": "c289",
+    "language": "cpp",
+    "text": "enum class Status_139 {\n    Idle,\n    Active,\n    Completed = 19\n};",
+    "title": "Snippet 139"
+  },
+  {
+    "id": "c290",
+    "language": "cpp",
+    "text": "int run_task_140() {\n    try {\n        return 160;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 140"
+  },
+  {
+    "id": "c291",
+    "language": "cpp",
+    "text": "#include <iostream>\nusing namespace std;\nvoid greet_141() {\n    cout << \"Hello from C++ \" << 141 << endl;\n}",
+    "title": "Snippet 141"
+  },
+  {
+    "id": "c292",
+    "language": "cpp",
+    "text": "#include <vector>\nusing namespace std;\nint sum_142(vector<int>& v) {\n    int s = 2;\n    for (int x : v) s += x;\n    return s;\n}",
+    "title": "Snippet 142"
+  },
+  {
+    "id": "c293",
+    "language": "cpp",
+    "text": "#include <algorithm>\nusing namespace std;\nvoid sort_vec_143(vector<int>& v) {\n    sort(v.begin(), v.end(), greater<int>());\n}",
+    "title": "Snippet 143"
+  },
+  {
+    "id": "c294",
+    "language": "cpp",
+    "text": "class Box_144 {\npublic:\n    double width = 4.0;\n    double height = 144.0;\n};",
+    "title": "Snippet 144"
+  },
+  {
+    "id": "c295",
+    "language": "cpp",
+    "text": "#include <memory>\nusing namespace std;\nunique_ptr<int> make_val_145() {\n    return make_unique<int>(150);\n}",
+    "title": "Snippet 145"
+  },
+  {
+    "id": "c296",
+    "language": "cpp",
+    "text": "#include <map>\nusing namespace std;\nint get_val_146(map<string, int>& m, string k) {\n    return m.count(k) ? m[k] : 6;\n}",
+    "title": "Snippet 146"
+  },
+  {
+    "id": "c297",
+    "language": "cpp",
+    "text": "template <typename T>\nT add_vals_147(T x, T y) {\n    return x + y + 7;\n}",
+    "title": "Snippet 147"
+  },
+  {
+    "id": "c298",
+    "language": "cpp",
+    "text": "#include <string>\nusing namespace std;\nstring get_prefix_148(string s) {\n    return s.substr(0, 4);\n}",
+    "title": "Snippet 148"
+  },
+  {
+    "id": "c299",
+    "language": "cpp",
+    "text": "enum class Status_149 {\n    Idle,\n    Active,\n    Completed = 9\n};",
+    "title": "Snippet 149"
+  },
+  {
+    "id": "c300",
+    "language": "cpp",
+    "text": "int run_task_150() {\n    try {\n        return 160;\n    } catch (...) {\n        return -1;\n    }\n}",
+    "title": "Snippet 150"
+  },
+  {
+    "id": "c301",
+    "language": "java",
+    "text": "public class Calculator_1 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_1"
+  },
+  {
+    "id": "c302",
+    "language": "java",
+    "text": "public class Printer_2 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 2\");\n    }\n}",
+    "title": "Class: Printer_2"
+  },
+  {
+    "id": "c303",
+    "language": "java",
+    "text": "public class Checker_3 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_3"
+  },
+  {
+    "id": "c304",
+    "language": "java",
+    "text": "public class TaskRunner_4 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_4"
+  },
+  {
+    "id": "c305",
+    "language": "java",
+    "text": "public class User_5 {\n    private String name;\n    public User_5(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_5"
+  },
+  {
+    "id": "c306",
+    "language": "java",
+    "text": "public class ArrayHelper_6 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_6"
+  },
+  {
+    "id": "c307",
+    "language": "java",
+    "text": "public class Metric_7 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_7"
+  },
+  {
+    "id": "c308",
+    "language": "java",
+    "text": "public class Finder_8 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_8"
+  },
+  {
+    "id": "c309",
+    "language": "java",
+    "text": "public class Const_9 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 18;\n}",
+    "title": "Class: Const_9"
+  },
+  {
+    "id": "c310",
+    "language": "java",
+    "text": "public class Main_10 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 10\");\n    }\n}",
+    "title": "Class: Main_10"
+  },
+  {
+    "id": "c311",
+    "language": "java",
+    "text": "public class Calculator_11 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_11"
+  },
+  {
+    "id": "c312",
+    "language": "java",
+    "text": "public class Printer_12 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 12\");\n    }\n}",
+    "title": "Class: Printer_12"
+  },
+  {
+    "id": "c313",
+    "language": "java",
+    "text": "public class Checker_13 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_13"
+  },
+  {
+    "id": "c314",
+    "language": "java",
+    "text": "public class TaskRunner_14 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_14"
+  },
+  {
+    "id": "c315",
+    "language": "java",
+    "text": "public class User_15 {\n    private String name;\n    public User_15(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_15"
+  },
+  {
+    "id": "c316",
+    "language": "java",
+    "text": "public class ArrayHelper_16 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_16"
+  },
+  {
+    "id": "c317",
+    "language": "java",
+    "text": "public class Metric_17 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_17"
+  },
+  {
+    "id": "c318",
+    "language": "java",
+    "text": "public class Finder_18 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_18"
+  },
+  {
+    "id": "c319",
+    "language": "java",
+    "text": "public class Const_19 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 38;\n}",
+    "title": "Class: Const_19"
+  },
+  {
+    "id": "c320",
+    "language": "java",
+    "text": "public class Main_20 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 20\");\n    }\n}",
+    "title": "Class: Main_20"
+  },
+  {
+    "id": "c321",
+    "language": "java",
+    "text": "public class Calculator_21 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_21"
+  },
+  {
+    "id": "c322",
+    "language": "java",
+    "text": "public class Printer_22 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 22\");\n    }\n}",
+    "title": "Class: Printer_22"
+  },
+  {
+    "id": "c323",
+    "language": "java",
+    "text": "public class Checker_23 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_23"
+  },
+  {
+    "id": "c324",
+    "language": "java",
+    "text": "public class TaskRunner_24 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_24"
+  },
+  {
+    "id": "c325",
+    "language": "java",
+    "text": "public class User_25 {\n    private String name;\n    public User_25(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_25"
+  },
+  {
+    "id": "c326",
+    "language": "java",
+    "text": "public class ArrayHelper_26 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_26"
+  },
+  {
+    "id": "c327",
+    "language": "java",
+    "text": "public class Metric_27 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_27"
+  },
+  {
+    "id": "c328",
+    "language": "java",
+    "text": "public class Finder_28 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_28"
+  },
+  {
+    "id": "c329",
+    "language": "java",
+    "text": "public class Const_29 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 38;\n}",
+    "title": "Class: Const_29"
+  },
+  {
+    "id": "c330",
+    "language": "java",
+    "text": "public class Main_30 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 30\");\n    }\n}",
+    "title": "Class: Main_30"
+  },
+  {
+    "id": "c331",
+    "language": "java",
+    "text": "public class Calculator_31 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_31"
+  },
+  {
+    "id": "c332",
+    "language": "java",
+    "text": "public class Printer_32 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 32\");\n    }\n}",
+    "title": "Class: Printer_32"
+  },
+  {
+    "id": "c333",
+    "language": "java",
+    "text": "public class Checker_33 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_33"
+  },
+  {
+    "id": "c334",
+    "language": "java",
+    "text": "public class TaskRunner_34 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_34"
+  },
+  {
+    "id": "c335",
+    "language": "java",
+    "text": "public class User_35 {\n    private String name;\n    public User_35(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_35"
+  },
+  {
+    "id": "c336",
+    "language": "java",
+    "text": "public class ArrayHelper_36 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_36"
+  },
+  {
+    "id": "c337",
+    "language": "java",
+    "text": "public class Metric_37 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_37"
+  },
+  {
+    "id": "c338",
+    "language": "java",
+    "text": "public class Finder_38 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_38"
+  },
+  {
+    "id": "c339",
+    "language": "java",
+    "text": "public class Const_39 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 58;\n}",
+    "title": "Class: Const_39"
+  },
+  {
+    "id": "c340",
+    "language": "java",
+    "text": "public class Main_40 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 40\");\n    }\n}",
+    "title": "Class: Main_40"
+  },
+  {
+    "id": "c341",
+    "language": "java",
+    "text": "public class Calculator_41 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_41"
+  },
+  {
+    "id": "c342",
+    "language": "java",
+    "text": "public class Printer_42 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 42\");\n    }\n}",
+    "title": "Class: Printer_42"
+  },
+  {
+    "id": "c343",
+    "language": "java",
+    "text": "public class Checker_43 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_43"
+  },
+  {
+    "id": "c344",
+    "language": "java",
+    "text": "public class TaskRunner_44 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_44"
+  },
+  {
+    "id": "c345",
+    "language": "java",
+    "text": "public class User_45 {\n    private String name;\n    public User_45(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_45"
+  },
+  {
+    "id": "c346",
+    "language": "java",
+    "text": "public class ArrayHelper_46 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_46"
+  },
+  {
+    "id": "c347",
+    "language": "java",
+    "text": "public class Metric_47 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_47"
+  },
+  {
+    "id": "c348",
+    "language": "java",
+    "text": "public class Finder_48 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_48"
+  },
+  {
+    "id": "c349",
+    "language": "java",
+    "text": "public class Const_49 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 58;\n}",
+    "title": "Class: Const_49"
+  },
+  {
+    "id": "c350",
+    "language": "java",
+    "text": "public class Main_50 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 50\");\n    }\n}",
+    "title": "Class: Main_50"
+  },
+  {
+    "id": "c351",
+    "language": "java",
+    "text": "public class Calculator_51 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_51"
+  },
+  {
+    "id": "c352",
+    "language": "java",
+    "text": "public class Printer_52 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 52\");\n    }\n}",
+    "title": "Class: Printer_52"
+  },
+  {
+    "id": "c353",
+    "language": "java",
+    "text": "public class Checker_53 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_53"
+  },
+  {
+    "id": "c354",
+    "language": "java",
+    "text": "public class TaskRunner_54 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_54"
+  },
+  {
+    "id": "c355",
+    "language": "java",
+    "text": "public class User_55 {\n    private String name;\n    public User_55(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_55"
+  },
+  {
+    "id": "c356",
+    "language": "java",
+    "text": "public class ArrayHelper_56 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_56"
+  },
+  {
+    "id": "c357",
+    "language": "java",
+    "text": "public class Metric_57 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_57"
+  },
+  {
+    "id": "c358",
+    "language": "java",
+    "text": "public class Finder_58 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_58"
+  },
+  {
+    "id": "c359",
+    "language": "java",
+    "text": "public class Const_59 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 78;\n}",
+    "title": "Class: Const_59"
+  },
+  {
+    "id": "c360",
+    "language": "java",
+    "text": "public class Main_60 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 60\");\n    }\n}",
+    "title": "Class: Main_60"
+  },
+  {
+    "id": "c361",
+    "language": "java",
+    "text": "public class Calculator_61 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_61"
+  },
+  {
+    "id": "c362",
+    "language": "java",
+    "text": "public class Printer_62 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 62\");\n    }\n}",
+    "title": "Class: Printer_62"
+  },
+  {
+    "id": "c363",
+    "language": "java",
+    "text": "public class Checker_63 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_63"
+  },
+  {
+    "id": "c364",
+    "language": "java",
+    "text": "public class TaskRunner_64 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_64"
+  },
+  {
+    "id": "c365",
+    "language": "java",
+    "text": "public class User_65 {\n    private String name;\n    public User_65(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_65"
+  },
+  {
+    "id": "c366",
+    "language": "java",
+    "text": "public class ArrayHelper_66 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_66"
+  },
+  {
+    "id": "c367",
+    "language": "java",
+    "text": "public class Metric_67 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_67"
+  },
+  {
+    "id": "c368",
+    "language": "java",
+    "text": "public class Finder_68 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_68"
+  },
+  {
+    "id": "c369",
+    "language": "java",
+    "text": "public class Const_69 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 78;\n}",
+    "title": "Class: Const_69"
+  },
+  {
+    "id": "c370",
+    "language": "java",
+    "text": "public class Main_70 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 70\");\n    }\n}",
+    "title": "Class: Main_70"
+  },
+  {
+    "id": "c371",
+    "language": "java",
+    "text": "public class Calculator_71 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_71"
+  },
+  {
+    "id": "c372",
+    "language": "java",
+    "text": "public class Printer_72 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 72\");\n    }\n}",
+    "title": "Class: Printer_72"
+  },
+  {
+    "id": "c373",
+    "language": "java",
+    "text": "public class Checker_73 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_73"
+  },
+  {
+    "id": "c374",
+    "language": "java",
+    "text": "public class TaskRunner_74 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_74"
+  },
+  {
+    "id": "c375",
+    "language": "java",
+    "text": "public class User_75 {\n    private String name;\n    public User_75(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_75"
+  },
+  {
+    "id": "c376",
+    "language": "java",
+    "text": "public class ArrayHelper_76 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_76"
+  },
+  {
+    "id": "c377",
+    "language": "java",
+    "text": "public class Metric_77 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_77"
+  },
+  {
+    "id": "c378",
+    "language": "java",
+    "text": "public class Finder_78 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_78"
+  },
+  {
+    "id": "c379",
+    "language": "java",
+    "text": "public class Const_79 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 98;\n}",
+    "title": "Class: Const_79"
+  },
+  {
+    "id": "c380",
+    "language": "java",
+    "text": "public class Main_80 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 80\");\n    }\n}",
+    "title": "Class: Main_80"
+  },
+  {
+    "id": "c381",
+    "language": "java",
+    "text": "public class Calculator_81 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_81"
+  },
+  {
+    "id": "c382",
+    "language": "java",
+    "text": "public class Printer_82 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 82\");\n    }\n}",
+    "title": "Class: Printer_82"
+  },
+  {
+    "id": "c383",
+    "language": "java",
+    "text": "public class Checker_83 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_83"
+  },
+  {
+    "id": "c384",
+    "language": "java",
+    "text": "public class TaskRunner_84 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_84"
+  },
+  {
+    "id": "c385",
+    "language": "java",
+    "text": "public class User_85 {\n    private String name;\n    public User_85(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_85"
+  },
+  {
+    "id": "c386",
+    "language": "java",
+    "text": "public class ArrayHelper_86 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_86"
+  },
+  {
+    "id": "c387",
+    "language": "java",
+    "text": "public class Metric_87 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_87"
+  },
+  {
+    "id": "c388",
+    "language": "java",
+    "text": "public class Finder_88 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_88"
+  },
+  {
+    "id": "c389",
+    "language": "java",
+    "text": "public class Const_89 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 98;\n}",
+    "title": "Class: Const_89"
+  },
+  {
+    "id": "c390",
+    "language": "java",
+    "text": "public class Main_90 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 90\");\n    }\n}",
+    "title": "Class: Main_90"
+  },
+  {
+    "id": "c391",
+    "language": "java",
+    "text": "public class Calculator_91 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_91"
+  },
+  {
+    "id": "c392",
+    "language": "java",
+    "text": "public class Printer_92 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 92\");\n    }\n}",
+    "title": "Class: Printer_92"
+  },
+  {
+    "id": "c393",
+    "language": "java",
+    "text": "public class Checker_93 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_93"
+  },
+  {
+    "id": "c394",
+    "language": "java",
+    "text": "public class TaskRunner_94 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_94"
+  },
+  {
+    "id": "c395",
+    "language": "java",
+    "text": "public class User_95 {\n    private String name;\n    public User_95(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_95"
+  },
+  {
+    "id": "c396",
+    "language": "java",
+    "text": "public class ArrayHelper_96 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_96"
+  },
+  {
+    "id": "c397",
+    "language": "java",
+    "text": "public class Metric_97 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_97"
+  },
+  {
+    "id": "c398",
+    "language": "java",
+    "text": "public class Finder_98 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_98"
+  },
+  {
+    "id": "c399",
+    "language": "java",
+    "text": "public class Const_99 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 118;\n}",
+    "title": "Class: Const_99"
+  },
+  {
+    "id": "c400",
+    "language": "java",
+    "text": "public class Main_100 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 100\");\n    }\n}",
+    "title": "Class: Main_100"
+  },
+  {
+    "id": "c401",
+    "language": "java",
+    "text": "public class Calculator_101 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_101"
+  },
+  {
+    "id": "c402",
+    "language": "java",
+    "text": "public class Printer_102 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 102\");\n    }\n}",
+    "title": "Class: Printer_102"
+  },
+  {
+    "id": "c403",
+    "language": "java",
+    "text": "public class Checker_103 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_103"
+  },
+  {
+    "id": "c404",
+    "language": "java",
+    "text": "public class TaskRunner_104 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_104"
+  },
+  {
+    "id": "c405",
+    "language": "java",
+    "text": "public class User_105 {\n    private String name;\n    public User_105(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_105"
+  },
+  {
+    "id": "c406",
+    "language": "java",
+    "text": "public class ArrayHelper_106 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_106"
+  },
+  {
+    "id": "c407",
+    "language": "java",
+    "text": "public class Metric_107 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_107"
+  },
+  {
+    "id": "c408",
+    "language": "java",
+    "text": "public class Finder_108 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_108"
+  },
+  {
+    "id": "c409",
+    "language": "java",
+    "text": "public class Const_109 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 118;\n}",
+    "title": "Class: Const_109"
+  },
+  {
+    "id": "c410",
+    "language": "java",
+    "text": "public class Main_110 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 110\");\n    }\n}",
+    "title": "Class: Main_110"
+  },
+  {
+    "id": "c411",
+    "language": "java",
+    "text": "public class Calculator_111 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_111"
+  },
+  {
+    "id": "c412",
+    "language": "java",
+    "text": "public class Printer_112 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 112\");\n    }\n}",
+    "title": "Class: Printer_112"
+  },
+  {
+    "id": "c413",
+    "language": "java",
+    "text": "public class Checker_113 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_113"
+  },
+  {
+    "id": "c414",
+    "language": "java",
+    "text": "public class TaskRunner_114 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_114"
+  },
+  {
+    "id": "c415",
+    "language": "java",
+    "text": "public class User_115 {\n    private String name;\n    public User_115(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_115"
+  },
+  {
+    "id": "c416",
+    "language": "java",
+    "text": "public class ArrayHelper_116 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_116"
+  },
+  {
+    "id": "c417",
+    "language": "java",
+    "text": "public class Metric_117 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_117"
+  },
+  {
+    "id": "c418",
+    "language": "java",
+    "text": "public class Finder_118 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_118"
+  },
+  {
+    "id": "c419",
+    "language": "java",
+    "text": "public class Const_119 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 138;\n}",
+    "title": "Class: Const_119"
+  },
+  {
+    "id": "c420",
+    "language": "java",
+    "text": "public class Main_120 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 120\");\n    }\n}",
+    "title": "Class: Main_120"
+  },
+  {
+    "id": "c421",
+    "language": "java",
+    "text": "public class Calculator_121 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_121"
+  },
+  {
+    "id": "c422",
+    "language": "java",
+    "text": "public class Printer_122 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 122\");\n    }\n}",
+    "title": "Class: Printer_122"
+  },
+  {
+    "id": "c423",
+    "language": "java",
+    "text": "public class Checker_123 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_123"
+  },
+  {
+    "id": "c424",
+    "language": "java",
+    "text": "public class TaskRunner_124 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_124"
+  },
+  {
+    "id": "c425",
+    "language": "java",
+    "text": "public class User_125 {\n    private String name;\n    public User_125(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_125"
+  },
+  {
+    "id": "c426",
+    "language": "java",
+    "text": "public class ArrayHelper_126 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_126"
+  },
+  {
+    "id": "c427",
+    "language": "java",
+    "text": "public class Metric_127 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_127"
+  },
+  {
+    "id": "c428",
+    "language": "java",
+    "text": "public class Finder_128 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_128"
+  },
+  {
+    "id": "c429",
+    "language": "java",
+    "text": "public class Const_129 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 138;\n}",
+    "title": "Class: Const_129"
+  },
+  {
+    "id": "c430",
+    "language": "java",
+    "text": "public class Main_130 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 130\");\n    }\n}",
+    "title": "Class: Main_130"
+  },
+  {
+    "id": "c431",
+    "language": "java",
+    "text": "public class Calculator_131 {\n    public static int add(int x, int y) {\n        return x + y + 11;\n    }\n}",
+    "title": "Class: Calculator_131"
+  },
+  {
+    "id": "c432",
+    "language": "java",
+    "text": "public class Printer_132 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 132\");\n    }\n}",
+    "title": "Class: Printer_132"
+  },
+  {
+    "id": "c433",
+    "language": "java",
+    "text": "public class Checker_133 {\n    public boolean check(int val) {\n        return val > 13 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_133"
+  },
+  {
+    "id": "c434",
+    "language": "java",
+    "text": "public class TaskRunner_134 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_134"
+  },
+  {
+    "id": "c435",
+    "language": "java",
+    "text": "public class User_135 {\n    private String name;\n    public User_135(String n) {\n        this.name = n + \"-15\";\n    }\n}",
+    "title": "Class: User_135"
+  },
+  {
+    "id": "c436",
+    "language": "java",
+    "text": "public class ArrayHelper_136 {\n    public static int sum(int[] arr) {\n        int s = 16;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_136"
+  },
+  {
+    "id": "c437",
+    "language": "java",
+    "text": "public class Metric_137 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 17.0;\n    }\n}",
+    "title": "Class: Metric_137"
+  },
+  {
+    "id": "c438",
+    "language": "java",
+    "text": "public class Finder_138 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 18;\n    }\n}",
+    "title": "Class: Finder_138"
+  },
+  {
+    "id": "c439",
+    "language": "java",
+    "text": "public class Const_139 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 158;\n}",
+    "title": "Class: Const_139"
+  },
+  {
+    "id": "c440",
+    "language": "java",
+    "text": "public class Main_140 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 140\");\n    }\n}",
+    "title": "Class: Main_140"
+  },
+  {
+    "id": "c441",
+    "language": "java",
+    "text": "public class Calculator_141 {\n    public static int add(int x, int y) {\n        return x + y + 1;\n    }\n}",
+    "title": "Class: Calculator_141"
+  },
+  {
+    "id": "c442",
+    "language": "java",
+    "text": "public class Printer_142 {\n    public void print(String s) {\n        System.out.println(s + \" - ID: 142\");\n    }\n}",
+    "title": "Class: Printer_142"
+  },
+  {
+    "id": "c443",
+    "language": "java",
+    "text": "public class Checker_143 {\n    public boolean check(int val) {\n        return val > 3 && val % 2 == 0;\n    }\n}",
+    "title": "Class: Checker_143"
+  },
+  {
+    "id": "c444",
+    "language": "java",
+    "text": "public class TaskRunner_144 {\n    public static void run() {\n        for (int i = 0; i < 6; i++) {\n            System.out.println(\"Loop \" + i);\n        }\n    }\n}",
+    "title": "Class: TaskRunner_144"
+  },
+  {
+    "id": "c445",
+    "language": "java",
+    "text": "public class User_145 {\n    private String name;\n    public User_145(String n) {\n        this.name = n + \"-5\";\n    }\n}",
+    "title": "Class: User_145"
+  },
+  {
+    "id": "c446",
+    "language": "java",
+    "text": "public class ArrayHelper_146 {\n    public static int sum(int[] arr) {\n        int s = 6;\n        for (int x : arr) s += x;\n        return s;\n    }\n}",
+    "title": "Class: ArrayHelper_146"
+  },
+  {
+    "id": "c447",
+    "language": "java",
+    "text": "public class Metric_147 {\n    public double calculate(double base) {\n        return Math.pow(base, 2) + 7.0;\n    }\n}",
+    "title": "Class: Metric_147"
+  },
+  {
+    "id": "c448",
+    "language": "java",
+    "text": "public class Finder_148 {\n    public int findIndex(List<String> list, String target) {\n        return list.indexOf(target) + 8;\n    }\n}",
+    "title": "Class: Finder_148"
+  },
+  {
+    "id": "c449",
+    "language": "java",
+    "text": "public class Const_149 {\n    public static final double PI = 3.14159;\n    public static final int VERSION = 158;\n}",
+    "title": "Class: Const_149"
+  },
+  {
+    "id": "c450",
+    "language": "java",
+    "text": "public class Main_150 {\n    public static void main(String[] args) {\n        System.out.println(\"Java Code 150\");\n    }\n}",
+    "title": "Class: Main_150"
+  },
+  {
+    "id": "c451",
+    "language": "javascript",
+    "text": "const getSum_1 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_1"
+  },
+  {
+    "id": "c452",
+    "language": "javascript",
+    "text": "const doubleArray_2 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_2"
+  },
+  {
+    "id": "c453",
+    "language": "javascript",
+    "text": "const filterValues_3 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_3"
+  },
+  {
+    "id": "c454",
+    "language": "javascript",
+    "text": "const printStatus_4 = (msg) => {\n  console.log(`Message: ${msg}, ID: 8`);\n};",
+    "title": "Func: printStatus_4"
+  },
+  {
+    "id": "c455",
+    "language": "javascript",
+    "text": "const parseUser_5 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 5 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_5"
+  },
+  {
+    "id": "c456",
+    "language": "javascript",
+    "text": "const isEven_6 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_6"
+  },
+  {
+    "id": "c457",
+    "language": "javascript",
+    "text": "const getScores_7 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_7"
+  },
+  {
+    "id": "c458",
+    "language": "javascript",
+    "text": "const mergeData_8 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_8"
+  },
+  {
+    "id": "c459",
+    "language": "javascript",
+    "text": "const delayCall_9 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_9"
+  },
+  {
+    "id": "c460",
+    "language": "javascript",
+    "text": "const reduceTotal_10 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_10"
+  },
+  {
+    "id": "c461",
+    "language": "javascript",
+    "text": "const getSum_11 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_11"
+  },
+  {
+    "id": "c462",
+    "language": "javascript",
+    "text": "const doubleArray_12 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_12"
+  },
+  {
+    "id": "c463",
+    "language": "javascript",
+    "text": "const filterValues_13 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_13"
+  },
+  {
+    "id": "c464",
+    "language": "javascript",
+    "text": "const printStatus_14 = (msg) => {\n  console.log(`Message: ${msg}, ID: 28`);\n};",
+    "title": "Func: printStatus_14"
+  },
+  {
+    "id": "c465",
+    "language": "javascript",
+    "text": "const parseUser_15 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 15 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_15"
+  },
+  {
+    "id": "c466",
+    "language": "javascript",
+    "text": "const isEven_16 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_16"
+  },
+  {
+    "id": "c467",
+    "language": "javascript",
+    "text": "const getScores_17 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_17"
+  },
+  {
+    "id": "c468",
+    "language": "javascript",
+    "text": "const mergeData_18 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_18"
+  },
+  {
+    "id": "c469",
+    "language": "javascript",
+    "text": "const delayCall_19 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_19"
+  },
+  {
+    "id": "c470",
+    "language": "javascript",
+    "text": "const reduceTotal_20 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_20"
+  },
+  {
+    "id": "c471",
+    "language": "javascript",
+    "text": "const getSum_21 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_21"
+  },
+  {
+    "id": "c472",
+    "language": "javascript",
+    "text": "const doubleArray_22 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_22"
+  },
+  {
+    "id": "c473",
+    "language": "javascript",
+    "text": "const filterValues_23 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_23"
+  },
+  {
+    "id": "c474",
+    "language": "javascript",
+    "text": "const printStatus_24 = (msg) => {\n  console.log(`Message: ${msg}, ID: 28`);\n};",
+    "title": "Func: printStatus_24"
+  },
+  {
+    "id": "c475",
+    "language": "javascript",
+    "text": "const parseUser_25 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 25 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_25"
+  },
+  {
+    "id": "c476",
+    "language": "javascript",
+    "text": "const isEven_26 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_26"
+  },
+  {
+    "id": "c477",
+    "language": "javascript",
+    "text": "const getScores_27 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_27"
+  },
+  {
+    "id": "c478",
+    "language": "javascript",
+    "text": "const mergeData_28 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_28"
+  },
+  {
+    "id": "c479",
+    "language": "javascript",
+    "text": "const delayCall_29 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_29"
+  },
+  {
+    "id": "c480",
+    "language": "javascript",
+    "text": "const reduceTotal_30 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_30"
+  },
+  {
+    "id": "c481",
+    "language": "javascript",
+    "text": "const getSum_31 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_31"
+  },
+  {
+    "id": "c482",
+    "language": "javascript",
+    "text": "const doubleArray_32 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_32"
+  },
+  {
+    "id": "c483",
+    "language": "javascript",
+    "text": "const filterValues_33 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_33"
+  },
+  {
+    "id": "c484",
+    "language": "javascript",
+    "text": "const printStatus_34 = (msg) => {\n  console.log(`Message: ${msg}, ID: 48`);\n};",
+    "title": "Func: printStatus_34"
+  },
+  {
+    "id": "c485",
+    "language": "javascript",
+    "text": "const parseUser_35 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 35 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_35"
+  },
+  {
+    "id": "c486",
+    "language": "javascript",
+    "text": "const isEven_36 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_36"
+  },
+  {
+    "id": "c487",
+    "language": "javascript",
+    "text": "const getScores_37 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_37"
+  },
+  {
+    "id": "c488",
+    "language": "javascript",
+    "text": "const mergeData_38 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_38"
+  },
+  {
+    "id": "c489",
+    "language": "javascript",
+    "text": "const delayCall_39 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_39"
+  },
+  {
+    "id": "c490",
+    "language": "javascript",
+    "text": "const reduceTotal_40 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_40"
+  },
+  {
+    "id": "c491",
+    "language": "javascript",
+    "text": "const getSum_41 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_41"
+  },
+  {
+    "id": "c492",
+    "language": "javascript",
+    "text": "const doubleArray_42 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_42"
+  },
+  {
+    "id": "c493",
+    "language": "javascript",
+    "text": "const filterValues_43 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_43"
+  },
+  {
+    "id": "c494",
+    "language": "javascript",
+    "text": "const printStatus_44 = (msg) => {\n  console.log(`Message: ${msg}, ID: 48`);\n};",
+    "title": "Func: printStatus_44"
+  },
+  {
+    "id": "c495",
+    "language": "javascript",
+    "text": "const parseUser_45 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 45 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_45"
+  },
+  {
+    "id": "c496",
+    "language": "javascript",
+    "text": "const isEven_46 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_46"
+  },
+  {
+    "id": "c497",
+    "language": "javascript",
+    "text": "const getScores_47 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_47"
+  },
+  {
+    "id": "c498",
+    "language": "javascript",
+    "text": "const mergeData_48 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_48"
+  },
+  {
+    "id": "c499",
+    "language": "javascript",
+    "text": "const delayCall_49 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_49"
+  },
+  {
+    "id": "c500",
+    "language": "javascript",
+    "text": "const reduceTotal_50 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_50"
+  },
+  {
+    "id": "c501",
+    "language": "javascript",
+    "text": "const getSum_51 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_51"
+  },
+  {
+    "id": "c502",
+    "language": "javascript",
+    "text": "const doubleArray_52 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_52"
+  },
+  {
+    "id": "c503",
+    "language": "javascript",
+    "text": "const filterValues_53 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_53"
+  },
+  {
+    "id": "c504",
+    "language": "javascript",
+    "text": "const printStatus_54 = (msg) => {\n  console.log(`Message: ${msg}, ID: 68`);\n};",
+    "title": "Func: printStatus_54"
+  },
+  {
+    "id": "c505",
+    "language": "javascript",
+    "text": "const parseUser_55 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 55 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_55"
+  },
+  {
+    "id": "c506",
+    "language": "javascript",
+    "text": "const isEven_56 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_56"
+  },
+  {
+    "id": "c507",
+    "language": "javascript",
+    "text": "const getScores_57 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_57"
+  },
+  {
+    "id": "c508",
+    "language": "javascript",
+    "text": "const mergeData_58 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_58"
+  },
+  {
+    "id": "c509",
+    "language": "javascript",
+    "text": "const delayCall_59 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_59"
+  },
+  {
+    "id": "c510",
+    "language": "javascript",
+    "text": "const reduceTotal_60 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_60"
+  },
+  {
+    "id": "c511",
+    "language": "javascript",
+    "text": "const getSum_61 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_61"
+  },
+  {
+    "id": "c512",
+    "language": "javascript",
+    "text": "const doubleArray_62 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_62"
+  },
+  {
+    "id": "c513",
+    "language": "javascript",
+    "text": "const filterValues_63 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_63"
+  },
+  {
+    "id": "c514",
+    "language": "javascript",
+    "text": "const printStatus_64 = (msg) => {\n  console.log(`Message: ${msg}, ID: 68`);\n};",
+    "title": "Func: printStatus_64"
+  },
+  {
+    "id": "c515",
+    "language": "javascript",
+    "text": "const parseUser_65 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 65 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_65"
+  },
+  {
+    "id": "c516",
+    "language": "javascript",
+    "text": "const isEven_66 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_66"
+  },
+  {
+    "id": "c517",
+    "language": "javascript",
+    "text": "const getScores_67 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_67"
+  },
+  {
+    "id": "c518",
+    "language": "javascript",
+    "text": "const mergeData_68 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_68"
+  },
+  {
+    "id": "c519",
+    "language": "javascript",
+    "text": "const delayCall_69 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_69"
+  },
+  {
+    "id": "c520",
+    "language": "javascript",
+    "text": "const reduceTotal_70 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_70"
+  },
+  {
+    "id": "c521",
+    "language": "javascript",
+    "text": "const getSum_71 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_71"
+  },
+  {
+    "id": "c522",
+    "language": "javascript",
+    "text": "const doubleArray_72 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_72"
+  },
+  {
+    "id": "c523",
+    "language": "javascript",
+    "text": "const filterValues_73 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_73"
+  },
+  {
+    "id": "c524",
+    "language": "javascript",
+    "text": "const printStatus_74 = (msg) => {\n  console.log(`Message: ${msg}, ID: 88`);\n};",
+    "title": "Func: printStatus_74"
+  },
+  {
+    "id": "c525",
+    "language": "javascript",
+    "text": "const parseUser_75 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 75 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_75"
+  },
+  {
+    "id": "c526",
+    "language": "javascript",
+    "text": "const isEven_76 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_76"
+  },
+  {
+    "id": "c527",
+    "language": "javascript",
+    "text": "const getScores_77 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_77"
+  },
+  {
+    "id": "c528",
+    "language": "javascript",
+    "text": "const mergeData_78 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_78"
+  },
+  {
+    "id": "c529",
+    "language": "javascript",
+    "text": "const delayCall_79 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_79"
+  },
+  {
+    "id": "c530",
+    "language": "javascript",
+    "text": "const reduceTotal_80 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_80"
+  },
+  {
+    "id": "c531",
+    "language": "javascript",
+    "text": "const getSum_81 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_81"
+  },
+  {
+    "id": "c532",
+    "language": "javascript",
+    "text": "const doubleArray_82 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_82"
+  },
+  {
+    "id": "c533",
+    "language": "javascript",
+    "text": "const filterValues_83 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_83"
+  },
+  {
+    "id": "c534",
+    "language": "javascript",
+    "text": "const printStatus_84 = (msg) => {\n  console.log(`Message: ${msg}, ID: 88`);\n};",
+    "title": "Func: printStatus_84"
+  },
+  {
+    "id": "c535",
+    "language": "javascript",
+    "text": "const parseUser_85 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 85 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_85"
+  },
+  {
+    "id": "c536",
+    "language": "javascript",
+    "text": "const isEven_86 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_86"
+  },
+  {
+    "id": "c537",
+    "language": "javascript",
+    "text": "const getScores_87 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_87"
+  },
+  {
+    "id": "c538",
+    "language": "javascript",
+    "text": "const mergeData_88 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_88"
+  },
+  {
+    "id": "c539",
+    "language": "javascript",
+    "text": "const delayCall_89 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_89"
+  },
+  {
+    "id": "c540",
+    "language": "javascript",
+    "text": "const reduceTotal_90 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_90"
+  },
+  {
+    "id": "c541",
+    "language": "javascript",
+    "text": "const getSum_91 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_91"
+  },
+  {
+    "id": "c542",
+    "language": "javascript",
+    "text": "const doubleArray_92 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_92"
+  },
+  {
+    "id": "c543",
+    "language": "javascript",
+    "text": "const filterValues_93 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_93"
+  },
+  {
+    "id": "c544",
+    "language": "javascript",
+    "text": "const printStatus_94 = (msg) => {\n  console.log(`Message: ${msg}, ID: 108`);\n};",
+    "title": "Func: printStatus_94"
+  },
+  {
+    "id": "c545",
+    "language": "javascript",
+    "text": "const parseUser_95 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 95 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_95"
+  },
+  {
+    "id": "c546",
+    "language": "javascript",
+    "text": "const isEven_96 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_96"
+  },
+  {
+    "id": "c547",
+    "language": "javascript",
+    "text": "const getScores_97 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_97"
+  },
+  {
+    "id": "c548",
+    "language": "javascript",
+    "text": "const mergeData_98 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_98"
+  },
+  {
+    "id": "c549",
+    "language": "javascript",
+    "text": "const delayCall_99 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_99"
+  },
+  {
+    "id": "c550",
+    "language": "javascript",
+    "text": "const reduceTotal_100 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_100"
+  },
+  {
+    "id": "c551",
+    "language": "javascript",
+    "text": "const getSum_101 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_101"
+  },
+  {
+    "id": "c552",
+    "language": "javascript",
+    "text": "const doubleArray_102 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_102"
+  },
+  {
+    "id": "c553",
+    "language": "javascript",
+    "text": "const filterValues_103 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_103"
+  },
+  {
+    "id": "c554",
+    "language": "javascript",
+    "text": "const printStatus_104 = (msg) => {\n  console.log(`Message: ${msg}, ID: 108`);\n};",
+    "title": "Func: printStatus_104"
+  },
+  {
+    "id": "c555",
+    "language": "javascript",
+    "text": "const parseUser_105 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 105 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_105"
+  },
+  {
+    "id": "c556",
+    "language": "javascript",
+    "text": "const isEven_106 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_106"
+  },
+  {
+    "id": "c557",
+    "language": "javascript",
+    "text": "const getScores_107 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_107"
+  },
+  {
+    "id": "c558",
+    "language": "javascript",
+    "text": "const mergeData_108 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_108"
+  },
+  {
+    "id": "c559",
+    "language": "javascript",
+    "text": "const delayCall_109 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_109"
+  },
+  {
+    "id": "c560",
+    "language": "javascript",
+    "text": "const reduceTotal_110 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_110"
+  },
+  {
+    "id": "c561",
+    "language": "javascript",
+    "text": "const getSum_111 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_111"
+  },
+  {
+    "id": "c562",
+    "language": "javascript",
+    "text": "const doubleArray_112 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_112"
+  },
+  {
+    "id": "c563",
+    "language": "javascript",
+    "text": "const filterValues_113 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_113"
+  },
+  {
+    "id": "c564",
+    "language": "javascript",
+    "text": "const printStatus_114 = (msg) => {\n  console.log(`Message: ${msg}, ID: 128`);\n};",
+    "title": "Func: printStatus_114"
+  },
+  {
+    "id": "c565",
+    "language": "javascript",
+    "text": "const parseUser_115 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 115 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_115"
+  },
+  {
+    "id": "c566",
+    "language": "javascript",
+    "text": "const isEven_116 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_116"
+  },
+  {
+    "id": "c567",
+    "language": "javascript",
+    "text": "const getScores_117 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_117"
+  },
+  {
+    "id": "c568",
+    "language": "javascript",
+    "text": "const mergeData_118 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_118"
+  },
+  {
+    "id": "c569",
+    "language": "javascript",
+    "text": "const delayCall_119 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_119"
+  },
+  {
+    "id": "c570",
+    "language": "javascript",
+    "text": "const reduceTotal_120 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_120"
+  },
+  {
+    "id": "c571",
+    "language": "javascript",
+    "text": "const getSum_121 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_121"
+  },
+  {
+    "id": "c572",
+    "language": "javascript",
+    "text": "const doubleArray_122 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_122"
+  },
+  {
+    "id": "c573",
+    "language": "javascript",
+    "text": "const filterValues_123 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_123"
+  },
+  {
+    "id": "c574",
+    "language": "javascript",
+    "text": "const printStatus_124 = (msg) => {\n  console.log(`Message: ${msg}, ID: 128`);\n};",
+    "title": "Func: printStatus_124"
+  },
+  {
+    "id": "c575",
+    "language": "javascript",
+    "text": "const parseUser_125 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 125 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_125"
+  },
+  {
+    "id": "c576",
+    "language": "javascript",
+    "text": "const isEven_126 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_126"
+  },
+  {
+    "id": "c577",
+    "language": "javascript",
+    "text": "const getScores_127 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_127"
+  },
+  {
+    "id": "c578",
+    "language": "javascript",
+    "text": "const mergeData_128 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_128"
+  },
+  {
+    "id": "c579",
+    "language": "javascript",
+    "text": "const delayCall_129 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_129"
+  },
+  {
+    "id": "c580",
+    "language": "javascript",
+    "text": "const reduceTotal_130 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_130"
+  },
+  {
+    "id": "c581",
+    "language": "javascript",
+    "text": "const getSum_131 = (a, b) => {\n  return a + b + 11;\n};",
+    "title": "Func: getSum_131"
+  },
+  {
+    "id": "c582",
+    "language": "javascript",
+    "text": "const doubleArray_132 = (arr) => {\n  return arr.map(x => x * 12);\n};",
+    "title": "Func: doubleArray_132"
+  },
+  {
+    "id": "c583",
+    "language": "javascript",
+    "text": "const filterValues_133 = (arr) => {\n  return arr.filter(x => x > 13);\n};",
+    "title": "Func: filterValues_133"
+  },
+  {
+    "id": "c584",
+    "language": "javascript",
+    "text": "const printStatus_134 = (msg) => {\n  console.log(`Message: ${msg}, ID: 148`);\n};",
+    "title": "Func: printStatus_134"
+  },
+  {
+    "id": "c585",
+    "language": "javascript",
+    "text": "const parseUser_135 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 135 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_135"
+  },
+  {
+    "id": "c586",
+    "language": "javascript",
+    "text": "const isEven_136 = (num) => {\n  return num % 2 === 0 && num > 16;\n};",
+    "title": "Func: isEven_136"
+  },
+  {
+    "id": "c587",
+    "language": "javascript",
+    "text": "const getScores_137 = (user) => {\n  return user.scores ? user.scores.length : 17;\n};",
+    "title": "Func: getScores_137"
+  },
+  {
+    "id": "c588",
+    "language": "javascript",
+    "text": "const mergeData_138 = (d1, d2) => {\n  return { ...d1, ...d2, version: 18 };\n};",
+    "title": "Func: mergeData_138"
+  },
+  {
+    "id": "c589",
+    "language": "javascript",
+    "text": "const delayCall_139 = (cb) => {\n  setTimeout(cb, 190);\n};",
+    "title": "Func: delayCall_139"
+  },
+  {
+    "id": "c590",
+    "language": "javascript",
+    "text": "const reduceTotal_140 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 20);\n};",
+    "title": "Func: reduceTotal_140"
+  },
+  {
+    "id": "c591",
+    "language": "javascript",
+    "text": "const getSum_141 = (a, b) => {\n  return a + b + 1;\n};",
+    "title": "Func: getSum_141"
+  },
+  {
+    "id": "c592",
+    "language": "javascript",
+    "text": "const doubleArray_142 = (arr) => {\n  return arr.map(x => x * 2);\n};",
+    "title": "Func: doubleArray_142"
+  },
+  {
+    "id": "c593",
+    "language": "javascript",
+    "text": "const filterValues_143 = (arr) => {\n  return arr.filter(x => x > 3);\n};",
+    "title": "Func: filterValues_143"
+  },
+  {
+    "id": "c594",
+    "language": "javascript",
+    "text": "const printStatus_144 = (msg) => {\n  console.log(`Message: ${msg}, ID: 148`);\n};",
+    "title": "Func: printStatus_144"
+  },
+  {
+    "id": "c595",
+    "language": "javascript",
+    "text": "const parseUser_145 = (json) => {\n  const user = JSON.parse(json);\n  return user.id === 145 ? user.name : 'Unknown';\n};",
+    "title": "Func: parseUser_145"
+  },
+  {
+    "id": "c596",
+    "language": "javascript",
+    "text": "const isEven_146 = (num) => {\n  return num % 2 === 0 && num > 6;\n};",
+    "title": "Func: isEven_146"
+  },
+  {
+    "id": "c597",
+    "language": "javascript",
+    "text": "const getScores_147 = (user) => {\n  return user.scores ? user.scores.length : 7;\n};",
+    "title": "Func: getScores_147"
+  },
+  {
+    "id": "c598",
+    "language": "javascript",
+    "text": "const mergeData_148 = (d1, d2) => {\n  return { ...d1, ...d2, version: 8 };\n};",
+    "title": "Func: mergeData_148"
+  },
+  {
+    "id": "c599",
+    "language": "javascript",
+    "text": "const delayCall_149 = (cb) => {\n  setTimeout(cb, 90);\n};",
+    "title": "Func: delayCall_149"
+  },
+  {
+    "id": "c600",
+    "language": "javascript",
+    "text": "const reduceTotal_150 = (arr) => {\n  return arr.reduce((acc, c) => acc + c, 10);\n};",
+    "title": "Func: reduceTotal_150"
+  },
+  {
+    "id": "c601",
+    "language": "python",
+    "text": "def calculate_sum_1(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_1"
+  },
+  {
+    "id": "c602",
+    "language": "python",
+    "text": "def filter_list_2(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_2"
+  },
+  {
+    "id": "c603",
+    "language": "python",
+    "text": "def find_max_3(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_3"
+  },
+  {
+    "id": "c604",
+    "language": "python",
+    "text": "def process_user_4(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_4"
+  },
+  {
+    "id": "c605",
+    "language": "python",
+    "text": "def check_status_5(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_5"
+  },
+  {
+    "id": "c606",
+    "language": "python",
+    "text": "def multiply_elements_6(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_6"
+  },
+  {
+    "id": "c607",
+    "language": "python",
+    "text": "def split_string_7(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_7"
+  },
+  {
+    "id": "c608",
+    "language": "python",
+    "text": "def create_point_8(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_8"
+  },
+  {
+    "id": "c609",
+    "language": "python",
+    "text": "def get_average_9(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_9"
+  },
+  {
+    "id": "c610",
+    "language": "python",
+    "text": "def greet_all_10(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_10"
+  },
+  {
+    "id": "c611",
+    "language": "python",
+    "text": "def calculate_sum_11(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_11"
+  },
+  {
+    "id": "c612",
+    "language": "python",
+    "text": "def filter_list_12(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_12"
+  },
+  {
+    "id": "c613",
+    "language": "python",
+    "text": "def find_max_13(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_13"
+  },
+  {
+    "id": "c614",
+    "language": "python",
+    "text": "def process_user_14(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_14"
+  },
+  {
+    "id": "c615",
+    "language": "python",
+    "text": "def check_status_15(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_15"
+  },
+  {
+    "id": "c616",
+    "language": "python",
+    "text": "def multiply_elements_16(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_16"
+  },
+  {
+    "id": "c617",
+    "language": "python",
+    "text": "def split_string_17(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_17"
+  },
+  {
+    "id": "c618",
+    "language": "python",
+    "text": "def create_point_18(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_18"
+  },
+  {
+    "id": "c619",
+    "language": "python",
+    "text": "def get_average_19(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_19"
+  },
+  {
+    "id": "c620",
+    "language": "python",
+    "text": "def greet_all_20(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_20"
+  },
+  {
+    "id": "c621",
+    "language": "python",
+    "text": "def calculate_sum_21(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_21"
+  },
+  {
+    "id": "c622",
+    "language": "python",
+    "text": "def filter_list_22(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_22"
+  },
+  {
+    "id": "c623",
+    "language": "python",
+    "text": "def find_max_23(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_23"
+  },
+  {
+    "id": "c624",
+    "language": "python",
+    "text": "def process_user_24(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_24"
+  },
+  {
+    "id": "c625",
+    "language": "python",
+    "text": "def check_status_25(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_25"
+  },
+  {
+    "id": "c626",
+    "language": "python",
+    "text": "def multiply_elements_26(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_26"
+  },
+  {
+    "id": "c627",
+    "language": "python",
+    "text": "def split_string_27(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_27"
+  },
+  {
+    "id": "c628",
+    "language": "python",
+    "text": "def create_point_28(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_28"
+  },
+  {
+    "id": "c629",
+    "language": "python",
+    "text": "def get_average_29(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_29"
+  },
+  {
+    "id": "c630",
+    "language": "python",
+    "text": "def greet_all_30(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_30"
+  },
+  {
+    "id": "c631",
+    "language": "python",
+    "text": "def calculate_sum_31(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_31"
+  },
+  {
+    "id": "c632",
+    "language": "python",
+    "text": "def filter_list_32(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_32"
+  },
+  {
+    "id": "c633",
+    "language": "python",
+    "text": "def find_max_33(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_33"
+  },
+  {
+    "id": "c634",
+    "language": "python",
+    "text": "def process_user_34(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_34"
+  },
+  {
+    "id": "c635",
+    "language": "python",
+    "text": "def check_status_35(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_35"
+  },
+  {
+    "id": "c636",
+    "language": "python",
+    "text": "def multiply_elements_36(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_36"
+  },
+  {
+    "id": "c637",
+    "language": "python",
+    "text": "def split_string_37(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_37"
+  },
+  {
+    "id": "c638",
+    "language": "python",
+    "text": "def create_point_38(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_38"
+  },
+  {
+    "id": "c639",
+    "language": "python",
+    "text": "def get_average_39(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_39"
+  },
+  {
+    "id": "c640",
+    "language": "python",
+    "text": "def greet_all_40(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_40"
+  },
+  {
+    "id": "c641",
+    "language": "python",
+    "text": "def calculate_sum_41(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_41"
+  },
+  {
+    "id": "c642",
+    "language": "python",
+    "text": "def filter_list_42(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_42"
+  },
+  {
+    "id": "c643",
+    "language": "python",
+    "text": "def find_max_43(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_43"
+  },
+  {
+    "id": "c644",
+    "language": "python",
+    "text": "def process_user_44(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_44"
+  },
+  {
+    "id": "c645",
+    "language": "python",
+    "text": "def check_status_45(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_45"
+  },
+  {
+    "id": "c646",
+    "language": "python",
+    "text": "def multiply_elements_46(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_46"
+  },
+  {
+    "id": "c647",
+    "language": "python",
+    "text": "def split_string_47(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_47"
+  },
+  {
+    "id": "c648",
+    "language": "python",
+    "text": "def create_point_48(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_48"
+  },
+  {
+    "id": "c649",
+    "language": "python",
+    "text": "def get_average_49(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_49"
+  },
+  {
+    "id": "c650",
+    "language": "python",
+    "text": "def greet_all_50(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_50"
+  },
+  {
+    "id": "c651",
+    "language": "python",
+    "text": "def calculate_sum_51(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_51"
+  },
+  {
+    "id": "c652",
+    "language": "python",
+    "text": "def filter_list_52(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_52"
+  },
+  {
+    "id": "c653",
+    "language": "python",
+    "text": "def find_max_53(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_53"
+  },
+  {
+    "id": "c654",
+    "language": "python",
+    "text": "def process_user_54(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_54"
+  },
+  {
+    "id": "c655",
+    "language": "python",
+    "text": "def check_status_55(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_55"
+  },
+  {
+    "id": "c656",
+    "language": "python",
+    "text": "def multiply_elements_56(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_56"
+  },
+  {
+    "id": "c657",
+    "language": "python",
+    "text": "def split_string_57(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_57"
+  },
+  {
+    "id": "c658",
+    "language": "python",
+    "text": "def create_point_58(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_58"
+  },
+  {
+    "id": "c659",
+    "language": "python",
+    "text": "def get_average_59(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_59"
+  },
+  {
+    "id": "c660",
+    "language": "python",
+    "text": "def greet_all_60(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_60"
+  },
+  {
+    "id": "c661",
+    "language": "python",
+    "text": "def calculate_sum_61(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_61"
+  },
+  {
+    "id": "c662",
+    "language": "python",
+    "text": "def filter_list_62(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_62"
+  },
+  {
+    "id": "c663",
+    "language": "python",
+    "text": "def find_max_63(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_63"
+  },
+  {
+    "id": "c664",
+    "language": "python",
+    "text": "def process_user_64(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_64"
+  },
+  {
+    "id": "c665",
+    "language": "python",
+    "text": "def check_status_65(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_65"
+  },
+  {
+    "id": "c666",
+    "language": "python",
+    "text": "def multiply_elements_66(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_66"
+  },
+  {
+    "id": "c667",
+    "language": "python",
+    "text": "def split_string_67(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_67"
+  },
+  {
+    "id": "c668",
+    "language": "python",
+    "text": "def create_point_68(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_68"
+  },
+  {
+    "id": "c669",
+    "language": "python",
+    "text": "def get_average_69(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_69"
+  },
+  {
+    "id": "c670",
+    "language": "python",
+    "text": "def greet_all_70(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_70"
+  },
+  {
+    "id": "c671",
+    "language": "python",
+    "text": "def calculate_sum_71(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_71"
+  },
+  {
+    "id": "c672",
+    "language": "python",
+    "text": "def filter_list_72(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_72"
+  },
+  {
+    "id": "c673",
+    "language": "python",
+    "text": "def find_max_73(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_73"
+  },
+  {
+    "id": "c674",
+    "language": "python",
+    "text": "def process_user_74(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_74"
+  },
+  {
+    "id": "c675",
+    "language": "python",
+    "text": "def check_status_75(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_75"
+  },
+  {
+    "id": "c676",
+    "language": "python",
+    "text": "def multiply_elements_76(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_76"
+  },
+  {
+    "id": "c677",
+    "language": "python",
+    "text": "def split_string_77(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_77"
+  },
+  {
+    "id": "c678",
+    "language": "python",
+    "text": "def create_point_78(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_78"
+  },
+  {
+    "id": "c679",
+    "language": "python",
+    "text": "def get_average_79(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_79"
+  },
+  {
+    "id": "c680",
+    "language": "python",
+    "text": "def greet_all_80(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_80"
+  },
+  {
+    "id": "c681",
+    "language": "python",
+    "text": "def calculate_sum_81(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_81"
+  },
+  {
+    "id": "c682",
+    "language": "python",
+    "text": "def filter_list_82(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_82"
+  },
+  {
+    "id": "c683",
+    "language": "python",
+    "text": "def find_max_83(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_83"
+  },
+  {
+    "id": "c684",
+    "language": "python",
+    "text": "def process_user_84(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_84"
+  },
+  {
+    "id": "c685",
+    "language": "python",
+    "text": "def check_status_85(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_85"
+  },
+  {
+    "id": "c686",
+    "language": "python",
+    "text": "def multiply_elements_86(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_86"
+  },
+  {
+    "id": "c687",
+    "language": "python",
+    "text": "def split_string_87(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_87"
+  },
+  {
+    "id": "c688",
+    "language": "python",
+    "text": "def create_point_88(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_88"
+  },
+  {
+    "id": "c689",
+    "language": "python",
+    "text": "def get_average_89(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_89"
+  },
+  {
+    "id": "c690",
+    "language": "python",
+    "text": "def greet_all_90(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_90"
+  },
+  {
+    "id": "c691",
+    "language": "python",
+    "text": "def calculate_sum_91(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_91"
+  },
+  {
+    "id": "c692",
+    "language": "python",
+    "text": "def filter_list_92(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_92"
+  },
+  {
+    "id": "c693",
+    "language": "python",
+    "text": "def find_max_93(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_93"
+  },
+  {
+    "id": "c694",
+    "language": "python",
+    "text": "def process_user_94(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_94"
+  },
+  {
+    "id": "c695",
+    "language": "python",
+    "text": "def check_status_95(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_95"
+  },
+  {
+    "id": "c696",
+    "language": "python",
+    "text": "def multiply_elements_96(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_96"
+  },
+  {
+    "id": "c697",
+    "language": "python",
+    "text": "def split_string_97(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_97"
+  },
+  {
+    "id": "c698",
+    "language": "python",
+    "text": "def create_point_98(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_98"
+  },
+  {
+    "id": "c699",
+    "language": "python",
+    "text": "def get_average_99(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_99"
+  },
+  {
+    "id": "c700",
+    "language": "python",
+    "text": "def greet_all_100(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_100"
+  },
+  {
+    "id": "c701",
+    "language": "python",
+    "text": "def calculate_sum_101(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_101"
+  },
+  {
+    "id": "c702",
+    "language": "python",
+    "text": "def filter_list_102(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_102"
+  },
+  {
+    "id": "c703",
+    "language": "python",
+    "text": "def find_max_103(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_103"
+  },
+  {
+    "id": "c704",
+    "language": "python",
+    "text": "def process_user_104(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_104"
+  },
+  {
+    "id": "c705",
+    "language": "python",
+    "text": "def check_status_105(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_105"
+  },
+  {
+    "id": "c706",
+    "language": "python",
+    "text": "def multiply_elements_106(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_106"
+  },
+  {
+    "id": "c707",
+    "language": "python",
+    "text": "def split_string_107(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_107"
+  },
+  {
+    "id": "c708",
+    "language": "python",
+    "text": "def create_point_108(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_108"
+  },
+  {
+    "id": "c709",
+    "language": "python",
+    "text": "def get_average_109(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_109"
+  },
+  {
+    "id": "c710",
+    "language": "python",
+    "text": "def greet_all_110(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_110"
+  },
+  {
+    "id": "c711",
+    "language": "python",
+    "text": "def calculate_sum_111(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_111"
+  },
+  {
+    "id": "c712",
+    "language": "python",
+    "text": "def filter_list_112(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_112"
+  },
+  {
+    "id": "c713",
+    "language": "python",
+    "text": "def find_max_113(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_113"
+  },
+  {
+    "id": "c714",
+    "language": "python",
+    "text": "def process_user_114(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_114"
+  },
+  {
+    "id": "c715",
+    "language": "python",
+    "text": "def check_status_115(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_115"
+  },
+  {
+    "id": "c716",
+    "language": "python",
+    "text": "def multiply_elements_116(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_116"
+  },
+  {
+    "id": "c717",
+    "language": "python",
+    "text": "def split_string_117(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_117"
+  },
+  {
+    "id": "c718",
+    "language": "python",
+    "text": "def create_point_118(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_118"
+  },
+  {
+    "id": "c719",
+    "language": "python",
+    "text": "def get_average_119(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_119"
+  },
+  {
+    "id": "c720",
+    "language": "python",
+    "text": "def greet_all_120(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_120"
+  },
+  {
+    "id": "c721",
+    "language": "python",
+    "text": "def calculate_sum_121(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_121"
+  },
+  {
+    "id": "c722",
+    "language": "python",
+    "text": "def filter_list_122(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_122"
+  },
+  {
+    "id": "c723",
+    "language": "python",
+    "text": "def find_max_123(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_123"
+  },
+  {
+    "id": "c724",
+    "language": "python",
+    "text": "def process_user_124(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_124"
+  },
+  {
+    "id": "c725",
+    "language": "python",
+    "text": "def check_status_125(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_125"
+  },
+  {
+    "id": "c726",
+    "language": "python",
+    "text": "def multiply_elements_126(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_126"
+  },
+  {
+    "id": "c727",
+    "language": "python",
+    "text": "def split_string_127(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_127"
+  },
+  {
+    "id": "c728",
+    "language": "python",
+    "text": "def create_point_128(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_128"
+  },
+  {
+    "id": "c729",
+    "language": "python",
+    "text": "def get_average_129(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_129"
+  },
+  {
+    "id": "c730",
+    "language": "python",
+    "text": "def greet_all_130(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_130"
+  },
+  {
+    "id": "c731",
+    "language": "python",
+    "text": "def calculate_sum_131(a, b):\n    return a + b * 11",
+    "title": "Func: calculate_sum_131"
+  },
+  {
+    "id": "c732",
+    "language": "python",
+    "text": "def filter_list_132(items):\n    return [x for x in items if x > 12]",
+    "title": "Func: filter_list_132"
+  },
+  {
+    "id": "c733",
+    "language": "python",
+    "text": "def find_max_133(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 13",
+    "title": "Func: find_max_133"
+  },
+  {
+    "id": "c734",
+    "language": "python",
+    "text": "def process_user_134(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 14)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_134"
+  },
+  {
+    "id": "c735",
+    "language": "python",
+    "text": "def check_status_135(status):\n    if status == \"success\":\n        return True\n    return False or 15 > 0",
+    "title": "Func: check_status_135"
+  },
+  {
+    "id": "c736",
+    "language": "python",
+    "text": "def multiply_elements_136(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 16",
+    "title": "Func: multiply_elements_136"
+  },
+  {
+    "id": "c737",
+    "language": "python",
+    "text": "def split_string_137(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_137"
+  },
+  {
+    "id": "c738",
+    "language": "python",
+    "text": "def create_point_138(x, y):\n    return {\"x\": x + 18, \"y\": y - 18}",
+    "title": "Func: create_point_138"
+  },
+  {
+    "id": "c739",
+    "language": "python",
+    "text": "def get_average_139(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 19",
+    "title": "Func: get_average_139"
+  },
+  {
+    "id": "c740",
+    "language": "python",
+    "text": "def greet_all_140(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {20}\")",
+    "title": "Func: greet_all_140"
+  },
+  {
+    "id": "c741",
+    "language": "python",
+    "text": "def calculate_sum_141(a, b):\n    return a + b * 1",
+    "title": "Func: calculate_sum_141"
+  },
+  {
+    "id": "c742",
+    "language": "python",
+    "text": "def filter_list_142(items):\n    return [x for x in items if x > 2]",
+    "title": "Func: filter_list_142"
+  },
+  {
+    "id": "c743",
+    "language": "python",
+    "text": "def find_max_143(arr):\n    max_val = arr[0]\n    for x in arr:\n        if x > max_val:\n            max_val = x\n    return max_val + 3",
+    "title": "Func: find_max_143"
+  },
+  {
+    "id": "c744",
+    "language": "python",
+    "text": "def process_user_144(user):\n    name = user.get(\"name\", \"Unknown\")\n    age = user.get(\"age\", 4)\n    return f\"{name} is {age}\"",
+    "title": "Func: process_user_144"
+  },
+  {
+    "id": "c745",
+    "language": "python",
+    "text": "def check_status_145(status):\n    if status == \"success\":\n        return True\n    return False or 5 > 0",
+    "title": "Func: check_status_145"
+  },
+  {
+    "id": "c746",
+    "language": "python",
+    "text": "def multiply_elements_146(arr):\n    result = 1\n    for x in arr:\n        result *= x\n    return result * 6",
+    "title": "Func: multiply_elements_146"
+  },
+  {
+    "id": "c747",
+    "language": "python",
+    "text": "def split_string_147(text):\n    words = text.split(\" \")\n    return [w for w in words if len(w) > 4]",
+    "title": "Func: split_string_147"
+  },
+  {
+    "id": "c748",
+    "language": "python",
+    "text": "def create_point_148(x, y):\n    return {\"x\": x + 8, \"y\": y - 8}",
+    "title": "Func: create_point_148"
+  },
+  {
+    "id": "c749",
+    "language": "python",
+    "text": "def get_average_149(scores):\n    if not scores:\n        return 0\n    return sum(scores) / len(scores) + 9",
+    "title": "Func: get_average_149"
+  },
+  {
+    "id": "c750",
+    "language": "python",
+    "text": "def greet_all_150(names):\n    for name in names:\n        print(f\"Hello, {name}! Time: {10}\")",
+    "title": "Func: greet_all_150"
+  },
+  {
+    "id": "c751",
+    "language": "database",
+    "text": "SELECT * FROM users_1 WHERE age > 1 ORDER BY last_name ASC;",
+    "title": "SELECT Query 1"
+  },
+  {
+    "id": "c752",
+    "language": "database",
+    "text": "INSERT INTO products_2 (name, price) VALUES ('Product_2', 2.99);",
+    "title": "INSERT Query 2"
+  },
+  {
+    "id": "c753",
+    "language": "database",
+    "text": "UPDATE orders_3 SET status = 'shipped' WHERE total_price > 3.00;",
+    "title": "UPDATE Query 3"
+  },
+  {
+    "id": "c754",
+    "language": "database",
+    "text": "DELETE FROM logs_4 WHERE created_at < NOW() - INTERVAL 4 DAY;",
+    "title": "DELETE Query 4"
+  },
+  {
+    "id": "c755",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_5 GROUP BY category_id HAVING AVG(price) > 5;",
+    "title": "SELECT Query 5"
+  },
+  {
+    "id": "c756",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_6 e JOIN departments_6 d ON e.dept_id = d.id WHERE e.salary > 6;",
+    "title": "SELECT Query 6"
+  },
+  {
+    "id": "c757",
+    "language": "database",
+    "text": "CREATE TABLE customers_7 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 7\n);",
+    "title": "CREATE Query 7"
+  },
+  {
+    "id": "c758",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_8 WHERE status = 8;",
+    "title": "SELECT Query 8"
+  },
+  {
+    "id": "c759",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_9 WHERE salary BETWEEN 9000 AND 18000;",
+    "title": "SELECT Query 9"
+  },
+  {
+    "id": "c760",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_10 ON accounts_10 (email);",
+    "title": "CREATE Query 10"
+  },
+  {
+    "id": "c761",
+    "language": "database",
+    "text": "SELECT first_name FROM users_11 WHERE first_name LIKE 'User_11%';",
+    "title": "SELECT Query 11"
+  },
+  {
+    "id": "c762",
+    "language": "database",
+    "text": "ALTER TABLE profiles_12 ADD age INT DEFAULT 12;",
+    "title": "ALTER Query 12"
+  },
+  {
+    "id": "c763",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 13') FROM directory_13;",
+    "title": "SELECT Query 13"
+  },
+  {
+    "id": "c764",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_14;",
+    "title": "SELECT Query 14"
+  },
+  {
+    "id": "c765",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_15 SET amount = amount - 15 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 15"
+  },
+  {
+    "id": "c766",
+    "language": "database",
+    "text": "SELECT * FROM users_16 WHERE age > 16 ORDER BY last_name ASC;",
+    "title": "SELECT Query 16"
+  },
+  {
+    "id": "c767",
+    "language": "database",
+    "text": "INSERT INTO products_17 (name, price) VALUES ('Product_17', 17.99);",
+    "title": "INSERT Query 17"
+  },
+  {
+    "id": "c768",
+    "language": "database",
+    "text": "UPDATE orders_18 SET status = 'shipped' WHERE total_price > 18.00;",
+    "title": "UPDATE Query 18"
+  },
+  {
+    "id": "c769",
+    "language": "database",
+    "text": "DELETE FROM logs_19 WHERE created_at < NOW() - INTERVAL 19 DAY;",
+    "title": "DELETE Query 19"
+  },
+  {
+    "id": "c770",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_20 GROUP BY category_id HAVING AVG(price) > 20;",
+    "title": "SELECT Query 20"
+  },
+  {
+    "id": "c771",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_21 e JOIN departments_21 d ON e.dept_id = d.id WHERE e.salary > 1;",
+    "title": "SELECT Query 21"
+  },
+  {
+    "id": "c772",
+    "language": "database",
+    "text": "CREATE TABLE customers_22 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 2\n);",
+    "title": "CREATE Query 22"
+  },
+  {
+    "id": "c773",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_23 WHERE status = 3;",
+    "title": "SELECT Query 23"
+  },
+  {
+    "id": "c774",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_24 WHERE salary BETWEEN 4000 AND 8000;",
+    "title": "SELECT Query 24"
+  },
+  {
+    "id": "c775",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_25 ON accounts_25 (email);",
+    "title": "CREATE Query 25"
+  },
+  {
+    "id": "c776",
+    "language": "database",
+    "text": "SELECT first_name FROM users_26 WHERE first_name LIKE 'User_6%';",
+    "title": "SELECT Query 26"
+  },
+  {
+    "id": "c777",
+    "language": "database",
+    "text": "ALTER TABLE profiles_27 ADD age INT DEFAULT 7;",
+    "title": "ALTER Query 27"
+  },
+  {
+    "id": "c778",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 8') FROM directory_28;",
+    "title": "SELECT Query 28"
+  },
+  {
+    "id": "c779",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_29;",
+    "title": "SELECT Query 29"
+  },
+  {
+    "id": "c780",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_30 SET amount = amount - 10 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 30"
+  },
+  {
+    "id": "c781",
+    "language": "database",
+    "text": "SELECT * FROM users_31 WHERE age > 11 ORDER BY last_name ASC;",
+    "title": "SELECT Query 31"
+  },
+  {
+    "id": "c782",
+    "language": "database",
+    "text": "INSERT INTO products_32 (name, price) VALUES ('Product_32', 12.99);",
+    "title": "INSERT Query 32"
+  },
+  {
+    "id": "c783",
+    "language": "database",
+    "text": "UPDATE orders_33 SET status = 'shipped' WHERE total_price > 13.00;",
+    "title": "UPDATE Query 33"
+  },
+  {
+    "id": "c784",
+    "language": "database",
+    "text": "DELETE FROM logs_34 WHERE created_at < NOW() - INTERVAL 14 DAY;",
+    "title": "DELETE Query 34"
+  },
+  {
+    "id": "c785",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_35 GROUP BY category_id HAVING AVG(price) > 15;",
+    "title": "SELECT Query 35"
+  },
+  {
+    "id": "c786",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_36 e JOIN departments_36 d ON e.dept_id = d.id WHERE e.salary > 16;",
+    "title": "SELECT Query 36"
+  },
+  {
+    "id": "c787",
+    "language": "database",
+    "text": "CREATE TABLE customers_37 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 17\n);",
+    "title": "CREATE Query 37"
+  },
+  {
+    "id": "c788",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_38 WHERE status = 18;",
+    "title": "SELECT Query 38"
+  },
+  {
+    "id": "c789",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_39 WHERE salary BETWEEN 19000 AND 38000;",
+    "title": "SELECT Query 39"
+  },
+  {
+    "id": "c790",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_40 ON accounts_40 (email);",
+    "title": "CREATE Query 40"
+  },
+  {
+    "id": "c791",
+    "language": "database",
+    "text": "SELECT first_name FROM users_41 WHERE first_name LIKE 'User_1%';",
+    "title": "SELECT Query 41"
+  },
+  {
+    "id": "c792",
+    "language": "database",
+    "text": "ALTER TABLE profiles_42 ADD age INT DEFAULT 2;",
+    "title": "ALTER Query 42"
+  },
+  {
+    "id": "c793",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 3') FROM directory_43;",
+    "title": "SELECT Query 43"
+  },
+  {
+    "id": "c794",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_44;",
+    "title": "SELECT Query 44"
+  },
+  {
+    "id": "c795",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_45 SET amount = amount - 5 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 45"
+  },
+  {
+    "id": "c796",
+    "language": "database",
+    "text": "SELECT * FROM users_46 WHERE age > 6 ORDER BY last_name ASC;",
+    "title": "SELECT Query 46"
+  },
+  {
+    "id": "c797",
+    "language": "database",
+    "text": "INSERT INTO products_47 (name, price) VALUES ('Product_47', 7.99);",
+    "title": "INSERT Query 47"
+  },
+  {
+    "id": "c798",
+    "language": "database",
+    "text": "UPDATE orders_48 SET status = 'shipped' WHERE total_price > 8.00;",
+    "title": "UPDATE Query 48"
+  },
+  {
+    "id": "c799",
+    "language": "database",
+    "text": "DELETE FROM logs_49 WHERE created_at < NOW() - INTERVAL 9 DAY;",
+    "title": "DELETE Query 49"
+  },
+  {
+    "id": "c800",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_50 GROUP BY category_id HAVING AVG(price) > 10;",
+    "title": "SELECT Query 50"
+  },
+  {
+    "id": "c801",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_51 e JOIN departments_51 d ON e.dept_id = d.id WHERE e.salary > 11;",
+    "title": "SELECT Query 51"
+  },
+  {
+    "id": "c802",
+    "language": "database",
+    "text": "CREATE TABLE customers_52 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 12\n);",
+    "title": "CREATE Query 52"
+  },
+  {
+    "id": "c803",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_53 WHERE status = 13;",
+    "title": "SELECT Query 53"
+  },
+  {
+    "id": "c804",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_54 WHERE salary BETWEEN 14000 AND 28000;",
+    "title": "SELECT Query 54"
+  },
+  {
+    "id": "c805",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_55 ON accounts_55 (email);",
+    "title": "CREATE Query 55"
+  },
+  {
+    "id": "c806",
+    "language": "database",
+    "text": "SELECT first_name FROM users_56 WHERE first_name LIKE 'User_16%';",
+    "title": "SELECT Query 56"
+  },
+  {
+    "id": "c807",
+    "language": "database",
+    "text": "ALTER TABLE profiles_57 ADD age INT DEFAULT 17;",
+    "title": "ALTER Query 57"
+  },
+  {
+    "id": "c808",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 18') FROM directory_58;",
+    "title": "SELECT Query 58"
+  },
+  {
+    "id": "c809",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_59;",
+    "title": "SELECT Query 59"
+  },
+  {
+    "id": "c810",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_60 SET amount = amount - 20 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 60"
+  },
+  {
+    "id": "c811",
+    "language": "database",
+    "text": "SELECT * FROM users_61 WHERE age > 1 ORDER BY last_name ASC;",
+    "title": "SELECT Query 61"
+  },
+  {
+    "id": "c812",
+    "language": "database",
+    "text": "INSERT INTO products_62 (name, price) VALUES ('Product_62', 2.99);",
+    "title": "INSERT Query 62"
+  },
+  {
+    "id": "c813",
+    "language": "database",
+    "text": "UPDATE orders_63 SET status = 'shipped' WHERE total_price > 3.00;",
+    "title": "UPDATE Query 63"
+  },
+  {
+    "id": "c814",
+    "language": "database",
+    "text": "DELETE FROM logs_64 WHERE created_at < NOW() - INTERVAL 4 DAY;",
+    "title": "DELETE Query 64"
+  },
+  {
+    "id": "c815",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_65 GROUP BY category_id HAVING AVG(price) > 5;",
+    "title": "SELECT Query 65"
+  },
+  {
+    "id": "c816",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_66 e JOIN departments_66 d ON e.dept_id = d.id WHERE e.salary > 6;",
+    "title": "SELECT Query 66"
+  },
+  {
+    "id": "c817",
+    "language": "database",
+    "text": "CREATE TABLE customers_67 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 7\n);",
+    "title": "CREATE Query 67"
+  },
+  {
+    "id": "c818",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_68 WHERE status = 8;",
+    "title": "SELECT Query 68"
+  },
+  {
+    "id": "c819",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_69 WHERE salary BETWEEN 9000 AND 18000;",
+    "title": "SELECT Query 69"
+  },
+  {
+    "id": "c820",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_70 ON accounts_70 (email);",
+    "title": "CREATE Query 70"
+  },
+  {
+    "id": "c821",
+    "language": "database",
+    "text": "SELECT first_name FROM users_71 WHERE first_name LIKE 'User_11%';",
+    "title": "SELECT Query 71"
+  },
+  {
+    "id": "c822",
+    "language": "database",
+    "text": "ALTER TABLE profiles_72 ADD age INT DEFAULT 12;",
+    "title": "ALTER Query 72"
+  },
+  {
+    "id": "c823",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 13') FROM directory_73;",
+    "title": "SELECT Query 73"
+  },
+  {
+    "id": "c824",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_74;",
+    "title": "SELECT Query 74"
+  },
+  {
+    "id": "c825",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_75 SET amount = amount - 15 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 75"
+  },
+  {
+    "id": "c826",
+    "language": "database",
+    "text": "SELECT * FROM users_76 WHERE age > 16 ORDER BY last_name ASC;",
+    "title": "SELECT Query 76"
+  },
+  {
+    "id": "c827",
+    "language": "database",
+    "text": "INSERT INTO products_77 (name, price) VALUES ('Product_77', 17.99);",
+    "title": "INSERT Query 77"
+  },
+  {
+    "id": "c828",
+    "language": "database",
+    "text": "UPDATE orders_78 SET status = 'shipped' WHERE total_price > 18.00;",
+    "title": "UPDATE Query 78"
+  },
+  {
+    "id": "c829",
+    "language": "database",
+    "text": "DELETE FROM logs_79 WHERE created_at < NOW() - INTERVAL 19 DAY;",
+    "title": "DELETE Query 79"
+  },
+  {
+    "id": "c830",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_80 GROUP BY category_id HAVING AVG(price) > 20;",
+    "title": "SELECT Query 80"
+  },
+  {
+    "id": "c831",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_81 e JOIN departments_81 d ON e.dept_id = d.id WHERE e.salary > 1;",
+    "title": "SELECT Query 81"
+  },
+  {
+    "id": "c832",
+    "language": "database",
+    "text": "CREATE TABLE customers_82 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 2\n);",
+    "title": "CREATE Query 82"
+  },
+  {
+    "id": "c833",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_83 WHERE status = 3;",
+    "title": "SELECT Query 83"
+  },
+  {
+    "id": "c834",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_84 WHERE salary BETWEEN 4000 AND 8000;",
+    "title": "SELECT Query 84"
+  },
+  {
+    "id": "c835",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_85 ON accounts_85 (email);",
+    "title": "CREATE Query 85"
+  },
+  {
+    "id": "c836",
+    "language": "database",
+    "text": "SELECT first_name FROM users_86 WHERE first_name LIKE 'User_6%';",
+    "title": "SELECT Query 86"
+  },
+  {
+    "id": "c837",
+    "language": "database",
+    "text": "ALTER TABLE profiles_87 ADD age INT DEFAULT 7;",
+    "title": "ALTER Query 87"
+  },
+  {
+    "id": "c838",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 8') FROM directory_88;",
+    "title": "SELECT Query 88"
+  },
+  {
+    "id": "c839",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_89;",
+    "title": "SELECT Query 89"
+  },
+  {
+    "id": "c840",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_90 SET amount = amount - 10 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 90"
+  },
+  {
+    "id": "c841",
+    "language": "database",
+    "text": "SELECT * FROM users_91 WHERE age > 11 ORDER BY last_name ASC;",
+    "title": "SELECT Query 91"
+  },
+  {
+    "id": "c842",
+    "language": "database",
+    "text": "INSERT INTO products_92 (name, price) VALUES ('Product_92', 12.99);",
+    "title": "INSERT Query 92"
+  },
+  {
+    "id": "c843",
+    "language": "database",
+    "text": "UPDATE orders_93 SET status = 'shipped' WHERE total_price > 13.00;",
+    "title": "UPDATE Query 93"
+  },
+  {
+    "id": "c844",
+    "language": "database",
+    "text": "DELETE FROM logs_94 WHERE created_at < NOW() - INTERVAL 14 DAY;",
+    "title": "DELETE Query 94"
+  },
+  {
+    "id": "c845",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_95 GROUP BY category_id HAVING AVG(price) > 15;",
+    "title": "SELECT Query 95"
+  },
+  {
+    "id": "c846",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_96 e JOIN departments_96 d ON e.dept_id = d.id WHERE e.salary > 16;",
+    "title": "SELECT Query 96"
+  },
+  {
+    "id": "c847",
+    "language": "database",
+    "text": "CREATE TABLE customers_97 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 17\n);",
+    "title": "CREATE Query 97"
+  },
+  {
+    "id": "c848",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_98 WHERE status = 18;",
+    "title": "SELECT Query 98"
+  },
+  {
+    "id": "c849",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_99 WHERE salary BETWEEN 19000 AND 38000;",
+    "title": "SELECT Query 99"
+  },
+  {
+    "id": "c850",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_100 ON accounts_100 (email);",
+    "title": "CREATE Query 100"
+  },
+  {
+    "id": "c851",
+    "language": "database",
+    "text": "SELECT first_name FROM users_101 WHERE first_name LIKE 'User_1%';",
+    "title": "SELECT Query 101"
+  },
+  {
+    "id": "c852",
+    "language": "database",
+    "text": "ALTER TABLE profiles_102 ADD age INT DEFAULT 2;",
+    "title": "ALTER Query 102"
+  },
+  {
+    "id": "c853",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 3') FROM directory_103;",
+    "title": "SELECT Query 103"
+  },
+  {
+    "id": "c854",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_104;",
+    "title": "SELECT Query 104"
+  },
+  {
+    "id": "c855",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_105 SET amount = amount - 5 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 105"
+  },
+  {
+    "id": "c856",
+    "language": "database",
+    "text": "SELECT * FROM users_106 WHERE age > 6 ORDER BY last_name ASC;",
+    "title": "SELECT Query 106"
+  },
+  {
+    "id": "c857",
+    "language": "database",
+    "text": "INSERT INTO products_107 (name, price) VALUES ('Product_107', 7.99);",
+    "title": "INSERT Query 107"
+  },
+  {
+    "id": "c858",
+    "language": "database",
+    "text": "UPDATE orders_108 SET status = 'shipped' WHERE total_price > 8.00;",
+    "title": "UPDATE Query 108"
+  },
+  {
+    "id": "c859",
+    "language": "database",
+    "text": "DELETE FROM logs_109 WHERE created_at < NOW() - INTERVAL 9 DAY;",
+    "title": "DELETE Query 109"
+  },
+  {
+    "id": "c860",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_110 GROUP BY category_id HAVING AVG(price) > 10;",
+    "title": "SELECT Query 110"
+  },
+  {
+    "id": "c861",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_111 e JOIN departments_111 d ON e.dept_id = d.id WHERE e.salary > 11;",
+    "title": "SELECT Query 111"
+  },
+  {
+    "id": "c862",
+    "language": "database",
+    "text": "CREATE TABLE customers_112 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 12\n);",
+    "title": "CREATE Query 112"
+  },
+  {
+    "id": "c863",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_113 WHERE status = 13;",
+    "title": "SELECT Query 113"
+  },
+  {
+    "id": "c864",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_114 WHERE salary BETWEEN 14000 AND 28000;",
+    "title": "SELECT Query 114"
+  },
+  {
+    "id": "c865",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_115 ON accounts_115 (email);",
+    "title": "CREATE Query 115"
+  },
+  {
+    "id": "c866",
+    "language": "database",
+    "text": "SELECT first_name FROM users_116 WHERE first_name LIKE 'User_16%';",
+    "title": "SELECT Query 116"
+  },
+  {
+    "id": "c867",
+    "language": "database",
+    "text": "ALTER TABLE profiles_117 ADD age INT DEFAULT 17;",
+    "title": "ALTER Query 117"
+  },
+  {
+    "id": "c868",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 18') FROM directory_118;",
+    "title": "SELECT Query 118"
+  },
+  {
+    "id": "c869",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_119;",
+    "title": "SELECT Query 119"
+  },
+  {
+    "id": "c870",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_120 SET amount = amount - 20 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 120"
+  },
+  {
+    "id": "c871",
+    "language": "database",
+    "text": "SELECT * FROM users_121 WHERE age > 1 ORDER BY last_name ASC;",
+    "title": "SELECT Query 121"
+  },
+  {
+    "id": "c872",
+    "language": "database",
+    "text": "INSERT INTO products_122 (name, price) VALUES ('Product_122', 2.99);",
+    "title": "INSERT Query 122"
+  },
+  {
+    "id": "c873",
+    "language": "database",
+    "text": "UPDATE orders_123 SET status = 'shipped' WHERE total_price > 3.00;",
+    "title": "UPDATE Query 123"
+  },
+  {
+    "id": "c874",
+    "language": "database",
+    "text": "DELETE FROM logs_124 WHERE created_at < NOW() - INTERVAL 4 DAY;",
+    "title": "DELETE Query 124"
+  },
+  {
+    "id": "c875",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_125 GROUP BY category_id HAVING AVG(price) > 5;",
+    "title": "SELECT Query 125"
+  },
+  {
+    "id": "c876",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_126 e JOIN departments_126 d ON e.dept_id = d.id WHERE e.salary > 6;",
+    "title": "SELECT Query 126"
+  },
+  {
+    "id": "c877",
+    "language": "database",
+    "text": "CREATE TABLE customers_127 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 7\n);",
+    "title": "CREATE Query 127"
+  },
+  {
+    "id": "c878",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_128 WHERE status = 8;",
+    "title": "SELECT Query 128"
+  },
+  {
+    "id": "c879",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_129 WHERE salary BETWEEN 9000 AND 18000;",
+    "title": "SELECT Query 129"
+  },
+  {
+    "id": "c880",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_130 ON accounts_130 (email);",
+    "title": "CREATE Query 130"
+  },
+  {
+    "id": "c881",
+    "language": "database",
+    "text": "SELECT first_name FROM users_131 WHERE first_name LIKE 'User_11%';",
+    "title": "SELECT Query 131"
+  },
+  {
+    "id": "c882",
+    "language": "database",
+    "text": "ALTER TABLE profiles_132 ADD age INT DEFAULT 12;",
+    "title": "ALTER Query 132"
+  },
+  {
+    "id": "c883",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 13') FROM directory_133;",
+    "title": "SELECT Query 133"
+  },
+  {
+    "id": "c884",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_134;",
+    "title": "SELECT Query 134"
+  },
+  {
+    "id": "c885",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_135 SET amount = amount - 15 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 135"
+  },
+  {
+    "id": "c886",
+    "language": "database",
+    "text": "SELECT * FROM users_136 WHERE age > 16 ORDER BY last_name ASC;",
+    "title": "SELECT Query 136"
+  },
+  {
+    "id": "c887",
+    "language": "database",
+    "text": "INSERT INTO products_137 (name, price) VALUES ('Product_137', 17.99);",
+    "title": "INSERT Query 137"
+  },
+  {
+    "id": "c888",
+    "language": "database",
+    "text": "UPDATE orders_138 SET status = 'shipped' WHERE total_price > 18.00;",
+    "title": "UPDATE Query 138"
+  },
+  {
+    "id": "c889",
+    "language": "database",
+    "text": "DELETE FROM logs_139 WHERE created_at < NOW() - INTERVAL 19 DAY;",
+    "title": "DELETE Query 139"
+  },
+  {
+    "id": "c890",
+    "language": "database",
+    "text": "SELECT category_id, AVG(price) FROM items_140 GROUP BY category_id HAVING AVG(price) > 20;",
+    "title": "SELECT Query 140"
+  },
+  {
+    "id": "c891",
+    "language": "database",
+    "text": "SELECT e.name, d.name FROM employees_141 e JOIN departments_141 d ON e.dept_id = d.id WHERE e.salary > 1;",
+    "title": "SELECT Query 141"
+  },
+  {
+    "id": "c892",
+    "language": "database",
+    "text": "CREATE TABLE customers_142 (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    name VARCHAR(100) NOT NULL,\n    score INT DEFAULT 2\n);",
+    "title": "CREATE Query 142"
+  },
+  {
+    "id": "c893",
+    "language": "database",
+    "text": "SELECT DISTINCT country FROM client_records_143 WHERE status = 3;",
+    "title": "SELECT Query 143"
+  },
+  {
+    "id": "c894",
+    "language": "database",
+    "text": "SELECT name, salary FROM staff_144 WHERE salary BETWEEN 4000 AND 8000;",
+    "title": "SELECT Query 144"
+  },
+  {
+    "id": "c895",
+    "language": "database",
+    "text": "CREATE INDEX idx_user_email_145 ON accounts_145 (email);",
+    "title": "CREATE Query 145"
+  },
+  {
+    "id": "c896",
+    "language": "database",
+    "text": "SELECT first_name FROM users_146 WHERE first_name LIKE 'User_6%';",
+    "title": "SELECT Query 146"
+  },
+  {
+    "id": "c897",
+    "language": "database",
+    "text": "ALTER TABLE profiles_147 ADD age INT DEFAULT 7;",
+    "title": "ALTER Query 147"
+  },
+  {
+    "id": "c898",
+    "language": "database",
+    "text": "SELECT name, COALESCE(phone, 'No Phone - 8') FROM directory_148;",
+    "title": "SELECT Query 148"
+  },
+  {
+    "id": "c899",
+    "language": "database",
+    "text": "SELECT name, RANK() OVER (ORDER BY score DESC) as rank FROM players_149;",
+    "title": "SELECT Query 149"
+  },
+  {
+    "id": "c900",
+    "language": "database",
+    "text": "BEGIN TRANSACTION;\nUPDATE balances_150 SET amount = amount - 10 WHERE user_id = 1;\nCOMMIT;",
+    "title": "BEGIN Query 150"
+  }
+]
