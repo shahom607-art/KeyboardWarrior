@@ -40,7 +40,7 @@ export function TermsModal({ isOpen, onClose }: TermsModalProps) {
             <div className="rounded-lg bg-[var(--bg)] p-3 border border-[var(--bg-secondary)] text-xs text-[var(--text-dim)] space-y-2">
               <p className="font-semibold text-[var(--text)]">🔒 Your Data Stays in Your Hands:</p>
               <p>
-                Keyboard Warrior is built as a local-first application. All typing statistics, XP levels, daily streaks, speed achievements, settings, and mistyped keys (heatmap) are stored **exclusively in your browser's local storage (`LocalStorage`)**.
+                Keyboard Warrior is built as a local-first application. All typing statistics, XP levels, daily streaks, speed achievements, settings, and mistyped keys (heatmap) are stored <strong className="font-semibold text-[var(--accent)]">exclusively in your browser's local storage (<code className="font-mono bg-[var(--bg-secondary)]/40 px-1.5 py-0.5 rounded text-[11px]">LocalStorage</code>)</strong>.
               </p>
               <p>
                 We do not maintain servers, database logs, or analytics scripts that transmit your keystrokes or performance data. Your typing is completely private, local, and secure. Clearing your browser's local storage or application site data will erase your stats.
@@ -58,7 +58,7 @@ export function TermsModal({ isOpen, onClose }: TermsModalProps) {
           <section className="space-y-2">
             <h3 className="text-base font-semibold text-[var(--accent)]">4. Intellectual Property & Sourced Data</h3>
             <p>
-              The code snippets and quotes bundled inside this application are used solely for offline educational and training purposes. The quotes are sourced from the open API project `Quotable` (licensed under MIT), and word lists are sourced from Peter Norvig's `google-10000-english` corpus. These are copyright of their respective owners.
+              The code snippets and quotes bundled inside this application are used solely for offline educational and training purposes. The quotes are sourced from the open API project <code className="font-mono bg-[var(--bg-secondary)]/40 px-1 rounded text-[11px]">Quotable</code> (licensed under MIT), and word lists are sourced from Peter Norvig's <code className="font-mono bg-[var(--bg-secondary)]/40 px-1 rounded text-[11px]">google-10000-english</code> corpus. These are copyright of their respective owners.
             </p>
           </section>
 

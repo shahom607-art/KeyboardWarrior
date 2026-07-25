@@ -11,6 +11,7 @@ import { GamificationPanel } from './components/GamificationPanel'
 import type { TestConfig, TestMode } from './engine/types'
 import { TutorialModal } from './components/TutorialModal'
 import { TermsModal } from './components/TermsModal'
+import { PrivacyModal } from './components/PrivacyModal'
 
 export default function App() {
   const settings = useSettingsStore()
@@ -19,6 +20,7 @@ export default function App() {
   const [zenDraft, setZenDraft] = useState(settings.customText)
   const [tutorialOpen, setTutorialOpen] = useState(false)
   const [showTerms, setShowTerms] = useState(false)
+  const [showPrivacy, setShowPrivacy] = useState(false)
   const [toastMessage, setToastMessage] = useState<string | null>(null)
 
   useEffect(() => {
@@ -51,7 +53,7 @@ export default function App() {
 
   useEffect(() => {
     const handleGlobalClick = (e: MouseEvent) => {
-      if (paletteOpen || tutorialOpen || showTerms) {
+      if (paletteOpen || tutorialOpen || showTerms || showPrivacy) {
         return
       }
 
@@ -75,7 +77,7 @@ export default function App() {
 
     document.addEventListener('click', handleGlobalClick)
     return () => document.removeEventListener('click', handleGlobalClick)
-  }, [paletteOpen, tutorialOpen, showTerms, inputRef])
+  }, [paletteOpen, tutorialOpen, showTerms, showPrivacy, inputRef])
 
   useEffect(() => {
     applyTheme(settings.theme)
@@ -308,6 +310,14 @@ export default function App() {
             Terms & Conditions
           </button>
           <span className="opacity-30">|</span>
+          <button
+            type="button"
+            onClick={() => setShowPrivacy(true)}
+            className="hover:text-[var(--accent)] transition cursor-pointer font-medium"
+          >
+            Privacy Policy
+          </button>
+          <span className="opacity-30">|</span>
           <span className="hidden md:inline">Press <kbd className="kbd">Esc</kbd> for commands</span>
           <span className="hidden md:inline opacity-30">|</span>
           <span>Theme: <strong className="text-[var(--accent)]">{themes.find(t => t.id === settings.theme)?.name || settings.theme}</strong></span>
@@ -350,6 +360,7 @@ export default function App() {
       )}
       <TutorialModal isOpen={tutorialOpen} onClose={() => setTutorialOpen(false)} />
       <TermsModal isOpen={showTerms} onClose={() => setShowTerms(false)} />
+      <PrivacyModal isOpen={showPrivacy} onClose={() => setShowPrivacy(false)} />
     </div>
   )
 }
