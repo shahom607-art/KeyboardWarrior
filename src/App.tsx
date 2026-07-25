@@ -318,6 +318,15 @@ export default function App() {
             Privacy Policy
           </button>
           <span className="opacity-30">|</span>
+          <a
+            href="https://github.com/shahom607-art/KeyboardWarrior"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[var(--accent)] transition cursor-pointer font-medium"
+          >
+            GitHub
+          </a>
+          <span className="opacity-30">|</span>
           <span className="hidden md:inline">Press <kbd className="kbd">Esc</kbd> for commands</span>
           <span className="hidden md:inline opacity-30">|</span>
           <span>Theme: <strong className="text-[var(--accent)]">{themes.find(t => t.id === settings.theme)?.name || settings.theme}</strong></span>
